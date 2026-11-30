@@ -15,13 +15,13 @@ Use this page when you upgrade an existing Oobeya installation to **2.1.0 or lat
 
 ### Which steps do I need?
 
-| Installation            | Your setup                                                                                                                                                                | What to do                                                                                      |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
-| Docker (docker-compose) | `nginx.conf` is **not** mounted as a volume                                                                                                                               | Upgrade only. See Docker option 1.                                                              |
-| Docker (docker-compose) | `nginx.conf` **is** mounted as a volume (for example after the [HTTPS configuration](https://docs.oobeya.io/installations/installation-video/https-configuration-docker)) | Add the MCP locations to `nginx.conf`, then upgrade. See Docker option 2.                       |
-| Kubernetes              | Static Helm chart or manifest files                                                                                                                                       | Add the MCP paths and timeouts to your Ingress, then upgrade. See Kubernetes static deployment. |
-| Kubernetes or OpenShift | Helm chart from Artifact Hub                                                                                                                                              | Upgrade to the latest chart. See Helm chart from Artifact Hub.                                  |
-| OpenShift               | Static manifest files (`route.yml`)                                                                                                                                       | Route the MCP paths and raise the route timeout. See OpenShift static deployment.               |
+| Installation            | Your setup                                                                                                                                                                | What to do                                                                                                                                                                                                                                                                          |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Docker (docker-compose) | `nginx.conf` is **not** mounted as a volume                                                                                                                               | Upgrade only. See [Docker option 1](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation#docker-option-1).                                                                                                                                                      |
+| Docker (docker-compose) | `nginx.conf` **is** mounted as a volume (for example after the [HTTPS configuration](https://docs.oobeya.io/installations/installation-video/https-configuration-docker)) | Add the MCP locations to `nginx.conf`, then upgrade. See [Docker option 2](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation#docker-option-2).                                                                                                               |
+| Kubernetes              | Static Helm chart or manifest files                                                                                                                                       | Use the latest chart package or manifest files from Oobeya; they already contain the MCP paths. With your own Ingress, add them by hand. See [Kubernetes static deployment](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation#kubernetes-static-deployment). |
+| Kubernetes or OpenShift | Helm chart from Artifact Hub                                                                                                                                              | Upgrade to the latest chart. See [Helm chart from Artifact Hub](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation#helm-chart-from-artifact-hub).                                                                                                             |
+| OpenShift               | Static manifest files (`route.yml`)                                                                                                                                       | Use the latest manifest files from Oobeya; they already contain the MCP routes. With your own routes, add them by hand. See [OpenShift static deployment](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation#openshift-static-deployment).                    |
 
 ### Docker option 1
 
@@ -33,7 +33,7 @@ If the nginx service in your `docker-compose.yml` does **not** mount `nginx.conf
 docker-compose pull && docker-compose down && docker-compose up -d
 ```
 
-Then verify the setup.
+Then [verify the setup](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation#verify).
 
 ### Docker option 2
 
@@ -118,11 +118,13 @@ After you save `nginx.conf`, update the application so that the new configuratio
 docker-compose pull && docker-compose down && docker-compose up -d
 ```
 
-Then verify the setup.
+Then [verify the setup](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation#verify).
 
 ### Kubernetes static deployment
 
-If Oobeya was deployed with the Helm chart package or the Kubernetes manifest files from Oobeya, add the four MCP paths to the Ingress of the platform service (`ingresses.yml` in the manifest files), under `spec.rules[].http.paths`:
+If Oobeya was deployed with the Helm chart package or the Kubernetes manifest files from Oobeya, use the files of the new release (see [Oobeya Installation Tutorial (Helm)](https://docs.oobeya.io/installations/oobeya-installation-tutorial-helm)). They already contain the MCP paths and timeouts for NGINX Ingress, Traefik, and OpenShift, so you only apply them and upgrade.
+
+If you maintain your own Ingress instead, add the four MCP paths to the Ingress of the platform service, under `spec.rules[].http.paths`:
 
 ```yaml
       # MCP Configuration
@@ -172,7 +174,7 @@ Apply the Ingress and upgrade as described in [Oobeya Version Upgrade for Kubern
 kubectl apply -f <your-ingress-file>.yml -n <namespace>
 ```
 
-Then verify the setup.
+Then [verify the setup](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation#verify).
 
 ### Helm chart from Artifact Hub
 
@@ -206,11 +208,13 @@ kubectl get pods -n <namespace> -w      # on OpenShift: oc get pods -n <namespac
 * If the upgrade causes problems, roll back with `helm rollback <release-name> <revision> -n <namespace>`.
 {% endhint %}
 
-Then verify the setup.
+Then [verify the setup](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation#verify).
 
 ### OpenShift static deployment
 
-If Oobeya was deployed on OpenShift with the static manifest files, the application is exposed by the routes in `route.yml`. Route the same four paths (`/mcp`, `/.well-known/oauth-protected-resource`, `/.well-known/oauth-authorization-server`, `/oauth2`) to the `oobeya-dashboard` service on port 8080, and raise the route timeout for `/mcp` to at least 120 seconds (for example with the `haproxy.router.openshift.io/timeout: 300s` annotation). Then upgrade the application and verify the setup.
+If Oobeya was deployed on OpenShift with the static manifest files, the files of the new release already contain the MCP routes and the route timeout. Use them when you upgrade, then [verify the setup](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation#verify).
+
+If you maintain your own routes instead, route the same four paths (`/mcp`, `/.well-known/oauth-protected-resource`, `/.well-known/oauth-authorization-server`, `/oauth2`) to the `oobeya-dashboard` service on port 8080, and raise the route timeout for `/mcp` to at least 120 seconds (for example with the `haproxy.router.openshift.io/timeout: 300s` annotation).
 
 ### Verify
 

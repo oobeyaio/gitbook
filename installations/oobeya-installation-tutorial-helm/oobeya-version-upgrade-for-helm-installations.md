@@ -5,7 +5,7 @@ icon: dharmachakra
 # Oobeya Version Upgrade for Helm Installations
 
 {% hint style="info" %}
-Upgrading to **Oobeya 2.1 or later**? Installed from the Helm chart on Artifact Hub? Upgrade with `helm repo update` and `helm upgrade`, and add the MCP paths to your Ingress for a static chart. See [Upgrading an Existing Installation for MCP](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation).
+Upgrading to **Oobeya 2.1 or later**? The Helm chart of the new release, from Artifact Hub or the chart package, already contains the MCP paths and timeouts for NGINX Ingress, Traefik, and OpenShift, so upgrading is enough. If you maintain your own Ingress, see [Upgrading an Existing Installation for MCP](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation).
 {% endhint %}
 
 ### Access Requirements
