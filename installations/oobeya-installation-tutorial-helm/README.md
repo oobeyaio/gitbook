@@ -9,6 +9,10 @@ icon: dharmachakra
 
 To install using the Helm Artifact Repository, you can follow the steps on [ArtifactoryHub](https://artifacthub.io/packages/helm/oobeya/oobeya).
 
+{% hint style="info" %}
+From **Oobeya 2.1**, users can connect their AI tools to Oobeya through MCP. After installing, see [Setup for Administrators](https://docs.oobeya.io/mcp/oobeya-mcp/setup-for-administrators).
+{% endhint %}
+
 ### Contents
 
 * [Minimum Hardware Requirements](./#minimum-hardware-requirements)

@@ -18,9 +18,15 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # HTTPS Configuration For Docker Installations
+
+{% hint style="info" %}
+This setup mounts `nginx.conf` into the nginx container. From **Oobeya 2.1**, the mounted file must also route the MCP paths: see [Upgrading an Existing Installation for MCP](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation#docker-option-2).
+{% endhint %}
 
 1- Copy the SSL Key and SSL Crt pair to the "nginx" folder under the OOBEYA-DIRECTORY directory by changing their names to ssl.key and ssl.crt.
 

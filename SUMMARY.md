@@ -45,6 +45,7 @@
 
 * [Oobeya MCP](mcp/oobeya-mcp/README.md)
   * [Setup for Administrators](mcp/oobeya-mcp/setup-for-administrators.md)
+  * [Upgrading an Existing Installation for MCP](mcp/oobeya-mcp/upgrading-an-existing-installation.md)
   * [Using Oobeya from Your AI Tool](mcp/oobeya-mcp/using-oobeya-from-your-ai-tool.md)
 
 ## INTEGRATIONS

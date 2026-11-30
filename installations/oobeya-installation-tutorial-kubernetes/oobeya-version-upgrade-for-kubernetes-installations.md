@@ -4,6 +4,10 @@ icon: dharmachakra
 
 # Oobeya Version Upgrade for Kubernetes Installations
 
+{% hint style="info" %}
+Upgrading to **Oobeya 2.1 or later**? Add the MCP paths and timeouts to your Ingress so that users can connect their AI tools. See [Upgrading an Existing Installation for MCP](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation#kubernetes-static-deployment).
+{% endhint %}
+
 ### Access Requirements
 
 * Access to Azure Container Registry (ACR)

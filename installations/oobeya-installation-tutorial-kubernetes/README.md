@@ -8,6 +8,10 @@ icon: dharmachakra
 
 This guide explains how to install **Oobeya** on your Kubernetes cluster.
 
+{% hint style="info" %}
+From **Oobeya 2.1**, users can connect their AI tools to Oobeya through MCP. After installing, see [Setup for Administrators](https://docs.oobeya.io/mcp/oobeya-mcp/setup-for-administrators).
+{% endhint %}
+
 #### **Minimum Hardware Requirements:**
 
 * 16GB RAM _(Server requires at least 16GB of RAM to run efficiently for enterprises.)_

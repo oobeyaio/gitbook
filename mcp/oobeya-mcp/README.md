@@ -16,4 +16,5 @@ Watch Oobeya MCP in action.
 {% endembed %}
 
 * Administrators: [setup-for-administrators.md](setup-for-administrators.md "mention")  — reverse proxy paths, verification, access control and privacy.
+* Administrators upgrading an existing installation: [Upgrading an Existing Installation for MCP](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation) — what to change for Docker, Kubernetes, Helm, and OpenShift.
 * Everyone: [using-oobeya-from-your-ai-tool.md](using-oobeya-from-your-ai-tool.md "mention") — connect your AI tool, approve access and start asking.

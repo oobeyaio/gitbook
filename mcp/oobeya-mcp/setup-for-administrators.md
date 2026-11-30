@@ -60,7 +60,7 @@ Requirements for these paths:
 * For `/mcp`, turn response buffering off and allow a read timeout of at least 120 seconds.
 
 {% hint style="info" %}
-The `nginx.conf` and ingress manifests that ship with Oobeya already contain these rules. If you maintain your own proxy configuration, add them as shown below.
+The `nginx.conf` and ingress manifests that ship with Oobeya already contain these rules. If you maintain your own proxy configuration, add them as shown below. Upgrading an existing installation? Follow [**Upgrading an Existing Installation for MCP**](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation) for Docker, Kubernetes, Helm, and OpenShift.
 {% endhint %}
 
 {% hint style="info" %}
@@ -71,7 +71,7 @@ You can find the whole configuration files below:\
 
 {% tabs %}
 {% tab title="nginx" %}
-Add the four blocks inside your `server { ... }` block. `oobeya-api` is the upstream of the Oobeya platform service.
+Add the four blocks inside your `server { ... }` block. `oobeya-dashboard` is the Oobeya platform service. The blocks assume HTTPS on port 443; if Oobeya is served on another port, set `X-Forwarded-Port` to that port.
 
 ```nginx
 location = /mcp {

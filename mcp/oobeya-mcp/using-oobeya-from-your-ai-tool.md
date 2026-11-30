@@ -13,7 +13,7 @@ Watch Oobeya MCP in action.
 {% endembed %}
 
 {% hint style="info" %}
-Available from **Oobeya 2.1.0**. Your administrator sets it up once; see [Oobeya MCP Server: Setup for Administrators](setup-for-administrators.md).
+Available from **Oobeya 2.1.0**. Your administrator sets it up once: see [Setup for Administrators](https://docs.oobeya.io/mcp/oobeya-mcp/setup-for-administrators), and for an existing installation [Upgrading an Existing Installation for MCP](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation).
 {% endhint %}
 
 ## What You Can Do

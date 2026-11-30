@@ -13,6 +13,10 @@ For Kubernetes-based environments, use the [Helm](https://docs.oobeya.io/install
 
 ***
 
+{% hint style="info" %}
+From **Oobeya 2.1**, users can connect their AI tools to Oobeya through MCP. After installing, see [Setup for Administrators](https://docs.oobeya.io/mcp/oobeya-mcp/setup-for-administrators).
+{% endhint %}
+
 ### **PREREQUISITES**
 
 If you want to run Oobeya on a server (VM, AWS, Azure, GCP, etc.) without any performance issues, you should set the minimum resources as follows:

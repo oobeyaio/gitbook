@@ -4,6 +4,10 @@ icon: dharmachakra
 
 # Oobeya Version Upgrade for Helm Installations
 
+{% hint style="info" %}
+Upgrading to **Oobeya 2.1 or later**? Installed from the Helm chart on Artifact Hub? Upgrade with `helm repo update` and `helm upgrade`, and add the MCP paths to your Ingress for a static chart. See [Upgrading an Existing Installation for MCP](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation).
+{% endhint %}
+
 ### Access Requirements
 
 Access to Azure Container Registry (ACR)

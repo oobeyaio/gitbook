@@ -4,6 +4,10 @@ icon: docker
 
 # Oobeya Version Upgrade For the docker-compose Installations
 
+{% hint style="info" %}
+Upgrading to **Oobeya 2.1 or later**? If your `docker-compose.yml` mounts `nginx.conf` as a volume, add the MCP paths to it before you restart, so that users can connect their AI tools. See [Upgrading an Existing Installation for MCP](https://docs.oobeya.io/mcp/oobeya-mcp/upgrading-an-existing-installation).
+{% endhint %}
+
 ## **Access Requirements**
 
 * Access to [Azure Container Registry (ACR)](https://oobeya.azurecr.io)
