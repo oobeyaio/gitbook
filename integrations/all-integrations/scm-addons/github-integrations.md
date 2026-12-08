@@ -17,7 +17,18 @@ There four options to integrate [Oobeya](https://oobeya.io) with [GitHub](https:
 ### 1. G**enerate GitHub Personal Access Token**
 
 1. Navigate to GitHub **Settings** and click the **"Developer Settings"** tab.
-2. Select the **"Personal access tokens"** tab, **"Tokens (classic)"**, **"Generate new token"** and **"Generate new token (classic)"** button. Select _**read**_ permissions for the connection.
+2. Select the **"Personal access tokens"** tab, **"Tokens (classic)"**, **"Generate new token"** and **"Generate new token (classic)"** button. Select _**read**_ permissions for the connection.&#x20;
+3.  Select these scopes:
+
+    * repo: repository clone and Git analysis, branches, commits, pull requests, reviews and comments, GitHub Actions workflows and runs (Deployment / DORA). It also covers issues on private repositories.
+    * read:org: organizations, organization repositories, teams and team members, issue types.
+    * read:user: the token owner's profile and user details.
+    * read:project: GitHub Issues (Projects) board analysis.
+
+    Only if you use GitHub Copilot analytics, also select:
+
+    * manage\_billing:copilot: Copilot seats and Copilot usage metrics.
+    * read:enterprise: enterprise teams and enterprise-level Copilot metrics (GitHub Enterprise accounts only).
 
 <figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FvosP09HxDNgGsCaaPycR%2Fimage.png?alt=media&#x26;token=dd1e8a24-dad5-41eb-86da-6784fc84200a" alt=""><figcaption></figcaption></figure>
 

@@ -57,6 +57,13 @@ Utilize the[ official Oobeya GitHub App ](https://github.com/marketplace/oobeya-
 
     <figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2Fd1jsskEcZb0brVHq4BHk%2Fimage.png?alt=media&#x26;token=deeb0ab2-f7c0-44e0-bb7c-c4ffd2386bed" alt="" width="332"><figcaption><p>Test Connection</p></figcaption></figure>
 
+
+7.  Open the "Permissions & events" tab and select the following permissions as "Read-only":\
+    Repository permissions: Actions, Administration, Contents, Deployments, Issues, Metadata, Pull Requests\
+    Organization permissions: Administration, Events, Members, Projects, Issue Types, Issue Fields
+
+    Projects, Issues, Issue Types and Issue Fields are required for GitHub Issues board analysis. If you add them to an existing app, an organization owner must accept the new permissions under Organization Settings > GitHub Apps > Review request.
+
 ***
 
 ### **Option 2:** Registering Your Own GitHub Application
