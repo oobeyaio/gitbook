@@ -86,6 +86,13 @@ The Allocations tab highlights how team resources are distributed across differe
 
 This widget offers flexibility in sprint analysis by allowing users to select specific sprint ranges, such as 'Last 5 Sprints,' 'Last 10 Sprints,' or 'Last 20 Sprints.' It does not rely on the global date filter, ensuring precise and tailored data insights.
 
+##### Work Item Type Filter
+
+Use the **Work item types** filter to limit the metrics to the types you select, for example only bugs. The filter is available on the **Project Analytics (Scrum Teams)** and **Project Analytics (Kanban Teams)** cards of the team scorecard, and your selection applies to all tabs of the card.
+
+* Backlog size, backlog effort, and sprints to complete are not filtered by work item type.
+* Sprints that were analyzed before work item types were stored show "-" until the board is analyzed again.
+
 #### Visualization Modes
 
 * **Item Count vs Effort:** Users can toggle between metrics based on item count or the estimated/actual effort.

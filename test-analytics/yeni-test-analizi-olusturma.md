@@ -95,6 +95,19 @@ Veri işlendikten sonra sonuçlar **Test Analytics Dashboard**’da görüntüle
 
 ***
 
+### Test Analizi Detay Sayfası
+
+Analiz tamamlandıktan sonra **Analytics > Test Analytics** sayfasında projeyi açın. Sayfanın üst kısmında seçilen dönemin özeti, altında ise detay sekmeleri yer alır. **Manual** ve **Automation & Escaped Defects** görünümleri arasında sayfanın üst kısmından geçiş yapabilirsiniz.
+
+**Overview** bölümü seçilen dönemdeki koşum, senaryo ve hata bilgilerini özetler: başarı oranı, koşum durumları, testlerde bulunan bug'lar, başarısızlık nedenleri ve başarı oranı trendi.
+
+| Sekme          | İçerik                                                            |
+| -------------- | ----------------------------------------------------------------- |
+| **Scenarios**  | Oluşturulan senaryoların trendi ve senaryo listesi                |
+| **Executions** | Test koşumları, sonuçları ve koşum süreleri                       |
+| **Runs**       | Test run listesi ve sonuçları                                     |
+| **Defects**    | Hatalar ve çözüm süreleri, koşum başına bug oranı ve UAT hataları |
+
 ### Sonraki Adımlar
 
 * Analiz sonuçlarını doğru yorumlamak için [Test Analytics Admin Settings](test-analytics-admin-ayarlari.md) sayfasındaki ayarları yapılandırın.

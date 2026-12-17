@@ -23,7 +23,7 @@ Oobeya makes it simple to merge duplicate contributor accounts. Follow the steps
 
 #### Step-by-Step Guide
 
-There are two ways two merge accounts on Oobeya:
+There are three ways to merge accounts on Oobeya:
 
 **Option a):**
 
@@ -55,6 +55,18 @@ There are two ways two merge accounts on Oobeya:
 3. On this page, you can see the accounts that have been merged with this profile, unmerge them, and also merge new accounts by clicking on the **Add Account** button.
 
 <figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FavcUfFYHPTbc5xEFkphy%2Fimage.png?alt=media&#x26;token=fedc8ff6-0ad0-4c94-8cca-39111759c229" alt=""><figcaption></figcaption></figure>
+
+**Option c):**
+
+1. Open **Team Health** and select the **Accounts** tab. It lists the accounts found in your analyses and shows whether each one is **Merged** with a profile or **Not Merged**.
+2. Click the merge icon in the **Actions** column of an account that is not merged. To merge several accounts at once, select them and click **Bulk Merge**.
+3. Choose the profile and confirm the merge.
+
+The **Last Activity** column shows the last commit or pull request activity of each account and is updated every night. Use the **Inactive For** filter to list accounts with no activity for 30, 90, or 180 days, or 1 year.
+
+{% hint style="info" %}
+When a development analysis contains accounts that are not merged with a profile, the **Contributor Statistics** table shows their number with a link to the **Accounts** tab.
+{% endhint %}
 
 ### 3. Best Practices for Merging Accounts
 

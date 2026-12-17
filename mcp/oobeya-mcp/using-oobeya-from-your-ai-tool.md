@@ -24,6 +24,19 @@ Available from **Oobeya 2.1.0**. Your administrator sets it up once: see [Setup 
 * Compare several teams over the same period.
 * Ask how a metric is calculated and why a number looks the way it does.
 * If you are an administrator or a team lead: connect tools, start analyses, and create or maintain teams and developers.
+* List deployments, and mark a deployment as failed or successful.
+* Restart a DORA analysis with its current settings.
+* Read a first overview of a team in one answer, a report for one repository of a team, and reports from DevEx surveys, leagues, document analytics, dashboards and the home page.
+* See the symptom settings, change the severity or thresholds of a symptom, and start a symptom health check for a team.
+* Read more team and board reports: trends over time, onboarding of new hires, deployments by environment, organization goals, pull request size, test runs, the slowest work items and reverted pull requests.
+
+#### Added in Oobeya 2.1.11
+
+* List deployments, and mark a deployment as failed or successful.
+* Restart a DORA analysis with its current settings.
+* Read a first overview of a team in one answer, a report for one repository of a team, and reports from DevEx surveys, leagues, document analytics, dashboards and the home page.
+* See the symptom settings, change the severity or thresholds of a symptom, and start a symptom health check for a team.
+* Read more team and board reports: trends over time, onboarding of new hires, deployments by environment, organization goals, pull request size, test runs, the slowest work items and reverted pull requests.
 
 ## 1. Before You Start
 
@@ -148,6 +161,16 @@ Ask in your own words and name the team, person or period you mean. When you giv
 
 The Oobeya server also offers ready-made prompts for common tasks: a team report, sprint health, a team comparison, a developer profile and the onboarding of a new Oobeya installation. Your AI tool lists them with the prompts or slash commands of the Oobeya server.
 
+These examples need Oobeya 2.1.11 or later:
+
+| Goal              | Example question                                                                           |
+| ----------------- | ------------------------------------------------------------------------------------------ |
+| Deployments       | List the failed production deployments of the Payments team in the last 30 days.           |
+| Deployment status | Mark yesterday's checkout deployment as failed. Show me a preview first.                   |
+| One repository    | How long do pull requests wait for review in the mobile-app repository of the Mobile team? |
+| Trends            | Show the monthly cycle time trend of the Web team.                                         |
+| Symptom settings  | Which symptoms are set to critical, and what are their thresholds?                         |
+
 {% hint style="info" %}
 Every number in an answer comes from Oobeya. If an answer contains a figure without a period or a source, ask the tool which Oobeya report it used.
 {% endhint %}
@@ -162,13 +185,13 @@ Your AI tool has exactly the access you have in Oobeya.
 | Team lead           | Your teams and their sub-teams               | Those teams, their developers and their analyses |
 | Team member         | The teams you belong to and your own profile | Nothing                                          |
 
-Users with the company role Team Lead, Manager or Director can also add developers.
+Users with the company role Team Lead, Manager or Director can also add developers. Symptom settings apply to the whole Oobeya installation, so only an Admin or Super User can change them.
 
 When you ask for something you are not allowed to do, the tool answers that it is forbidden and nothing is changed. Ask your Oobeya administrator for the access, as you would for the UI.
 
 ## 6. Good to Know
 
-* **Changes need your approval.** Before a change, the tool tells you what it will do, and your AI tool asks you to approve the call. Deletions need your explicit yes.
+* **Changes need your approval.** Before a change, the tool tells you what it will do, and your AI tool asks you to approve the call. Deletions need your explicit yes. From Oobeya 2.1.11, you can ask for a preview of most changes, such as a deployment status or a symptom setting. The preview shows what would change without saving it.
 * **Never type a password or token into the chat.** A task that needs a secret, such as connecting a new integration, gives you a link to the Oobeya screen where you enter it.
 * **Large reports can take a moment.** For a very large team or a long period the tool may answer that Oobeya is still calculating the report. Ask again after about a minute. A sub-team or a shorter period answers faster.
 * **Your prompts are not sent to Oobeya.** Oobeya receives only the requests your AI tool makes. The answers Oobeya returns are processed by your AI tool and its model provider.

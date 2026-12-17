@@ -221,6 +221,10 @@
 
 ## PRODUCT DOCS <a href="#product" id="product"></a>
 
+```yaml
+hidden: true
+```
+
 * [⭐ Oobeya Release Notes](product/release-notes/README.md)
   * [🎁 Oobeya 2024 Q1 - Release Notes](product/release-notes/oobeya-2024-q1-release-notes.md)
   * [🎁 Oobeya 2023 Q4 - Release Notes](product/release-notes/oobeya-2023-q4-release-notes.md)
@@ -245,12 +249,20 @@
 
 ## Test Analytics
 
+```yaml
+hidden: true
+```
+
 * [1. Yeni Test Analizi Oluşturma](test-analytics/yeni-test-analizi-olusturma.md)
 * [2. Test Analytics – Admin Settings](test-analytics/test-analytics-admin-ayarlari.md)
 * [3. Takım Eşlemesi (Team Mapping)](test-analytics/takim-eslemesi.md)
 * [Test Otomasyon Metrikleri ve API Dokümanı](test-analytics/test-otomasyon-metrikleri-ve-api-dokumani.md)
 
 ## Guides
+
+```yaml
+hidden: true
+```
 
 ## PROFILES  <a href="#scorecards" id="scorecards"></a>
 
@@ -286,6 +298,10 @@
 
 ## CUSTOM DASHBOARDS <a href="#dashboards" id="dashboards"></a>
 
+```yaml
+hidden: true
+```
+
 * [Adding A New Dashboard](dashboards/creating-a-new-dashboard.md)
 * [Adding A New Widget](dashboards/adding-a-new-widget.md)
 * [Updating And Deleting Widgets](dashboards/updating-and-deleting-widgets.md)
@@ -295,6 +311,10 @@
   * [Test Quality Report Widget](dashboards/widgets/test-quality-report-widget.md)
 
 ## ALERTS & NOTIFICATIONS
+
+```yaml
+hidden: true
+```
 
 * [Adding Notifications for Slack](alerts-and-notifications/adding-notifications-for-slack.md)
 * [Adding Notifications for MS Teams](alerts-and-notifications/adding-notifications-for-ms-teams.md)

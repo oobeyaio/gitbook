@@ -75,9 +75,17 @@ Toplam, başarılı ve başarısız yürütme sayılarını zaman içinde göste
 
 #### **Alt Bölüm – Detay Sekmeleri**
 
-<table><thead><tr><th width="270.148193359375">Sekme</th><th>İçerik</th></tr></thead><tbody><tr><td><strong>Coverage</strong></td><td>Test kapsam raporları.</td></tr><tr><td><strong>Bugs</strong></td><td>Testten kaynaklanan bug listesi.</td></tr><tr><td><strong>Scenarios</strong></td><td>Çalıştırılan test senaryolarının detayları.</td></tr><tr><td><strong>Defects</strong></td><td>Kaçan hatalar (leakage).</td></tr></tbody></table>
-
 Tüm tablolar sağ üstten **Excel olarak dışa aktarılabilir.**
+
+**Automation & Escaped Defects** görünümünün üst kısmında seçilen dönemin özeti, altında ise detay sekmeleri yer alır:
+
+| Sekme                 | İçerik                                            |
+| --------------------- | ------------------------------------------------- |
+| **Created Scenarios** | Seçilen dönemde oluşturulan otomasyon senaryoları |
+| **Executions**        | Koşulan otomasyon senaryoları ve sonuçları        |
+| **Coverage**          | Otomasyon testlerinin kapsam (coverage) bilgileri |
+| **Bugs**              | Otomasyon koşumlarından gelen bug kayıtları       |
+| **Escaped Defects**   | Canlıya geçişten sonra bulunan hatalar            |
 
 ***
 

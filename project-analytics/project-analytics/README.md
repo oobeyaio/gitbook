@@ -1,42 +1,60 @@
 # Project Analytics
 
-**Project Analytics** analyzes how an agile team plans and delivers work on its Scrum or Kanban board. It shows where work waits, how predictable sprints are, and how scope changes, so that the team and its Product Owner can use the data in sprint planning and sprint reviews.
+**Project Analytics** analyzes how a team plans and delivers work on its Scrum or Kanban board. It shows where work waits, how predictable sprints are, and how scope changes, so that the team and its Product Owner can use the data in sprint planning and sprint reviews.
 
-Open it with **Analytics** > **Projects & Boards** in the left menu. Each board analysis has a **Board Overview** and a **Sprint Reports** tab. Board metrics also appear in the **Project Management** stage of each [Team Scorecard](https://docs.oobeya.io/team-health/team-scorecards).
+Open it with **Analytics** > **Projects & Boards** in the left menu, then select a board. Board metrics also appear in the **Project Management** stage of each [Team Scorecard](https://docs.oobeya.io/team-health/team-scorecards).
 
 ### Before you start
 
-Connect your project management tool on the [Integrations](https://docs.oobeya.io/integrations/adding-new-integration) page: [Jira Cloud](https://docs.oobeya.io/integrations/all-integrations/project-management-addons/jira-cloud-integration), [Jira Server / Data Center](https://docs.oobeya.io/integrations/all-integrations/project-management-addons/jira-server-integration), [Azure DevOps](https://docs.oobeya.io/integrations/all-integrations/scm-addons/azure-devops-integration) (Azure Boards), or [ServiceNow](https://docs.oobeya.io/integrations/all-integrations/project-management-addons/servicenow-integration). Then [start a board analysis](https://docs.oobeya.io/project-analytics/project-analytics/starting-an-agile-board-analysis).
+Connect your project management tool on the [Integrations](https://docs.oobeya.io/integrations/adding-new-integration) page: [Jira Cloud](https://docs.oobeya.io/integrations/all-integrations/project-management-addons/jira-cloud-integration), [Jira Server / Data Center](https://docs.oobeya.io/integrations/all-integrations/project-management-addons/jira-server-integration), [Azure DevOps](https://docs.oobeya.io/integrations/all-integrations/scm-addons/azure-devops-integration) (Azure Boards), [GitHub](https://docs.oobeya.io/integrations/all-integrations/scm-addons/github-integrations) (GitHub Projects), or [ServiceNow](https://docs.oobeya.io/integrations/all-integrations/project-management-addons/servicenow-integration). Then [start a board analysis](https://docs.oobeya.io/project-analytics/project-analytics/starting-an-agile-board-analysis).
 
-### Board Overview
+### Sections of a board analysis
 
-| Widget                          | What it shows                                                         |
-| ------------------------------- | --------------------------------------------------------------------- |
-| **Summary**                     | Basic information about the board, such as its name and type.         |
-| **Time in State**               | Average time a work item stays in each state before it is completed.  |
-| **Sprint Velocity Metrics**     | How much work the team completes in a single sprint.                  |
-| **Assignee List**               | All assignees and their activity on the board.                        |
-| **Work In Progress (> 5 days)** | Open work items that have been in progress for more than 5 days.      |
-| **Scope Change**                | Changes during the sprint, as work item count and estimated effort.   |
-| **Estimated/Actual Effort**     | Estimated effort compared with the time the team spent on work items. |
+The sections depend on the board type.
 
-### Sprint Reports
+| Section           | Board type       | What it shows                                                                                                                 |
+| ----------------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| **Board Trends**  | Scrum            | Board Health, Predictability, Velocity, and flow metrics over the selected period.                                            |
+| **Overview**      | Kanban           | Board Health, Delivery Pace, and flow metrics over the selected period, compared with the previous period of the same length. |
+| **Sprint Review** | Scrum            | One sprint in detail: what was committed, delivered, added, carried over, and removed.                                        |
+| **Team**          | Scrum            | Items, effort, and delivery per member. Shown when the **Individual Scorecard** feature is on.                                |
+| **Work Items**    | Scrum and Kanban | The work items behind the numbers: completed, in progress, and the fastest and slowest items.                                 |
 
-**Sprint Reports** shows the metrics of one sprint at a time, so you can follow the history of the team's sprints.
+**Board Trends**, **Overview**, and **Work Items** are described in [Board Overview](https://docs.oobeya.io/project-analytics/project-analytics/board-overview). **Sprint Review** and **Team** are described in [Sprint Reports](https://docs.oobeya.io/project-analytics/project-analytics/sprint-reports).
 
-| Widget                          | What it shows                                                                                          |
-| ------------------------------- | ------------------------------------------------------------------------------------------------------ |
-| **Sprint Velocity Metrics**     | Number of work items and estimated effort per sprint.                                                  |
-| **Sprint Assignee List**        | Team members with work items assigned in the sprint.                                                   |
-| **Completed Issues in Sprint**  | Work items completed by the end of the sprint.                                                         |
-| **Incomplete Issues in Sprint** | Work items still open at the end of the sprint.                                                        |
-| **Removed Issues in Sprint**    | Work items dropped from the running sprint, including pulled-in items dropped before the sprint ended. |
-| **Issue Distribution**          | Distribution of work item types and priorities, by count and by story points.                          |
-| **Scope Change**                | Changes during the sprint, as story count and estimated effort.                                        |
+### Filters and actions
+
+| Control                | What it does                                                                                             |
+| ---------------------- | -------------------------------------------------------------------------------------------------------- |
+| **All Tasks**          | Shows all tasks, only main tasks, or only subtasks. Not shown for Azure DevOps boards.                   |
+| **All Types**          | Limits the page to the work item types you select. It changes only your view, not the analysis settings. |
+| **Items** / **Effort** | Switches the Scrum widgets between work item count and effort.                                           |
+| **Date range**         | Sets the period. The default is the last 90 days. In **Sprint Review** you select a sprint instead.      |
+| **Reanalyse**          | Runs the analysis again with the same settings.                                                          |
+
+Select **Why?** on a card to see what is behind its number, for example the work items that stretched the Cycle Time.
+
+### GitHub boards
+
+Oobeya analyzes GitHub Projects boards as Scrum or Kanban. On a Scrum board, the sprints come from the **Iteration** field of the project.
+
+GitHub does not keep the sprint history of work items. These values are therefore not shown for GitHub Scrum boards:
+
+* Predictability
+* Burndown
+* Delivery Risks and Scope Stability
+* Committed, added after start, carried over, and removed work
+
+Velocity, Cycle Time, Lead Time, and the other flow metrics are available.
 
 ### Update or delete a board analysis
 
-Open the board analysis and select **Update Analysis** in its actions menu. Every setting except the **Data Source** and the **Board** can be changed; go through the steps and update the board analysis at the last step. **Delete Analysis** in the same menu removes the analysis. **Reanalyze** runs the analysis again.
+Select the settings button at the top of the board analysis and choose an action:
+
+* **Update Analysis:** change the settings. Every setting except the **Data Source** and the **Board** can be changed; go through the steps and update the board analysis at the last step.
+* **Reset Analysis:** clear the results and analyze the board from scratch. Results are not available until the analysis is complete.
+* **Delete Analysis:** delete the analysis and its results for all users. This cannot be undone.
+* **Reanalyse:** get the latest data and run the analysis again with the same settings.
 
 ### Metric definitions
 

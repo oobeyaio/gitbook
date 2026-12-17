@@ -54,3 +54,12 @@ Pull Request Analytics shows review responsiveness, collaboration, flow efficien
 | **Stale PRs**            | Number of open pull requests without meaningful activity for the configured period.   |
 | **Pull Request Risks**   | Combined count of Oversized, Overdue, or Stale pull requests.                         |
 | **PR Risk Distribution** | Distribution of pull requests by identified risk type.                                |
+
+### Pull Request Tables
+
+Pull requests are listed in a table in the pull request analytics of a repository, in the **Development** stage of the [Team Scorecard](https://docs.oobeya.io/team-health/team-scorecards), and in the organization's pull request report.
+
+* **List PRs by:** in the team and organization tables, choose which role a team member must have for a pull request to be listed: **Opened By (Author)**, **Merged By**, **Commit Contributors**, **Approved By**, **Reviewers**, or **Commenters**. You can select more than one role. The default is **Opened By (Author)**. Select **Commit Contributors** to include pull requests that a team member added commits to, even when someone outside the team opened or merged them. The selection applies to the table only.
+* **Commit Contributors:** this column shows who added commits to the pull request, and you can filter by it. Columns with names are shown when the **Individual Scorecard** feature is on.
+* **Branch filters:** search in the **Source Branch** and **Target Branch** filters to find a branch. **Select All** selects every option in the list.
+* **Created Date:** the creation date has its own column, and you can sort by it.

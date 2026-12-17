@@ -13,6 +13,7 @@ To start an Agile Board Analytics setup:
 1. Open **Analytics** from the left-hand menu.
 2. Select **Projects & Boards**.
 3. Click **+ Analysis** in the top-right corner.
+4. Select your project management tool: Azure DevOps, GitHub, Jira, or ServiceNow.
 
 This opens the Agile Board Analysis initialization wizard.
 
@@ -27,9 +28,13 @@ In this step, you define the main context of the analysis.
 **Required fields**
 
 * **Data Source**: Select one of the previously configured Agile data sources\
-  _(e.g. Jira Cloud, Jira Data Center, Azure DevOps)_
+  _(e.g. Jira Cloud, Jira Data Center, Azure DevOps, GitHub, ServiceNow)_
 * **Board**: Select the Agile board to analyze
 * **Board Type**: Scrum or Kanban
+
+{% hint style="info" %}
+For GitHub, select a GitHub Projects board. Scrum sprints come from the **Iteration** field of the project. See [GitHub boards](https://docs.oobeya.io/project-analytics/project-analytics#github-boards) for the metrics that are not available.
+{% endhint %}
 
 **Optional fields**
 
