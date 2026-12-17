@@ -151,6 +151,7 @@ hidden: true
   * [S2- Recurring high cognitive load](team-insights-and-symptoms/symptoms-catalog/s2-recurring-high-cognitive-load.md)
   * [S3- High weekend activity](team-insights-and-symptoms/symptoms-catalog/s3-high-weekend-activity.md)
   * [S4 - High Code Review Time](team-insights-and-symptoms/symptoms-catalog/s4-high-code-review-time.md)
+  * [S5 - Insufficient Code Review Time](team-insights-and-symptoms/symptoms-catalog/s5-insufficient-code-review-time.md)
   * [S6- High technical debt on Sonar](team-insights-and-symptoms/symptoms-catalog/s6-high-technical-debt-on-sonar.md)
   * [S7- High vulnerabilities on Sonar](team-insights-and-symptoms/symptoms-catalog/s7-high-vulnerabilities-on-sonar.md)
   * [S8- High code quality bugs on Sonar](team-insights-and-symptoms/symptoms-catalog/s8-high-code-quality-bugs-on-sonar.md)
@@ -162,6 +163,12 @@ hidden: true
   * [S14- High Change Failure Rate (DORA)](team-insights-and-symptoms/symptoms-catalog/s14-high-change-failure-rate-dora.md)
   * [S15 - Unreachable Data Sources](team-insights-and-symptoms/symptoms-catalog/s15-unreachable-data-sources.md)
   * [S16 - Unused Data Sources](team-insights-and-symptoms/symptoms-catalog/s16-unused-data-sources.md)
+  * [S17 - No Recent VCS Data](team-insights-and-symptoms/symptoms-catalog/s17-no-recent-vcs-data.md)
+  * [S18 - No Recent Project Activity](team-insights-and-symptoms/symptoms-catalog/s18-no-recent-project-activity.md)
+  * [S19 - No Recent Deployment Data](team-insights-and-symptoms/symptoms-catalog/s19-no-recent-deployment-data.md)
+  * [S20 - No Recent Code Quality Analysis](team-insights-and-symptoms/symptoms-catalog/s20-no-recent-code-quality-analysis.md)
+  * [S21 - Inactive Team Members](team-insights-and-symptoms/symptoms-catalog/s21-inactive-team-members.md)
+  * [S22 - Incomplete Team Data Coverage](team-insights-and-symptoms/symptoms-catalog/s22-incomplete-team-data-coverage.md)
 * [Engineering Benchmarks](team-insights-and-symptoms/engineering-benchmarks.md)
 
 ## AI Hub <a href="#ai-impact" id="ai-impact"></a>
