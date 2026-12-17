@@ -1,13 +1,13 @@
 ---
 description: >-
-  Oobeya’nın Test Analytics modülünden gelen analiz sonuçlarının doğru takımlara
-  aktarılmasını sağlar.
+  Oobeya’nın Test Management modülünden gelen analiz sonuçlarının doğru
+  takımlara aktarılmasını sağlar.
 hidden: true
 ---
 
 # 3. Takım Eşlemesi (Team Mapping)
 
-**Takım Eşlemesi**, Oobeya’nın Test Analytics modülünden gelen analiz sonuçlarının doğru takımlara aktarılmasını sağlar.\
+**Takım Eşlemesi**, Oobeya’nın Test Management modülünden gelen analiz sonuçlarının doğru takımlara aktarılmasını sağlar.\
 Bu sayede her takımın test verimliliği, hata oranı ve UAT başarı oranı gibi metrikleri kendi **Team Helth > Scorecard** ekranında görüntülenebilir.
 
 {% hint style="info" %}
@@ -20,9 +20,9 @@ Bu sayede her takımın test verimliliği, hata oranı ve UAT başarı oranı gi
 
 Takım eşleştirmesi aşağıdaki yollardan yapılabilir:
 
-* **Test Analytics > Create Test > Team Selection** adımında (analiz sırasında)\
+* **Test Management > Create Test > Team Selection** adımında (analiz sırasında)\
   veya
-* **Insights > Teams > Scorecard > Update** adımı üzerinden (analiz sonrası)
+* **Teams & Organization > Team Health > Scorecard > Update** adımı üzerinden (analiz sonrası)
 
 <figure><img src="../.gitbook/assets/image (488).png" alt=""><figcaption><p>Analiz sonrasında Takım x Test Projesi ilişkilendirme</p></figcaption></figure>
 
@@ -57,8 +57,8 @@ Eşleştirme tamamlandıktan sonra analiz sonuçları, otomatik olarak ilgili ta
 <figure><img src="../.gitbook/assets/image (512).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
-Metrikler yalnızca **Admin Settings > Field Mapping** ve **Metric Thresholds** ayarları tamamlanmışsa hesaplanır.\
-Ayrıntılar için bkz. [Test Analytics – Admin Settings](test-analytics-admin-ayarlari.md)
+Metrikler yalnızca **Administration > Test Management > Field Mapping** ve **Metric Thresholds** ayarları tamamlanmışsa hesaplanır.\
+Ayrıntılar için bkz. [Test Management – Admin Settings](https://docs.oobeya.io/test-analytics/test-analytics-admin-ayarlari.md)
 {% endhint %}
 
 {% hint style="info" %}
@@ -71,7 +71,7 @@ Metrikler yalnızca "Related Team" kolonunda gelen takım bilgileri Oobeya'daki 
 
 Eğer yeni Xray projeleri eklendiyse veya takım yapısı değiştiyse:
 
-1. **Test Analytics** sayfasında analiz detayına girin.
+1. **Test Management** sayfasında analiz detayına girin.
 2. **Update Analysis** butonuna tıklayın.
 3. Gerekli durumlarda **Team Selection** adımını tekrar tamamlayın.
 
@@ -92,4 +92,4 @@ Bu işlem mevcut metrikleri korur, sadece yeni takım-proje bağlantılarını g
 
 #### İlgili Dokümanlar
 
-<table><thead><tr><th width="718.41845703125">Konu</th></tr></thead><tbody><tr><td><a href="../integrations/all-integrations/code-quality-addons/xray-integration.md">Xray Veri Kaynağı Ekleme</a></td></tr><tr><td><a href="yeni-test-analizi-olusturma.md">Yeni Test Analizi Oluşturma</a></td></tr><tr><td><a href="test-analytics-admin-ayarlari.md">Test Analytics – Admin Settings</a></td></tr></tbody></table>
+<table><thead><tr><th width="718.41845703125">Konu</th></tr></thead><tbody><tr><td><a href="../integrations/all-integrations/code-quality-addons/xray-integration.md">Xray Veri Kaynağı Ekleme</a></td></tr><tr><td><a href="yeni-test-analizi-olusturma.md">Yeni Test Analizi Oluşturma</a></td></tr><tr><td><a href="https://docs.oobeya.io/test-analytics/test-analytics-admin-ayarlari.md">Test Management – Admin Settings</a></td></tr></tbody></table>

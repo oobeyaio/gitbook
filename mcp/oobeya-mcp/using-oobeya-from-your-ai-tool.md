@@ -26,7 +26,7 @@ Available from **Oobeya 2.1.0**. Your administrator sets it up once: see [Setup 
 * If you are an administrator or a team lead: connect tools, start analyses, and create or maintain teams and developers.
 * List deployments, and mark a deployment as failed or successful.
 * Restart a DORA analysis with its current settings.
-* Read a first overview of a team in one answer, a report for one repository of a team, and reports from DevEx surveys, leagues, document analytics, dashboards and the home page.
+* Read a first overview of a team in one answer, a report for one repository of a team, and reports from DevEx surveys, leagues, documents, dashboards and the home page.
 * See the symptom settings, change the severity or thresholds of a symptom, and start a symptom health check for a team.
 * Read more team and board reports: trends over time, onboarding of new hires, deployments by environment, organization goals, pull request size, test runs, the slowest work items and reverted pull requests.
 
@@ -34,7 +34,7 @@ Available from **Oobeya 2.1.0**. Your administrator sets it up once: see [Setup 
 
 * List deployments, and mark a deployment as failed or successful.
 * Restart a DORA analysis with its current settings.
-* Read a first overview of a team in one answer, a report for one repository of a team, and reports from DevEx surveys, leagues, document analytics, dashboards and the home page.
+* Read a first overview of a team in one answer, a report for one repository of a team, and reports from DevEx surveys, leagues, documents, dashboards and the home page.
 * See the symptom settings, change the severity or thresholds of a symptom, and start a symptom health check for a team.
 * Read more team and board reports: trends over time, onboarding of new hires, deployments by environment, organization goals, pull request size, test runs, the slowest work items and reverted pull requests.
 

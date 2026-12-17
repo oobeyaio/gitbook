@@ -1,12 +1,12 @@
 ---
 description: >-
-  Boost testing efficiency and performance with Oobeya Test Analytics. Combine
+  Boost testing efficiency and performance with Oobeya Test Management. Combine
   test management (Xray, TestRail) and automation data to improve the overall
   quality and productivity of teams.
 icon: vial
 ---
 
-# Measuring and Improving Test Efficiency with Oobeya Test Analytics
+# Measuring and Improving Test Efficiency with Oobeya Test Management
 
 ### Turn your testing data into actionable insights!
 
@@ -14,7 +14,7 @@ Testing is one of the most critical — and often least measured — stages of t
 
 Manual testing, automation pipelines, and user acceptance tests (UAT) all produce large amounts of data, yet teams rarely have a clear picture of **how efficiently** testing contributes to release quality.
 
-Oobeya’s **Test Analytics module** brings all your testing data — from test management tools (Xray, Zephyr, TestRail, Azure DevOps Test) and external test automation tools (via REST API) — into one place, allowing you to track test efficiency, escaped defects, and overall test coverage.
+Oobeya’s **Test Management module** brings all your testing data — from test management tools (Xray, Zephyr, TestRail, Azure DevOps Test) and external test automation tools (via REST API) — into one place, allowing you to track test efficiency, escaped defects, and overall test coverage.
 
 ***
 
@@ -38,7 +38,7 @@ Drill down by project, team, or phase to uncover systemic weaknesses such as hig
 {% endstep %}
 {% endstepper %}
 
-<p align="center"><a href="https://oobeya.io/schedule-a-demo" class="button primary">Explore Test Analytics ></a></p>
+<p align="center"><a href="https://oobeya.io/schedule-a-demo" class="button primary">Explore Test Management ></a></p>
 
 ***
 
@@ -53,7 +53,7 @@ Without visibility into testing performance, engineering teams struggle to answe
 
 > **Oobeya provides data-driven answers to these questions by combining manual and automated test results into one unified analytics view.**
 
-<figure><img src="../.gitbook/assets/image (493).png" alt=""><figcaption><p>Test Analytics Dashboard – Manual &#x26; Automation Test Insights</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (493).png" alt=""><figcaption><p>Test Management Dashboard – Manual &#x26; Automation Test Insights</p></figcaption></figure>
 
 ***
 
@@ -75,7 +75,7 @@ Oobeya aggregates and visualizes test performance at both the **organization** a
 
 <table><thead><tr><th width="275.1964111328125">Metric</th><th>Description</th></tr></thead><tbody><tr><td><strong>Test Efficiency (%)</strong></td><td>Percentage of successful tests across all runs.</td></tr><tr><td><strong>Escaped Defects (%)</strong></td><td>Ratio of bugs discovered after UAT completion.</td></tr><tr><td><strong>Automation Coverage (%)</strong></td><td>Share of code covered by automated tests.</td></tr><tr><td><strong>UAT Success Rate (%)</strong></td><td>Success ratio of user acceptance testing.</td></tr><tr><td><strong>Defect Resolution Rate (%)</strong></td><td>Percentage of defects resolved during the test cycle.</td></tr><tr><td><strong>Execution Time (ms)</strong></td><td>Average time per test execution.</td></tr></tbody></table>
 
-These metrics appear in team dashboards, organization overviews, and scorecards — with threshold colors defined in Admin Settings.
+These metrics appear in team dashboards, organization overviews, and scorecards — with threshold colors defined in Administration > Test Management.
 
 ***
 
@@ -93,7 +93,7 @@ Oobeya’s **Team Mapping** automatically associates test metrics with the right
 
 ### 5. **Turn Data into Continuous Quality Improvement**
 
-With Oobeya Test Analytics, teams can move from intuition to evidence-based decisions:
+With Oobeya Test Management, teams can move from intuition to evidence-based decisions:
 
 * **Detect bottlenecks early** – Spot failing areas in UAT or automation pipelines.
 * **Improve test planning** – Balance manual vs. automated testing efforts.
@@ -106,7 +106,7 @@ With Oobeya Test Analytics, teams can move from intuition to evidence-based deci
 
 ### Typical Outcomes
 
-**Organizations using Oobeya Test Analytics achieve:**
+**Organizations using Oobeya Test Management achieve:**
 
 * [x] 25–40% faster UAT cycles
 * [x] Up to 30% fewer escaped defects
@@ -115,4 +115,4 @@ With Oobeya Test Analytics, teams can move from intuition to evidence-based deci
 
 
 
-<p align="center"><a href="https://oobeya.io/schedule-a-demo" class="button primary">See the Live Demo of Test Analytics ></a></p>
+<p align="center"><a href="https://oobeya.io/schedule-a-demo" class="button primary">See the Live Demo of Test Management ></a></p>

@@ -74,7 +74,7 @@ Find out which repositories the developer works on for the selected date range.
 
 ### Git Work Type
 
-**Gitwiser** analyzes all commits in the code repository and identifies the work type of each development activity with Git Analytics metrics. Work type analysis provides software development teams with insights into the health of the development process.
+**Oobeya** analyzes all commits in the code repository and identifies the work type of each development activity with Git Analytics metrics. Work type analysis provides software development teams with insights into the health of the development process.
 
 Oobeya shows these Work Type analysis results in Developer Scorecards by matching the related account of the profiles with the corresponding tools.
 
@@ -118,7 +118,7 @@ Your contributions, including commits, proposed pull requests, and opened issues
 
 ### Contributions During Selected Period
 
-Shows the contributions that have been analyzed by Gitwiser during the selected period. The table shows up to 100 commits.
+Shows the contributions that have been analyzed by Oobeya during the selected period. The table shows up to 100 commits.
 
 ![](<../.gitbook/assets/image (193).png>)
 

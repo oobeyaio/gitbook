@@ -1,10 +1,10 @@
 ---
-description: Connect test management and test automation tools to Oobeya Test Analytics.
+description: Connect test management and test automation tools to Oobeya Test Management.
 ---
 
 # Test
 
-These tools are in the **Test** category of the Integrations page. Their data feeds Test Analytics.
+These tools are in the **Test** category of the Integrations page. Their data feeds Test Management.
 
 | Tool                                                 | What Oobeya reads                               | Guide                                                                                                                 |
 | ---------------------------------------------------- | ----------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |

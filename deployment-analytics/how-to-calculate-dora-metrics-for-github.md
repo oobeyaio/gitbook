@@ -29,7 +29,7 @@ Learn below how to calculate DORA Metrics for **GitHub + GitHub Actions**.
 
 **1. Go to Coding, Review & Delivery (Analytics section of the left menu).**
 
-<figure><img src="https://images.tango.us/workflows/d37824ac-e844-4087-8bf5-7ea7077720c5/steps/dd72f76c-1906-4375-9d28-8f07da78a9a4/eca86372-e01e-40a9-85a2-2ba00136ebec.png?fm=png&#x26;crop=focalpoint&#x26;fit=crop&#x26;fp-x=0.2406&#x26;fp-y=0.2433&#x26;fp-z=2.0536&#x26;w=1200&#x26;mark-w=0.2&#x26;mark-pad=0&#x26;mark64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmsucG5n&#x26;ar=1920%3A976" alt=""><figcaption><p>Oobeya's Gitwiser home page</p></figcaption></figure>
+<figure><img src="https://images.tango.us/workflows/d37824ac-e844-4087-8bf5-7ea7077720c5/steps/dd72f76c-1906-4375-9d28-8f07da78a9a4/eca86372-e01e-40a9-85a2-2ba00136ebec.png?fm=png&#x26;crop=focalpoint&#x26;fit=crop&#x26;fp-x=0.2406&#x26;fp-y=0.2433&#x26;fp-z=2.0536&#x26;w=1200&#x26;mark-w=0.2&#x26;mark-pad=0&#x26;mark64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmsucG5n&#x26;ar=1920%3A976" alt=""><figcaption><p>Oobeya's Coding, Review &#x26; Delivery home page</p></figcaption></figure>
 
 **2. Click on "GitHub" or "GitHubEnterprise"**
 
@@ -73,7 +73,7 @@ Learn more: [How to Effectively Detect Production Failures](https://oobeya.io/bl
 
 <figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2Fu4wo0umXVtJLwvjGn5p3%2Fimage.png?alt=media&#x26;token=2530268d-56b5-441f-b2c2-68207e6634cd" alt=""><figcaption></figcaption></figure>
 
-**11. Gitwiser Analysis has started. Click on the "Return to page" button and wait for the results**
+**11. Git Analysis has started. Click on the "Return to page" button and wait for the results**
 
 <figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2Fl8rJfGvSioUs7w4vTRY2%2Fimage.png?alt=media&#x26;token=41bcc8ef-6ea5-4670-a44a-53c09f1c3cda" alt=""><figcaption></figcaption></figure>
 

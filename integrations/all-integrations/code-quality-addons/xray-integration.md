@@ -1,5 +1,5 @@
 ---
-description: Connect Jira Xray test management tool to the Oobeya Test Analytics module.
+description: Connect Jira Xray test management tool to the Oobeya Test Management module.
 ---
 
 # Xray Integration
@@ -62,7 +62,7 @@ Once connected, Oobeya can retrieve and process data from Xray:
 * **Test Cases** – manual test details and associated UAT mappings.
 * **Defects** – linked or related bugs for each test execution.
 
-This data is normalized and displayed within the **Test Analytics** module.
+This data is normalized and displayed within the **Test Management** module.
 
 ***
 
@@ -76,4 +76,4 @@ This data is normalized and displayed within the **Test Analytics** module.
 ### **Next Steps**
 
 * [Network Access Requirements](https://docs.oobeya.io/integrations/network-access-requirements)
-* [Create a new Gitwiser Analysis](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics)
+* [Create a new Git Analysis](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics)

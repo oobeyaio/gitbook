@@ -33,7 +33,7 @@ Integrations and their data sources are on a separate page: **Integrations**, di
 | **User Management**      | People who can sign in, their roles, and their groups (**Users**, **Groups**, **Company Roles** tabs). See [User Management](https://docs.oobeya.io/administration/user-management-single-sign-on-auth-settings).                                                      |
 | **Roles & Tags**         | Company roles, the default company role for new users, which roles are excluded from the Team Scorecard, which roles show a contribution calendar, display names of company roles, and **Developer Tags** used to group developers (for example in developer leagues). |
 | **Organizational Chart** | The levels of your organization and the lead role of each level.                                                                                                                                                                                                       |
-| **Time Settings**        | System and local time zones, working days, and working hours. Working days are used, for example, by the working-days filters of AI Impact and Activity Heatmap.                                                                                                       |
+| **Time Settings**        | System and local time zones, working days, and working hours. Working days are used, for example, by the working-days filters of AI Impact and Dev Activities.                                                                                                         |
 
 ### Analytics
 

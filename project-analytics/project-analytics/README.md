@@ -1,6 +1,6 @@
-# Project Analytics
+# Projects & Boards
 
-**Project Analytics** analyzes how a team plans and delivers work on its Scrum or Kanban board. It shows where work waits, how predictable sprints are, and how scope changes, so that the team and its Product Owner can use the data in sprint planning and sprint reviews.
+**Projects & Boards** analyzes how a team plans and delivers work on its Scrum or Kanban board. It shows where work waits, how predictable sprints are, and how scope changes, so that the team and its Product Owner can use the data in sprint planning and sprint reviews.
 
 Open it with **Analytics** > **Projects & Boards** in the left menu, then select a board. Board metrics also appear in the **Project Management** stage of each [Team Scorecard](https://docs.oobeya.io/team-health/team-scorecards).
 
@@ -58,9 +58,9 @@ Select the settings button at the top of the board analysis and choose an action
 
 ### Metric definitions
 
-Every Project Analytics metric is defined in [Project Analytics - Metric Definitions](https://docs.oobeya.io/project-analytics/project-analytics-metric-definitions) and in the [Metrics List](https://docs.oobeya.io/getting-started/metrics/project-analytics).
+Every Projects & Boards metric is defined in [Projects & Boards - Metric Definitions](https://docs.oobeya.io/project-analytics/project-analytics-metric-definitions) and in the [Metrics List](https://docs.oobeya.io/getting-started/metrics/project-analytics).
 
 ### Related
 
-* [Starting an Agile Board Analysis](https://docs.oobeya.io/project-analytics/project-analytics/starting-an-agile-board-analysis)
+* [Starting a Board Analysis](https://docs.oobeya.io/project-analytics/project-analytics/starting-an-agile-board-analysis)
 * [Best practices for integrating Oobeya with Azure DevOps Scrum Boards](https://docs.oobeya.io/project-analytics/best-practices-for-integrating-oobeya-with-azure-devops-scrum-boards)

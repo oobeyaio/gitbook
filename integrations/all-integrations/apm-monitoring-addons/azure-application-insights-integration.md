@@ -52,4 +52,4 @@ Your Oobeya instance is now successfully connected to your Azure Application Ins
 ### **Next Steps**
 
 * [Network Access Requirements](https://docs.oobeya.io/integrations/network-access-requirements)
-* [Create a new Gitwiser Analysis](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics)
+* [Create a new Git Analysis](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics)

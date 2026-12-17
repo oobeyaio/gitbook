@@ -64,10 +64,10 @@ Azure DevOps does not allow adding new states to the default processes.
 * Follow the Azure DevOps documentation: [Change the process](https://learn.microsoft.com/en-us/azure/devops/organizations/settings/work/manage-process?view=azure-devops#change-the-process-used-by-a-project)
 {% endhint %}
 
-### 6. Map States in Oobeya During AgileSpace Analysis Creation
+### 6. Map States in Oobeya During Board Analysis Creation
 
 * Log in to your **Oobeya** account.
-* Start to create a new [**AgileSpace analysis**](project-analytics/starting-an-agile-board-analysis.md).
+* Start to create a new [**board analysis**](https://docs.oobeya.io/project-analytics/project-analytics/starting-an-agile-board-analysis.md).
 * During the setup process, you will reach the **State Mapping** step.
 * Map each state from Azure DevOps to the corresponding category in Oobeya.
 
@@ -75,7 +75,7 @@ Azure DevOps does not allow adding new states to the default processes.
 This is crucial because all widgets and metrics in Oobeya are generated based on these mapped states.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/image (47).png" alt=""><figcaption><p>AgileSpace state mapping - Oobeya</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (47).png" alt=""><figcaption><p>Projects &#x26; Boards state mapping - Oobeya</p></figcaption></figure>
 
 ***
 

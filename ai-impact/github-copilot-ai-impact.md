@@ -70,7 +70,7 @@ Once the token is entered, click **Test Connection** → **Update** to finalize.
 
 To ensure GitHub Copilot usage data flows correctly into Oobeya’s team dashboards, you need to map GitHub organizations and teams to Oobeya teams.
 
-1. Go to **Insights → Teams**.
+1. Go to **Teams & Organization → Team Health**.
 2. Open a **Level-2 team** that you want to configure.
 3. Navigate to the **Scorecard** tab and click the **Update** button in the top-right corner.
 4. Progress through the steps until you reach the **GitHub Copilot** step.
@@ -138,4 +138,4 @@ Once configured, the AI Impact module provides analytics from the **Org level �
 ### **Next Steps**
 
 * [Network Access Requirements](https://docs.oobeya.io/integrations/network-access-requirements)
-* [Create a new Gitwiser Analysis](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics)
+* [Create a new Git Analysis](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics)

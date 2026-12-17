@@ -12,7 +12,7 @@ With this module, engineering leaders can:
 * Identify **overloaded** or **underutilized** teams and contributors,
 * Improve **resource planning** based on real-time data.
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FCUkEIJHKY0630CDvJNl9%2FScreenshot%202025-07-31%20at%2014.25.10.png?alt=media&#x26;token=e6ed5831-e348-4768-ba46-95f1c34e59b1" alt=""><figcaption><p>Resource Allocations Module</p></figcaption></figure>
+<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FCUkEIJHKY0630CDvJNl9%2FScreenshot%202025-07-31%20at%2014.25.10.png?alt=media&#x26;token=e6ed5831-e348-4768-ba46-95f1c34e59b1" alt=""><figcaption><p>Resource Allocation Module</p></figcaption></figure>
 
 ***
 
@@ -20,12 +20,12 @@ With this module, engineering leaders can:
 
 Before using the Resource Allocation module, make sure the following conditions are met:
 
-* [x] **Project Management tool integration is active**: The module pulls data from the project management tools like Jira or Azure Boards via Oobeya's AgileSpace module.
-* [x] **Projects are analyzed on AgileSpace**: Ensure your Jira or Azure Boards projects are being actively analyzed in AgileSpace.
+* [x] **Project Management tool integration is active**: The module pulls data from the project management tools like Jira or Azure Boards via Oobeya's Projects & Boards module.
+* [x] **Projects are analyzed in Projects & Boards**: Ensure your Jira or Azure Boards projects are being actively analyzed in Projects & Boards.
 * [x] **Contributor Profiles are created**: Every contributor involved in project delivery work must have a contributor profile in Oobeya.
 * [x] **Accounts are merged (if needed)**: Duplicate Jira/Azure Boards accounts should be merged to avoid miscalculations.
-* [x] **Relevant roles are configured**: Only selected roles (e.g., Developer) are included in allocation calculations. Roles can be managed via `Administration > Resource Allocations`. [See the details below](resource-allocation.md#admin-settings).
-* [x] **Exclude unnecessary work item types**: Go to  `Administration > AgileSpace > Work Item Type Exclusion` to exclude irrelevant work item types (e.g., questions, comments) from the analysis to improve accuracy.
+* [x] **Relevant roles are configured**: Only selected roles (e.g., Developer) are included in allocation calculations. Roles can be managed via `Administration > Resource Allocation`. [See the details below](resource-allocation.md#admin-settings).
+* [x] **Exclude unnecessary work item types**: Go to  `Administration > Projects & Boards > Work Item Type Exclusion` to exclude irrelevant work item types (e.g., questions, comments) from the analysis to improve accuracy.
 
 ***
 
@@ -93,7 +93,7 @@ Team Average Capacity = Delivered Work Items / Number of Contributors
 | > 130%                  | Overloaded          |
 
 {% hint style="info" %}
-These default thresholds can be customized via `Administration > Resource Allocations`.
+These default thresholds can be customized via `Administration > Resource Allocation`.
 {% endhint %}
 
 <figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2F3r0TB3AGR9HFPAxoL6t8%2Fimage.png?alt=media&#x26;token=62870473-afab-41ee-94ef-b0725e2905c1" alt=""><figcaption><p>Resource Status</p></figcaption></figure>
@@ -128,8 +128,8 @@ This means 50% of Jane's effort is allocated to Project A.
 
 ### Additional Notes
 
-* Data is retrieved from AgileSpace (Oobeya’s Agile analytics module).
-* Only selected roles (e.g., Developer) are included in calculations. Manage role settings via `Administration > Resource Allocations`.
+* Data is retrieved from Projects & Boards (Oobeya’s board analytics module).
+* Only selected roles (e.g., Developer) are included in calculations. Manage role settings via `Administration > Resource Allocation`.
 * The module supports toggling between **Item Count** and **Effort** (story points or time estimates).
 * For accurate results, ensure contributor profiles are created in Oobeya and merged if necessary.
 

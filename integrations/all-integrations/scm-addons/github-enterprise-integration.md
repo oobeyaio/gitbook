@@ -7,7 +7,7 @@ icon: github
 
 Use the **GitHub Enterprise** integration for a self-hosted **GitHub Enterprise Server**. For github.com, including GitHub Enterprise Cloud, use the [GitHub integration](https://docs.oobeya.io/integrations/all-integrations/scm-addons/github-integrations).
 
-GitHub Enterprise feeds repositories, pull requests, issues, and Actions data into Git analytics, project analytics, and DORA metrics. It appears under **Project Management**, **Source Code Management**, and **CI/CD** on the Integrations page; it is the same integration in each.
+GitHub Enterprise feeds repositories, pull requests, issues, and Actions data into Git analytics, board analytics, and DORA metrics. It appears under **Project Management**, **Source Code Management**, and **CI/CD** on the Integrations page; it is the same integration in each.
 
 ### 1. Create a personal access token on GitHub Enterprise Server
 
@@ -37,4 +37,4 @@ Since Oobeya 2.1 there is no separate install step: the integration is enabled w
 ### **Next Steps**
 
 * [Network Access Requirements](https://docs.oobeya.io/integrations/network-access-requirements)
-* [Create a new Gitwiser Analysis](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics)
+* [Create a new Git Analysis](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics)

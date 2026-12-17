@@ -29,7 +29,7 @@ Learn below how to calculate DORA Metrics for **Azure DevOps Repos + Azure DevOp
 
 **1. Go to Coding, Review & Delivery (Analytics section of the left menu).**
 
-<figure><img src="https://images.tango.us/workflows/d37824ac-e844-4087-8bf5-7ea7077720c5/steps/dd72f76c-1906-4375-9d28-8f07da78a9a4/eca86372-e01e-40a9-85a2-2ba00136ebec.png?fm=png&#x26;crop=focalpoint&#x26;fit=crop&#x26;fp-x=0.2406&#x26;fp-y=0.2433&#x26;fp-z=2.0536&#x26;w=1200&#x26;mark-w=0.2&#x26;mark-pad=0&#x26;mark64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmsucG5n&#x26;ar=1920%3A976" alt=""><figcaption><p>Oobeya's Gitwiser home page</p></figcaption></figure>
+<figure><img src="https://images.tango.us/workflows/d37824ac-e844-4087-8bf5-7ea7077720c5/steps/dd72f76c-1906-4375-9d28-8f07da78a9a4/eca86372-e01e-40a9-85a2-2ba00136ebec.png?fm=png&#x26;crop=focalpoint&#x26;fit=crop&#x26;fp-x=0.2406&#x26;fp-y=0.2433&#x26;fp-z=2.0536&#x26;w=1200&#x26;mark-w=0.2&#x26;mark-pad=0&#x26;mark64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmsucG5n&#x26;ar=1920%3A976" alt=""><figcaption><p>Oobeya's Coding, Review &#x26; Delivery home page</p></figcaption></figure>
 
 **2. Click on "AzureDevops"**
 
@@ -71,7 +71,7 @@ Learn below how to calculate DORA Metrics for **Azure DevOps Repos + Azure DevOp
 
 <figure><img src="https://images.tango.us/workflows/d37824ac-e844-4087-8bf5-7ea7077720c5/steps/6b384fef-9dac-4627-82ac-4bc34875ea25/4af5f849-c938-4925-8298-4f4ec4efd414.png?fm=png&#x26;crop=focalpoint&#x26;fit=crop&#x26;fp-x=0.5017&#x26;fp-y=0.7287&#x26;fp-z=2.8872&#x26;w=1200&#x26;mark-w=0.2&#x26;mark-pad=0&#x26;mark64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmsucG5n&#x26;ar=1920%3A976" alt=""><figcaption></figcaption></figure>
 
-**12. Gitwiser Analysis has started. Click on the "Return to page" button and wait for the results**
+**12. Git Analysis has started. Click on the "Return to page" button and wait for the results**
 
 <figure><img src="https://images.tango.us/workflows/d37824ac-e844-4087-8bf5-7ea7077720c5/steps/06068892-da3a-4f46-b6e6-e98029d3c95a/bc7f7696-44dd-4179-9ff5-1d85c14367c4.png?fm=png&#x26;crop=focalpoint&#x26;fit=crop&#x26;fp-x=0.5000&#x26;fp-y=0.5000&#x26;fp-z=1.0000&#x26;w=1200&#x26;mark-w=0.2&#x26;mark-pad=0&#x26;mark64=aHR0cHM6Ly9pbWFnZXMudGFuZ28udXMvc3RhdGljL21hZGUtd2l0aC10YW5nby13YXRlcm1hcmsucG5n&#x26;ar=1920%3A976" alt=""><figcaption></figcaption></figure>
 

@@ -6,9 +6,9 @@ hidden: true
 icon: bug
 ---
 
-# Bug Report Modülü
+# Bugs & Defects Modülü
 
-Oobeya Bug Report modülü, Jira ve Azure Boards gibi proje yönetimi araçları üzerinden toplanan verilerle çalışarak takımlarınızın yazılım geliştirme sürecinde oluşan hata kayıtlarını takip etmenizi sağlar. Organizasyon düzeyinde açık ve kapalı bug'lara dair detaylı bir görünürlük sunar. Bu sayede yazılım kalitesini artırmaya yönelik veriye dayalı kararlar alabilir, darboğazları erken aşamada tespit edebilirsiniz.
+Oobeya Bugs & Defects modülü, Jira ve Azure Boards gibi proje yönetimi araçları üzerinden toplanan verilerle çalışarak takımlarınızın yazılım geliştirme sürecinde oluşan hata kayıtlarını takip etmenizi sağlar. Organizasyon düzeyinde açık ve kapalı bug'lara dair detaylı bir görünürlük sunar. Bu sayede yazılım kalitesini artırmaya yönelik veriye dayalı kararlar alabilir, darboğazları erken aşamada tespit edebilirsiniz.
 
 ### Genel Özellikler
 
@@ -24,11 +24,11 @@ Oobeya Bug Report modülü, Jira ve Azure Boards gibi proje yönetimi araçları
 
 ### Ön Gereksinimler (Admin Ayarları)
 
-Bug Report modülünün doğru çalışabilmesi için **Admin Paneli** üzerinden bazı temel konfigürasyonlar yapılmalıdır.
+Bugs & Defects modülünün doğru çalışabilmesi için **Administration menüsü** üzerinden bazı temel konfigürasyonlar yapılmalıdır.
 
 #### 1. Category Mapping Settings
 
-`Administration > AgileSpace` altında, **Bug Fixing** kategorisine karşılık gelen iş tipleri (örn. Bug, Defect, Problem, Incident, Error) belirlenmelidir.
+`Administration > Projects & Boards` altında, **Bug Fixing** kategorisine karşılık gelen iş tipleri (örn. Bug, Defect, Problem, Incident, Error) belirlenmelidir.
 
 {% hint style="warning" %}
 Bu tanımlama yapılmadığı takdirde, ilgili iş tipleri bug olarak sınıflandırılamaz ve rapora yansımaz.
@@ -101,7 +101,7 @@ Tüm bug'ların detaylarını içerir:
 
 <summary>Bu modül tüm kullanıcılar tarafından kullanılabilir mi?</summary>
 
-Evet, Bug Report Dashboard organizasyon seviyesinde açılır. Ancak kullanıcılar sadece kendi takımlarını filtreleyerek analiz yapabilir.
+Evet, Bugs & Defects Dashboard organizasyon seviyesinde açılır. Ancak kullanıcılar sadece kendi takımlarını filtreleyerek analiz yapabilir.
 
 </details>
 
@@ -109,7 +109,7 @@ Evet, Bug Report Dashboard organizasyon seviyesinde açılır. Ancak kullanıcı
 
 <summary>Severity seviyeleri neden doğru görünmüyor?</summary>
 
-Admin Panel'deki severity mapping ayarlarını kontrol edin. Jira ya da Azure Boards’taki alanlar doğru eşlenmemiş olabilir.
+Administration menüsündeki severity mapping ayarlarını kontrol edin. Jira ya da Azure Boards’taki alanlar doğru eşlenmemiş olabilir.
 
 </details>
 
@@ -125,4 +125,4 @@ Kategori eşlemesi ya da iş tipi hariç tutulması nedeniyle bazı bug'lar dash
 
 ### Sonuç
 
-Bug Report modülü, hata yönetimini kolaylaştırmak ve yazılım kalitesini iyileştirmek isteyen takımlar için güçlü bir analiz aracıdır. Doğru yapılandırmalarla birlikte kullanıldığında, hata yoğunlukları, çözüm süreleri ve riskli bölgeler kolayca görselleştirilebilir.
+Bugs & Defects modülü, hata yönetimini kolaylaştırmak ve yazılım kalitesini iyileştirmek isteyen takımlar için güçlü bir analiz aracıdır. Doğru yapılandırmalarla birlikte kullanıldığında, hata yoğunlukları, çözüm süreleri ve riskli bölgeler kolayca görselleştirilebilir.

@@ -4,11 +4,11 @@ description: >-
   contribution, and low participation.
 ---
 
-# Activity Heatmap
+# Dev Activities
 
-Activity Heatmap visualizes daily developer activities and helps identify workload imbalance, concentrated contribution, unusually high activity, and low participation. It turns commit and pull request activity into weighted, normalized scores.
+Dev Activities visualizes daily developer activities and helps identify workload imbalance, concentrated contribution, unusually high activity, and low participation. It turns commit and pull request activity into weighted, normalized scores.
 
-See [Activity Heatmap](https://docs.oobeya.io/activity-heatmap/activity-heatmap).
+See [Dev Activities](https://docs.oobeya.io/activity-heatmap/activity-heatmap).
 
 ### Activity Inputs
 
@@ -41,5 +41,5 @@ Each activity type can have a configurable coefficient that determines its contr
 | **Team Activity Distribution**  | Distribution of normalized activity scores across team members.                                    |
 
 {% hint style="info" %}
-Activity Heatmap scores represent activity intensity, not work quality, value, or individual performance.
+Dev Activities scores represent activity intensity, not work quality, value, or individual performance.
 {% endhint %}

@@ -35,12 +35,12 @@ The recommended onboarding sequence is:
 
 1. Define the initial scope
 2. Connect your source code management platform
-3. Initialize Development Analytics
+3. Initialize Coding, Review & Delivery
 4. Connect additional engineering tools
 5. Add users and map identities
 6. Create teams
 7. Configure Team Scorecards
-8. Initialize Project Analytics
+8. Initialize Projects & Boards
 9. Validate data and automate updates
 10. Expand your Oobeya setup
 
@@ -76,7 +76,7 @@ A clearly defined scope makes it easier to validate data, repository ownership, 
 
 #### Step 2: Connect Your Source Code Management Platform
 
-Oobeya uses source code management data as the foundation for Development Analytics.
+Oobeya uses source code management data as the foundation for Coding, Review & Delivery.
 
 Commonly supported SCM platforms include:
 
@@ -101,11 +101,11 @@ For provider-specific requirements and permission details, review the [Integrati
 
 ***
 
-#### Step 3: Initialize Development Analytics
+#### Step 3: Initialize Coding, Review & Delivery
 
-After connecting your SCM platform, create your first Development Analytics analysis.
+After connecting your SCM platform, create your first Git analysis.
 
-Development Analytics can analyze:
+Coding, Review & Delivery can analyze:
 
 * Commits
 * Contributors
@@ -127,7 +127,7 @@ To start an analysis:
 7. Select the related team and historical analysis period.
 8. Review the configuration and click **Finish**.
 
-See [Setting Up Development Analytics and DORA Metrics](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics).
+See [Setting Up Coding, Review & Delivery and DORA Metrics](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics).
 
 **Configuration Notes**
 
@@ -243,12 +243,12 @@ See [Team Scorecard](https://docs.oobeya.io/team-health/team-scorecards).
 
 A first scorecard can include signals from:
 
-* Development Analytics
+* Coding, Review & Delivery
 * Pull Request Analytics
 * DORA metrics
-* Project Analytics
+* Projects & Boards
 * Code Quality
-* Test Analytics
+* Test Management
 * Bug Analytics
 * AI Impact
 * Engineering Symptoms
@@ -257,11 +257,11 @@ Start with a small number of meaningful metrics rather than displaying every ava
 
 ***
 
-#### Step 8: Initialize Project Analytics
+#### Step 8: Initialize Projects & Boards
 
 Connect a project management platform when you want to analyze delivery flow, work item progress, planning effectiveness, and predictability.
 
-Project Analytics can provide visibility into:
+Projects & Boards can provide visibility into:
 
 * Lead Time
 * Cycle Time
@@ -285,7 +285,7 @@ To start an analysis:
 7. Select the historical analysis period.
 8. Review the configuration and start the analysis.
 
-See [Starting a Project Analytics Analysis](https://docs.oobeya.io/project-analytics/project-analytics/starting-an-agile-board-analysis).
+See [Starting a Board Analysis](https://docs.oobeya.io/project-analytics/project-analytics/starting-an-agile-board-analysis).
 
 > Review status mappings and excluded work item types carefully. Incorrect workflow configuration can affect flow and delivery metrics.
 
@@ -295,7 +295,7 @@ See [Starting a Project Analytics Analysis](https://docs.oobeya.io/project-analy
 
 Before expanding Oobeya across the organization, validate the first results with the relevant engineering teams.
 
-**Development Analytics**
+**Coding, Review & Delivery**
 
 Confirm that:
 
@@ -316,7 +316,7 @@ Confirm that:
 * [ ] Production failures are detected from the correct source.
 * [ ] Deployment environments are mapped correctly.
 
-**Project Analytics**
+**Projects & Boards**
 
 Confirm that:
 
@@ -343,7 +343,7 @@ Data validation should involve both the Oobeya administrator and the engineering
 
 After validating the first analyses, configure automatic reanalysis so that Oobeya keeps engineering data up to date.
 
-See [Setting Automated Reanalyze for Development Analytics](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/setting-automated-reanalyze-for-gitwiser).
+See [Setting Up Automated Reanalysis for Git Analytics](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/setting-automated-reanalyze-for-gitwiser).
 
 When selecting an update frequency, consider:
 
@@ -434,7 +434,7 @@ Use this checklist before completing the initial onboarding:
 * [ ] At least two teams are created.
 * [ ] Team members, repositories, and boards are mapped correctly.
 * [ ] The first Team Scorecard is configured.
-* [ ] Project Analytics is initialized where applicable.
+* [ ] Projects & Boards is initialized where applicable.
 * [ ] DORA configuration is validated where applicable.
 * [ ] Automatic reanalysis is enabled.
 * [ ] Access permissions are reviewed.

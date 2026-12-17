@@ -45,4 +45,4 @@ Now Oobeya is connected with your own TeamCity server to monitor the health stat
 ### **Next Steps**
 
 * [Network Access Requirements](https://docs.oobeya.io/integrations/network-access-requirements)
-* [Create a new Gitwiser Analysis](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics)
+* [Create a new Git Analysis](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics)

@@ -1,21 +1,21 @@
 ---
 description: >-
-  This guide explains how to initialize Project Analytics → Agile Board Analysis
-  using an existing Agile data source.
+  This guide explains how to start a board analysis in Projects & Boards using
+  an existing Agile data source.
 ---
 
-# Starting an Agile Board Analysis
+# Starting a Board Analysis
 
 **Step 0 – Create a New Analysis**
 
-To start an Agile Board Analytics setup:
+To start a board analysis:
 
 1. Open **Analytics** from the left-hand menu.
 2. Select **Projects & Boards**.
 3. Click **+ Analysis** in the top-right corner.
 4. Select your project management tool: Azure DevOps, GitHub, Jira, or ServiceNow.
 
-This opens the Agile Board Analysis initialization wizard.
+This opens the board analysis wizard.
 
 <figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2Fu5iJDssDb2rkQgHhCyYh%2Fimage.png?alt=media&#x26;token=b458a147-a0c6-4dc1-afcc-918193e1b989" alt=""><figcaption></figcaption></figure>
 

@@ -5,9 +5,9 @@ description: >-
 hidden: true
 ---
 
-# Aktivite Isı Haritası (Activity Heatmap)
+# Dev Activities (Aktivite Isı Haritası)
 
-Oobeya **Activity Heatmap** modülü, yazılım geliştirme ekiplerinin günlük aktivitelerini görselleştirerek, **iş yükü dağılımını**, **katkı çeşitliliğini** ve **geliştirici deneyimini** analiz etmeyi sağlar. Commit, Pull Request (code review), kod değişiklikleri ve yorumları gibi çeşitli aktiviteleri skorlayarak zaman içindeki eğilimleri ısı haritası formatında sunar.
+Oobeya **Dev Activities** modülü, yazılım geliştirme ekiplerinin günlük aktivitelerini görselleştirerek, **iş yükü dağılımını**, **katkı çeşitliliğini** ve **geliştirici deneyimini** analiz etmeyi sağlar. Commit, Pull Request (code review), kod değişiklikleri ve yorumları gibi çeşitli aktiviteleri skorlayarak zaman içindeki eğilimleri ısı haritası formatında sunar.
 
 Bu modül sayesinde:
 
@@ -26,13 +26,13 @@ Bu modül sayesinde:
 * Takım seçimi ve rol bazlı filtreleme
 * Çalışma günü filtresi (Administration > Time Settings üzerinden yapılandırılır)
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FnEJ2Mw9DOl1Yt1LU0XiI%2Fimage.png?alt=media&#x26;token=6524f1c1-2b3b-4bcd-827f-d53644ea5972" alt=""><figcaption><p>Activity Heatmap Genel Görünüm</p></figcaption></figure>
+<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FnEJ2Mw9DOl1Yt1LU0XiI%2Fimage.png?alt=media&#x26;token=6524f1c1-2b3b-4bcd-827f-d53644ea5972" alt=""><figcaption><p>Dev Activities Genel Görünüm</p></figcaption></figure>
 
 ***
 
 #### 2. Skor Hesaplama Mekanizması
 
-**Activity Heatmap** modülünde geliştirici aktiviteleri farklı katkı türlerinden alınan verilerle hesaplanır ve normalize edilerek ısı haritasında görselleştirilir.
+**Dev Activities** modülünde geliştirici aktiviteleri farklı katkı türlerinden alınan verilerle hesaplanır ve normalize edilerek ısı haritasında görselleştirilir.
 
 **2.1. Günlük Normalizasyon & Z-Skor:**
 
@@ -86,7 +86,7 @@ Bu mekanizma sayesinde ekipler arasında **adil karşılaştırmalar** yapılabi
 
 Farklı faaliyetlere ağırlık değerleri atanır. Bu katsayılar, her bir faaliyet türünün genel ısı haritası skorunu ve sıcaklık görselleştirmesini nasıl etkilediğini belirler.
 
-**Konum:** `Administration > Activity Heatmap`
+**Konum:** `Administration > Dev Activities`
 
 **Katsayı (Coefficient) Ayarları**
 
@@ -100,7 +100,7 @@ Her aktivite türü için, katkının toplam skor üzerindeki ağırlığını b
 
 #### 4. Dashboard Bileşenleri
 
-**Activity Heatmap Dashboard**, geliştiricilerin günlük aktivitelerini farklı açılardan analiz edebilmeniz için birden fazla bileşenden oluşur. Her bileşen, katkı türlerini, zaman içindeki eğilimleri ve ekip içindeki dağılımları farklı perspektiflerden görselleştirir.
+**Dev Activities Dashboard**, geliştiricilerin günlük aktivitelerini farklı açılardan analiz edebilmeniz için birden fazla bileşenden oluşur. Her bileşen, katkı türlerini, zaman içindeki eğilimleri ve ekip içindeki dağılımları farklı perspektiflerden görselleştirir.
 
 **4.1. Etkinlik Isı Haritası (Activity Heatmap)**
 
@@ -136,7 +136,7 @@ Amaç, sadece genel skorlara bakmakla kalmayıp, her bir geliştiricinin hangi g
 
 **4.3. Filtreler**
 
-**Activity Heatmap** modülü, daha odaklı ve anlamlı analizler yapabilmeniz için çeşitli filtreleme seçenekleri sunar:
+**Dev Activities** modülü, daha odaklı ve anlamlı analizler yapabilmeniz için çeşitli filtreleme seçenekleri sunar:
 
 * **Çalışma Günleri (Working Days)**: Skorların yalnızca şirketinizin tanımlı çalışma günleri (örn. Pazartesi–Cuma) üzerinden hesaplanmasını sağlar. Bu ayar, **Administration > Time Settings** bölümünden yapılandırılır.
 * **Takım Seçimi (Team Selection)**: Bir veya birden fazla takım seçilerek, ısı haritasında yalnızca bu takımlara ait aktiviteler görüntülenebilir.
@@ -153,7 +153,7 @@ Bu filtreler sayesinde ekipler, belirli zaman aralıklarında, belirli roller ve
 
 #### 5. Veri Kaynakları
 
-**Activity Heatmap** modülü, geliştirici aktivitelerini hesaplamak için farklı yazılım geliştirme araçlarından ve katkı türlerinden veri toplar.
+**Dev Activities** modülü, geliştirici aktivitelerini hesaplamak için farklı yazılım geliştirme araçlarından ve katkı türlerinden veri toplar.
 
 * **Commits**: Git repository’lerindeki commit kayıtları (_Azure DevOps, GitHub, GitLab, Bitbucket, Gitea_)
 * **Kod Değişiklikleri**: Eklenen, silinen ve düzenlenen satır sayıları
@@ -170,7 +170,7 @@ Bu kaynaklardan gelen veriler, admin panelde tanımlanan katsayılarla ağırlı
 
 #### 6. Önerilen Kullanımlar
 
-**Activity Heatmap** modülü, ekip aktivitelerinin daha adil, dengeli ve verimli hale getirilmesi için farklı senaryolarda kullanılabilir:
+**Dev Activities** modülü, ekip aktivitelerinin daha adil, dengeli ve verimli hale getirilmesi için farklı senaryolarda kullanılabilir:
 
 <table><thead><tr><th width="218.51544189453125">Senaryo</th><th>Kazanım</th></tr></thead><tbody><tr><td><strong>Sprint Değerlendirmeleri</strong></td><td>Sprint sonunda geliştiricilerin katkı yoğunluklarını analiz ederek daha sağlıklı retrospektifler yapılmasını sağlar.</td></tr><tr><td><strong>İş Yükü Dengesi</strong></td><td>Aşırı yüklenen veya düşük katılım gösteren ekip üyelerini belirleyerek görev dağılımını dengeler.</td></tr><tr><td><strong>Katılım ve Motivasyon</strong></td><td>Düzenli olarak düşük katkı yapan geliştiricileri tespit ederek motivasyon artırıcı aksiyonlar alınmasını sağlar.</td></tr><tr><td><strong>PR İnceleme Kültürü</strong></td><td>Kod inceleme, yorum ve onay aktiviteleri üzerinden ekiplerin review kültürünü ölçmeye yardımcı olur.</td></tr><tr><td><strong>Performans İyileştirme</strong></td><td>Ekiplerin iş birliği ve katkı çeşitliliğini izleyerek eğitim ve koçluk ihtiyaçlarını ortaya çıkarır.</td></tr></tbody></table>
 

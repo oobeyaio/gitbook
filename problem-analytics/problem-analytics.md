@@ -1,9 +1,9 @@
-# Problem Analytics
+# Problem Management
 
-**Problem Analytics** (the **Problem Management** page) tracks problems across teams and applications. It gives visibility into resolution times, SLA performance, severity, status, and trends from creation to resolution.
+**Problem Management** tracks problems across teams and applications. It gives visibility into resolution times, SLA performance, severity, status, and trends from creation to resolution.
 
 {% hint style="info" %}
-Problem Analytics can be turned on or off for the organization in **Administration** > **Feature Management** (**Modules**).
+Problem Management can be turned on or off for the organization in **Administration** > **Feature Management** (**Modules**).
 {% endhint %}
 
 ### Applications
@@ -25,7 +25,7 @@ Open an application to see its **Problem Detail** page: resolution times, SLA br
 
 ### Status and severity mapping (administrators)
 
-**Administration** > **Problem Management** (**Analytics** section) maps the values of your tool to the categories Problem Analytics uses:
+**Administration** > **Problem Management** (**Analytics** section) maps the values of your tool to the categories Problem Management uses:
 
 * **Problem Status Mapping**: map your work item states to **To Do**, **In Progress**, **Done**, and **Rejected**. Select an existing state or type a new one and press Enter. States that are not mapped are listed; problems in those states are excluded from calculations until you map them. Since Oobeya 2.1 the states come from the status definitions of your tool, and an **Unmapped** option can be selected in each category.
 * **Problem Severity Mapping**: map your severity values to **Blocker**, **Critical**, **High**, **Medium**, **Low**, and **Info**, and set the **SLA Target** (in hours) for each level. SLA Breach is calculated from these targets.

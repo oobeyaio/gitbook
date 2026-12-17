@@ -4,11 +4,11 @@ description: >-
   and Space health.
 ---
 
-# Document Analytics for Confluence
+# Documents (Confluence)
 
-Document Analytics shows documentation activity, content freshness, contribution patterns, and Confluence Space health. Metrics may be available at organization, Space, team, and contributor levels.
+The Documents module shows documentation activity, content freshness, contribution patterns, and Confluence Space health. Metrics may be available at organization, Space, team, and contributor levels.
 
-See [Document Analytics - Confluence](https://docs.oobeya.io/document-analytics/document-analytics-confluence).
+See [Documents (Confluence)](https://docs.oobeya.io/document-analytics/document-analytics-confluence).
 
 ### Organization and Space Overview
 

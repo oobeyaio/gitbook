@@ -6,7 +6,7 @@ description: Let's learn about the Project Analytics (Scrum Teams) widget.
 
 ### Introduction
 
-The Project Analytics (Scrum Teams) widget on the team scorecard provides agile teams with in-depth insights into their performance and progress. Integrated seamlessly with Oobeya's AgileSpace module, gathering data from Jira or Azure Boards, this widget empowers teams to track sprint metrics, assess backlog health, and manage resource allocation effectively. It is designed to help stakeholders make informed, data-driven decisions to optimize team performance.
+The Project Analytics (Scrum Teams) widget on the team scorecard provides agile teams with in-depth insights into their performance and progress. Integrated seamlessly with Oobeya's Projects & Boards module, gathering data from Jira or Azure Boards, this widget empowers teams to track sprint metrics, assess backlog health, and manage resource allocation effectively. It is designed to help stakeholders make informed, data-driven decisions to optimize team performance.
 
 ***
 
@@ -15,11 +15,11 @@ The Project Analytics (Scrum Teams) widget on the team scorecard provides agile 
 To use the Project Analytics (Scrum Teams) widget effectively, the following requirements must be met:
 
 * **Team Setup:** A team must be created within Oobeya to enable data aggregation and analysis.
-* **Agile Space Analysis:** An Agile Space analysis must be set up and configured properly to retrieve relevant data from Jira or Azure Boards.
-* **Analysis Association:** The Agile Space analysis must be linked to the corresponding team for accurate reporting and tracking.
+* **Board Analysis:** A board analysis must be set up and configured properly to retrieve relevant data from Jira or Azure Boards.
+* **Analysis Association:** The board analysis must be linked to the corresponding team for accurate reporting and tracking.
 * **Team Scorecard Creation:** A Team Scorecard must be created for the designated team to visualize and analyze the collected data effectively.
 
-For detailed instructions on setting up teams and Agile Space analysis check out [Team Health](https://app.gitbook.com/s/-MGIlBSTjQtZxUoFwUx4/team-health "mention") and [Project Analytics](https://app.gitbook.com/s/-MGIlBSTjQtZxUoFwUx4/project-analytics "mention").
+For detailed instructions on setting up teams and board analysis check out [Team Health](https://app.gitbook.com/s/-MGIlBSTjQtZxUoFwUx4/team-health "mention") and [Projects & Boards](https://app.gitbook.com/s/-MGIlBSTjQtZxUoFwUx4/project-analytics "mention").
 
 ***
 
@@ -33,7 +33,7 @@ This section provides a comprehensive high-level overview of metrics that repres
 
 * **Monitor Sprint Metrics:** Quickly view critical data such as completed sprints, velocity, cycle time, and predictability.
 * **Assess Overall Productivity:** Metrics such as productivity and predictability help assess how effectively the team distributes their efforts across delivering planned work and handling operational tasks. These metrics provide a clear picture of team efficiency and capacity to meet objectives.
-* **Navigate Agile Boards:** Board names are clickable links that redirect users to AgileSpace, offering deeper task-level details.
+* **Navigate Agile Boards:** Board names are clickable links that redirect users to Projects & Boards, offering deeper task-level details.
 
 ***
 
@@ -104,7 +104,7 @@ Use the **Work item types** filter to limit the metrics to the types you select,
 
 ### Metric Definitions
 
-* **Board Name:** Lists the names of the boards linked to the widget. Each board name is a clickable link to its corresponding AgileSpace board.
+* **Board Name:** Lists the names of the boards linked to the widget. Each board name is a clickable link to its corresponding board in Projects & Boards.
 * **Completed Sprints:** Number of sprints successfully started and completed by the team during the selected period.
 * **Velocity per Sprint:** Average work completed by the team in each sprint. Indicates the team’s delivery capacity.
 * **Predictability:** Calculated as (Completed Items / Planned Items) × 100%. Reflects how accurately the team estimates and delivers on their commitments. High predictability indicates reliable sprint planning and execution.

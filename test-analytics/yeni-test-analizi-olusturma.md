@@ -1,6 +1,6 @@
 ---
 description: >-
-  Oobeya Test Analytics modülü, test yönetimi araçları üzerinde yürütülen test
+  Oobeya Test Management modülü, test yönetimi araçları üzerinde yürütülen test
   süreçlerini analiz ederek test verimliliğini, hata oranlarını ve ekip
   performansını ölçmeyi sağlar.
 hidden: true
@@ -8,7 +8,7 @@ hidden: true
 
 # 1. Yeni Test Analizi Oluşturma
 
-**Test Analytics** modülü, Jira Xray gibi test yönetimi araçları üzerinde yürütülen test süreçlerini analiz ederek test verimliliğini, hata oranlarını ve ekip performansını ölçmeyi sağlar.\
+**Test Management** modülü, Jira Xray gibi test yönetimi araçları üzerinde yürütülen test süreçlerini analiz ederek test verimliliğini, hata oranlarını ve ekip performansını ölçmeyi sağlar.\
 Bu sayfa Oobeya'da yeni bir test projesi analizi oluşturma sürecini adım adım açıklar.
 
 {% hint style="info" %}
@@ -18,10 +18,10 @@ Ayrıntılar için bkz. [Xray Veri Kaynağı Ekleme](../integrations/all-integra
 
 ***
 
-### Test Analytics Başlatma
+### Test Management Başlatma
 
 **Menü Yolu:**\
-`Analytics > Test Analytics`
+`Analytics > Test Management`
 
 Yeni bir test projesi analizi oluşturmak için "**New Project"** butonuna tıklayın.\
 Bu işlem, 5 adımlı bir konfigürasyon akışını başlatır:
@@ -32,7 +32,7 @@ Bu işlem, 5 adımlı bir konfigürasyon akışını başlatır:
 4. Status Mapping
 5. Final Review
 
-<figure><img src="../.gitbook/assets/image (11).png" alt=""><figcaption><p>Create Test Analytics</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (11).png" alt=""><figcaption><p>Create Test</p></figcaption></figure>
 
 ***
 
@@ -89,15 +89,15 @@ Yapılandırmayı tamamladıktan sonra, tüm seçili bilgileri gözden geçirebi
 <table><thead><tr><th width="249.53240966796875">Bölüm</th><th>İçerik</th></tr></thead><tbody><tr><td><strong>Test Info</strong></td><td>Veri kaynağı, proje, kategori, üst proje ve test mapping bilgileri</td></tr><tr><td><strong>Teams</strong></td><td>Analize dahil edilen takımlar listesi</td></tr><tr><td><strong>Status Mapping Review</strong></td><td>Tüm test durumlarının Oobeya standardına göre eşleştirilmiş hali</td></tr></tbody></table>
 
 ✅ **Done** butonuna bastığınızda analiz işlemi başlar.\
-Veri işlendikten sonra sonuçlar **Test Analytics Dashboard**’da görüntülenir.
+Veri işlendikten sonra sonuçlar **Test Management Dashboard**’da görüntülenir.
 
-<figure><img src="../.gitbook/assets/image (12).png" alt=""><figcaption><p>Test Analytics Dashboard</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (12).png" alt=""><figcaption><p>Test Management Dashboard</p></figcaption></figure>
 
 ***
 
 ### Test Analizi Detay Sayfası
 
-Analiz tamamlandıktan sonra **Analytics > Test Analytics** sayfasında projeyi açın. Sayfanın üst kısmında seçilen dönemin özeti, altında ise detay sekmeleri yer alır. **Manual** ve **Automation & Escaped Defects** görünümleri arasında sayfanın üst kısmından geçiş yapabilirsiniz.
+Analiz tamamlandıktan sonra **Analytics > Test Management** sayfasında projeyi açın. Sayfanın üst kısmında seçilen dönemin özeti, altında ise detay sekmeleri yer alır. **Manual** ve **Automation & Escaped Defects** görünümleri arasında sayfanın üst kısmından geçiş yapabilirsiniz.
 
 **Overview** bölümü seçilen dönemdeki koşum, senaryo ve hata bilgilerini özetler: başarı oranı, koşum durumları, testlerde bulunan bug'lar, başarısızlık nedenleri ve başarı oranı trendi.
 
@@ -110,5 +110,5 @@ Analiz tamamlandıktan sonra **Analytics > Test Analytics** sayfasında projeyi 
 
 ### Sonraki Adımlar
 
-* Analiz sonuçlarını doğru yorumlamak için [Test Analytics Admin Settings](test-analytics-admin-ayarlari.md) sayfasındaki ayarları yapılandırın.
+* Analiz sonuçlarını doğru yorumlamak için [Test Management – Admin Settings](https://docs.oobeya.io/test-analytics/test-analytics-admin-ayarlari.md) sayfasındaki ayarları yapılandırın.
 * Takım bazlı metrikleri görmek için [Team Mapping & Scorecard dokümanı](takim-eslemesi.md)na göz atın.

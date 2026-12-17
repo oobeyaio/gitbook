@@ -1,9 +1,9 @@
 ---
-description: Let's see how to update the Agile Space analysis.
+description: Let's see how to update the board analysis.
 hidden: true
 ---
 
-# Updating an Agile Board Analysis
+# Updating a Board Analysis
 
 1. Click on the 3 dots on the top right and click the  "Update Analysis" button
 

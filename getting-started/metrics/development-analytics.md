@@ -4,9 +4,9 @@ description: >-
   source code management data.
 ---
 
-# Development Analytics
+# Git Analytics
 
-Development Analytics uses source code management data to analyze engineering activity, contribution patterns, code changes, work types, and development behavior. Supported data sources are GitHub, GitLab, Azure DevOps, Bitbucket, and Gitea.
+Git Analytics uses source code management data to analyze engineering activity, contribution patterns, code changes, work types, and development behavior. Supported data sources are GitHub, GitLab, Azure DevOps, Bitbucket, and Gitea.
 
 For configuration and calculation details, see [Git Analytics - Metric Definitions](https://docs.oobeya.io/gitwiser-repo-analytics/git-analytics-metric-definitions).
 

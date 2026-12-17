@@ -1,16 +1,16 @@
 ---
 description: >-
-  Document Analytics helps teams monitor Confluence documentation health,
+  The Documents module helps teams monitor Confluence documentation health,
   freshness, activity, contributors, and space-level risks in Oobeya.
 ---
 
-# Document Analytics (Confluence)
+# Documents (Confluence)
 
-Document Analytics helps engineering leaders understand how Confluence documentation is created, updated, maintained, and used across connected spaces.
+The Documents module helps engineering leaders understand how Confluence documentation is created, updated, maintained, and used across connected spaces.
 
 With this module, you can monitor documentation activity, identify stale content, review contributor activity, and understand the documentation health of each Confluence space.
 
-Document Analytics is designed for teams that use Confluence as a knowledge base for engineering documentation, product documentation, operational guides, runbooks, onboarding pages, and team knowledge sharing.
+The Documents module is designed for teams that use Confluence as a knowledge base for engineering documentation, product documentation, operational guides, runbooks, onboarding pages, and team knowledge sharing.
 
 ***
 
@@ -18,7 +18,7 @@ Document Analytics is designed for teams that use Confluence as a knowledge base
 
 Oobeya collects metadata from connected Confluence spaces and turns it into documentation health metrics, activity trends, contributor reports, and actionable insights.
 
-Document Analytics helps answer questions such as:
+The Documents module helps answer questions such as:
 
 * Which Confluence spaces are actively maintained?
 * How many pages are outdated or stale?
@@ -31,12 +31,12 @@ Document Analytics helps answer questions such as:
 
 ***
 
-### Accessing Document Analytics
+### Accessing Documents
 
-To open Document Analytics:
+To open Documents:
 
 1. Go to **Analytics** from the left menu.
-2. Select **Document Analytics**.
+2. Select **Documents**.
 3. Use the **Overview** and **Spaces** tabs to explore your Confluence documentation data.
 
 The page includes:
@@ -49,7 +49,7 @@ The page includes:
 
 ### Filters
 
-Document Analytics supports filtering by team and time period.
+The Documents module supports filtering by team and time period.
 
 #### Team filter
 
@@ -184,7 +184,7 @@ Use this table to understand who is contributing most to documentation.
 
 The **Spaces** tab provides a space-level view of Confluence documentation health.
 
-Image: Document Analytics Spaces Tab
+Image: Documents Spaces Tab
 
 Each space card summarizes the documentation health and activity of a Confluence space.
 
@@ -237,7 +237,7 @@ The Space Detail page provides deeper analysis for a single Confluence space.
 
 The **Space Detail** page provides a detailed view of one Confluence space.
 
-Image: Document Analytics Space Detail Page
+Image: Documents Space Detail Page
 
 Use this page to review the space’s key metrics, insights, activity trends, contributors, content, attention areas, and related Oobeya teams.
 
@@ -565,7 +565,7 @@ This helps engineering leaders analyze documentation health by team.
 
 ## Best Practices
 
-To get the most value from Document Analytics:
+To get the most value from the Documents module:
 
 1. Map important Confluence spaces to Oobeya teams.
 2. Review stale spaces regularly.

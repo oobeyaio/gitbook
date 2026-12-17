@@ -1,12 +1,12 @@
 ---
 description: >-
-  If set to enabled, Gitwiser checks repositories periodically. Reanalyze
+  If set to enabled, Oobeya checks repositories periodically. Reanalyze
   processes are performed automatically if there are new commits, pull requests,
   and deployments on checked repositories.
 icon: clock-rotate-left
 ---
 
-# Setting Automated Reanalyze For Gitwiser
+# Setting Up Automated Reanalysis for Git Analytics
 
 When **Development Automated Reanalysis** is enabled, Oobeya checks the analyzed repositories periodically and reanalyzes them automatically if there are new commits, pull requests, or deployments.
 

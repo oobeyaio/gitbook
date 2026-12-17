@@ -4,9 +4,9 @@ description: >-
   compare and act on.
 ---
 
-# Organization
+# Organization Stats
 
-**Organization** (the **Organization Stats** page) lets senior leadership monitor the metrics of organizational units. It rolls engineering metrics up the team hierarchy, so you can compare divisions, departments, and teams and drill down to where action is needed.
+**Organization Stats** lets senior leadership monitor the metrics of organizational units. It rolls engineering metrics up the team hierarchy, so you can compare divisions, departments, and teams and drill down to where action is needed.
 
 {% hint style="info" %}
 Organization can be turned on or off in **Administration** > **Feature Management** (**Modules**). The hierarchy comes from your teams and their organization levels; see [Adding A Team](https://docs.oobeya.io/team-health/adding-a-team) and **Administration** > **Organizational Chart**.

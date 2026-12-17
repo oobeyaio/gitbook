@@ -5,9 +5,9 @@ description: >-
 icon: chart-tree-map
 ---
 
-# Activity Heatmap
+# Dev Activities
 
-The Oobeya **Activity Heatmap** module visualizes the daily activities of software development teams, helping analyze **workload distribution**, **contribution diversity**, and **developer experience**. It scores various activities such as commits, pull requests (code reviews), code changes, and comments, and presents trends over time in a heatmap format.
+The Oobeya **Dev Activities** module visualizes the daily activities of software development teams, helping analyze **workload distribution**, **contribution diversity**, and **developer experience**. It scores various activities such as commits, pull requests (code reviews), code changes, and comments, and presents trends over time in a heatmap format.
 
 With this module, you can:
 
@@ -26,13 +26,13 @@ With this module, you can:
 * Team selection and role-based filtering
 * Working days filter (configured under Administration > Time Settings)
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FnEJ2Mw9DOl1Yt1LU0XiI%2Fimage.png?alt=media&#x26;token=6524f1c1-2b3b-4bcd-827f-d53644ea5972" alt=""><figcaption><p>Activity Heatmap Overview</p></figcaption></figure>
+<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FnEJ2Mw9DOl1Yt1LU0XiI%2Fimage.png?alt=media&#x26;token=6524f1c1-2b3b-4bcd-827f-d53644ea5972" alt=""><figcaption><p>Dev Activities Overview</p></figcaption></figure>
 
 ***
 
 #### 2. Scoring Mechanism
 
-In the **Activity Heatmap** module, developer activities are calculated using data from different contribution types and normalized for visualization in the heatmap.
+In the **Dev Activities** module, developer activities are calculated using data from different contribution types and normalized for visualization in the heatmap.
 
 **2.1. Daily Normalization & Z-Score**
 
@@ -86,7 +86,7 @@ This mechanism ensures **fair comparisons** across teams, allows organizations t
 
 Weight values are assigned to different activities. These coefficients determine how each activity type influences the overall heatmap score and visualization.
 
-**Location:** `Administration > Activity Heatmap`
+**Location:** `Administration > Dev Activities`
 
 **Coefficient Settings**
 
@@ -100,7 +100,7 @@ For each activity type, you can define its weight on the total score.
 
 #### 4. Dashboard Components
 
-The **Activity Heatmap Dashboard** consists of multiple components to analyze daily developer activities from different perspectives. Each component visualizes contribution types, trends over time, and distribution within teams.
+The **Dev Activities Dashboard** consists of multiple components to analyze daily developer activities from different perspectives. Each component visualizes contribution types, trends over time, and distribution within teams.
 
 **4.1. Activity Heatmap**
 
@@ -134,7 +134,7 @@ The goal is not only to view general scores, but also to analyze in detail which
 
 **4.3. Filters**
 
-The **Activity Heatmap** module offers various filtering options to enable more focused and meaningful analysis:
+The **Dev Activities** module offers various filtering options to enable more focused and meaningful analysis:
 
 * **Working Days**: Ensures scores are calculated only based on your company’s defined working days (e.g., Monday–Friday). Configurable in **Administration > Time Settings**.
 * **Team Selection**: Select one or more teams to view only their activities in the heatmap.
@@ -151,7 +151,7 @@ With these filters, teams can gain more precise and targeted insights for specif
 
 #### 5. Data Sources
 
-The **Activity Heatmap** module aggregates data from different development tools and contribution types to calculate developer activities.
+The **Dev Activities** module aggregates data from different development tools and contribution types to calculate developer activities.
 
 * **Commits**: Commit records from Git repositories (_Azure DevOps, GitHub, GitLab, Bitbucket, Gitea_)
 * **Code Changes**: Lines added, deleted, and modified
@@ -168,7 +168,7 @@ Data from these sources is weighted with the coefficients defined in the admin p
 
 #### 6. Recommended Use Cases
 
-The **Activity Heatmap** module can be used in different scenarios to make team activities fairer, more balanced, and more effective:
+The **Dev Activities** module can be used in different scenarios to make team activities fairer, more balanced, and more effective:
 
 <table><thead><tr><th width="201.9287109375">Scenario</th><th>Benefit</th></tr></thead><tbody><tr><td><strong>Sprint Reviews</strong></td><td>Analyzes contribution intensity at the end of a sprint, supporting healthier retrospectives.</td></tr><tr><td><strong>Workload Balance</strong></td><td>Identifies overloaded or low-participation team members to rebalance task assignments.</td></tr><tr><td><strong>Engagement &#x26; Motivation</strong></td><td>Helps spot developers with consistently low contributions and supports motivation-boosting actions.</td></tr><tr><td><strong>PR Review Culture</strong></td><td>Measures the review culture of teams through PR reviews, comments, and approvals.</td></tr><tr><td><strong>Performance Improvement</strong></td><td>Tracks collaboration and contribution diversity to uncover training and coaching needs.</td></tr></tbody></table>
 

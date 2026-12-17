@@ -28,7 +28,7 @@ Values carry a status label such as **Elite**, **Needs Focus**, or **At Risk**. 
 
 ### Metric widgets
 
-Below the overview, each selected metric has its own widget, for example **Cycle Time**, **Lead Time**, **Throughput**, and **Avg Pull Request Size** from Project Analytics:
+Below the overview, each selected metric has its own widget, for example **Cycle Time**, **Lead Time**, **Throughput**, and **Avg Pull Request Size** from Projects & Boards:
 
 * Choose the range, for example **Last 10 Sprints**.
 * Switch between the **chart** and **table** views, or export to Excel.

@@ -4,11 +4,11 @@ description: >-
   and other project management tools.
 ---
 
-# Project Analytics
+# Projects & Boards
 
-Project Analytics analyzes work items from Jira, Azure Boards, and supported project management systems. Depending on the data-source configuration, metrics are calculated by work-item count, effort, story points, or time estimation.
+Projects & Boards analyzes work items from Jira, Azure Boards, and supported project management systems. Depending on the data-source configuration, metrics are calculated by work-item count, effort, story points, or time estimation.
 
-See [Project Analytics - Metric Definitions](https://docs.oobeya.io/project-analytics/project-analytics-metric-definitions).
+See [Projects & Boards - Metric Definitions](https://docs.oobeya.io/project-analytics/project-analytics-metric-definitions).
 
 ### Board-Level Metrics
 

@@ -6,7 +6,7 @@ description: >-
 
 # ServiceNow Integration
 
-ServiceNow is an IT service management platform where teams record incidents and change requests. Oobeya reads these records as work items for Project Analytics. ServiceNow is in the **Project Management** category of the Integrations page.
+ServiceNow is an IT service management platform where teams record incidents and change requests. Oobeya reads these records as work items for Projects & Boards. ServiceNow is in the **Project Management** category of the Integrations page.
 
 ### 1. Prepare a ServiceNow user
 
@@ -43,5 +43,5 @@ Changing one of these settings resets the analysis, so its results change.
 
 ### **Next Steps**
 
-* [Project Analytics](https://docs.oobeya.io/project-analytics/project-analytics)
+* [Projects & Boards](https://docs.oobeya.io/project-analytics/project-analytics)
 * [Network Access Requirements](https://docs.oobeya.io/integrations/network-access-requirements)

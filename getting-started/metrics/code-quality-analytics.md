@@ -4,9 +4,9 @@ description: >-
   from SonarQube or SonarCloud.
 ---
 
-# Code Quality Analytics
+# Quality & Security
 
-Code Quality Analytics uses SonarQube or SonarCloud data to show technical debt, security, reliability, maintainability, and codebase health. It also includes the Total Code Quality Index (TCQI).
+Quality & Security uses SonarQube or SonarCloud data to show technical debt, security, reliability, maintainability, and codebase health. It also includes the Total Code Quality Index (TCQI).
 
 See [Total Code Quality Index](https://docs.oobeya.io/quality-analytics/total-code-quality-index-tcqi).
 

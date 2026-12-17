@@ -4,12 +4,12 @@ icon: octagon-minus
 
 # Git Analytics Exclusions
 
-Gitwiser allows you to fine-tune your analytics by excluding unnecessary files, directories, or specific commits from the analysis. This ensures metrics are focused on meaningful contributions. Exclusions can be applied at a global level, repository level, or commit level.
+Oobeya allows you to fine-tune your analytics by excluding unnecessary files, directories, or specific commits from the analysis. This ensures metrics are focused on meaningful contributions. Exclusions can be applied at a global level, repository level, or commit level.
 
 | Example              | Scope                                                              |
 | -------------------- | ------------------------------------------------------------------ |
-| \*\*/\*.xml          | Excludes all _xml_ files from Gitwiser analysis.                   |
-| \*\*/data.json       | Excludes all _data.json_ files from Gitwiser analysis.             |
+| \*\*/\*.xml          | Excludes all _xml_ files from Git analysis.                        |
+| \*\*/data.json       | Excludes all _data.json_ files from Git analysis.                  |
 | \*\*/\*sample\*/\*\* | Excludes directories that include "_sample_" in their folder name. |
 
 ***
@@ -23,7 +23,7 @@ Admins can define exclusion patterns that apply to all repositories across the p
 * In the **Exclusion List**, add glob patterns such as:\
   \*\*/_.aac → excludes all .aac files_\
   _\*\*/_.apng → excludes all .apng files
-* Toggle **Reset Existing Analyses** if you want Gitwiser to reanalyze existing data based on new patterns.
+* Toggle **Reset Existing Analyses** if you want Oobeya to reanalyze existing data based on new patterns.
 
 📌 These exclusions are global and affect all repos.
 
@@ -45,7 +45,7 @@ You can configure exclusion patterns for a specific repository.
 **If the analysis already exists:**
 
 * Go to:\
-  **Gitwiser & DORA Metrics** → select the repository → **Git Analytics**
+  **Coding, Review & Delivery** → select the repository → **Git Analytics**
 * Click the **three dots** (⋯) in the top-right corner of the **Git Analytics** page
 * Select **Update Analysis**
 * You'll be able to edit exclusion patterns here
@@ -59,7 +59,7 @@ You can configure exclusion patterns for a specific repository.
 Specific commits can also be manually excluded from analytics.
 
 * Navigate to:\
-  **Gitwiser & DORA Metrics** → select the repository → **Git Analytics**
+  **Coding, Review & Delivery** → select the repository → **Git Analytics**
 * Scroll to the **Contributions During the Selected Period** section
 * Click **Exclude** next to the commit(s) you want to exclude
 * Excluded commits appear in the **Excluded Commits** section at the bottom
@@ -72,4 +72,4 @@ Specific commits can also be manually excluded from analytics.
 
 #### Conclusion
 
-Using **Git Analytics Exclusions** effectively helps ensure your metrics reflect meaningful contributions by filtering out noise like binary files, test data, or irrelevant commits. Whether you're applying exclusions globally, per repository, or at the commit level, these tools give you full control over the scope of your analysis in Gitwiser. For best results, review and refine your exclusion patterns regularly based on your team's workflow.
+Using **Git Analytics Exclusions** effectively helps ensure your metrics reflect meaningful contributions by filtering out noise like binary files, test data, or irrelevant commits. Whether you're applying exclusions globally, per repository, or at the commit level, these tools give you full control over the scope of your analysis in Oobeya. For best results, review and refine your exclusion patterns regularly based on your team's workflow.

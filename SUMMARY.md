@@ -5,19 +5,19 @@
 * [Welcome to Oobeya!](README.md)
 * [Oobeya Quick Onboarding Guide](getting-started/oobeya-quick-onboarding-guide.md)
 * [Metrics List](getting-started/metrics/README.md)
-  * [Project Analytics](getting-started/metrics/project-analytics.md)
-  * [Development Analytics](getting-started/metrics/development-analytics.md)
+  * [Projects & Boards](getting-started/metrics/project-analytics.md)
+  * [Git Analytics](getting-started/metrics/development-analytics.md)
   * [Pull Request Analytics](getting-started/metrics/pull-request-analytics.md)
   * [Delivery Analytics and DORA Metrics](getting-started/metrics/delivery-analytics-and-dora-metrics.md)
   * [AI Coding Assistant Impact](getting-started/metrics/ai-coding-assistant-impact.md)
   * [AI Cost and Credits](getting-started/metrics/ai-cost-and-credits.md)
-  * [Code Quality Analytics](getting-started/metrics/code-quality-analytics.md)
+  * [Quality & Security](getting-started/metrics/code-quality-analytics.md)
   * [Application Performance Metrics](getting-started/metrics/application-performance-metrics.md)
-  * [Test Analytics](getting-started/metrics/test-analytics.md)
-  * [Document Analytics for Confluence](getting-started/metrics/document-analytics-for-confluence.md)
+  * [Test Management](getting-started/metrics/test-analytics.md)
+  * [Documents (Confluence)](getting-started/metrics/document-analytics-for-confluence.md)
   * [Resource Allocation](getting-started/metrics/resource-allocation.md)
-  * [Bug Report](getting-started/metrics/bug-report.md)
-  * [Activity Heatmap](getting-started/metrics/activity-heatmap.md)
+  * [Bugs & Defects](getting-started/metrics/bug-report.md)
+  * [Dev Activities](getting-started/metrics/activity-heatmap.md)
   * [Gamification](getting-started/metrics/gamification.md)
   * [Team Scorecards, Developer Profiles, and Dashboards](getting-started/metrics/team-scorecards-developer-profiles-and-dashboards.md)
   * [Engineering Insights and Symptoms](getting-started/metrics/engineering-insights-and-symptoms.md)
@@ -96,32 +96,53 @@
   * [Updating and Deleting Data Sources](integrations/adding-new-integration/updating-and-deleting-data-sources.md)
 * [Network Access Requirements](integrations/network-access-requirements.md)
 
-## ADMINISTRATION
+## Dashboards
 
-* [User Management, Single Sign-On, Auth Settings](administration/user-management-single-sign-on-auth-settings/README.md)
-  * [Keycloak Integration](administration/user-management-single-sign-on-auth-settings/keycloak-integration.md)
-  * [Microsoft Entra (Azure AD) Integration](administration/user-management-single-sign-on-auth-settings/azure-ad-integration.md)
-  * [LDAP / Active Directory Integration](administration/user-management-single-sign-on-auth-settings/configuring-ldap-active-directory.md)
-  * [Importing a New User From LDAP / Active Directory](administration/user-management-single-sign-on-auth-settings/importing-a-new-user-from-ldap-ad.md)
-  * [Bulk User Import in Oobeya Using CSV](administration/user-management-single-sign-on-auth-settings/bulk-user-import-in-oobeya-using-csv.md)
-  * [Adding a New User](administration/user-management-single-sign-on-auth-settings/adding-a-new-user.md)
-  * [Deactivating a User](administration/user-management-single-sign-on-auth-settings/deactivating-a-user.md)
-  * [Understanding Roles in Oobeya](administration/user-management-single-sign-on-auth-settings/understanding-roles-in-oobeya.md)
-  * [Okta Integration](administration/user-management-single-sign-on-auth-settings/okta-integration.md)
-* [License Management](administration/license-management/README.md)
-  * [Updating The License Key](administration/license-management/updating-the-license-key.md)
-* [Automated Reanalysis for Analytics](administration/automated-reanalysis-for-analytics.md)
-* [Administration Settings](administration/administration-settings.md)
-* [API Keys](administration/api-keys.md)
+```yaml
+hidden: true
+```
 
-## AI Impact
+* [Adding A New Dashboard](dashboards/creating-a-new-dashboard.md)
+* [Adding A New Widget](dashboards/adding-a-new-widget.md)
+* [Updating And Deleting Widgets](dashboards/updating-and-deleting-widgets.md)
+* [Widgets](dashboards/widgets/README.md)
+  * [Adding Jira Sprint Progress Widget](dashboards/widgets/adding-jira-sprint-progress-widget.md)
+  * [Adding Jira Board Metrics Widget (Metrics With JQL)](dashboards/widgets/adding-jira-board-metrics-widget-metrics-with-jql.md)
+  * [Test Quality Report Widget](dashboards/widgets/test-quality-report-widget.md)
 
-* [AI Impact Overview](ai-impact/ai-impact-overview.md)
-* [AI Usage](ai-impact/ai-usage.md)
-* [AI Cost & Credits](ai-impact/ai-cost-and-credits.md)
-* [GitHub Copilot - AI Impact](ai-impact/github-copilot-ai-impact.md)
-* [Claude Code - AI Impact](ai-impact/claude-code-ai-impact/README.md)
-  * [Oobeya Collector Installation (Docker)](ai-impact/claude-code-ai-impact/oobeya-collector-installation-docker.md)
+## PROFILES  <a href="#scorecards" id="scorecards"></a>
+
+* [Introduction](scorecards/introduction.md)
+* [Adding A Profile](scorecards/adding-a-profile.md)
+* [Developer Scorecard](scorecards/individual-scorecards.md)
+* [Adding A Related Account Information To Oobeya Profile](scorecards/adding-a-related-account-information-to-oobeya-profile.md)
+
+## Team Health
+
+* [Team Health](team-health/team-health-overview.md)
+* [Adding A Team](team-health/adding-a-team.md)
+* [Team Scorecard](team-health/team-scorecards.md)
+* [Project Analytics (Scrum Teams) Widget](team-health/project-analytics-scrum-teams-widget.md)
+* [Developer Onboarding Metrics Widget](team-health/developer-onboarding-metrics-widget.md)
+* [Updating Team Scorecard configuration to display DORA Metrics](team-health/updating-team-scorecard-configuration-to-display-dora-metrics.md)
+
+## Organization Stats <a href="#organization" id="organization"></a>
+
+* [Organization Stats](organization/organization.md)
+
+## Resource Allocation <a href="#allocations" id="allocations"></a>
+
+* [Resource Allocation (Kaynak Tahsisi)](allocations/resource-allocation-tr.md)
+* [Resource Allocation](allocations/resource-allocation.md)
+
+## Trend Reports
+
+* [Trend Reports](trend-reports/trend-reports.md)
+
+## Bugs & Defects <a href="#bug-report" id="bug-report"></a>
+
+* [Bugs & Defects Modülü](bug-report/bug-report-modulu.md)
+* [Bugs & Defects](bug-report/bug-report.md)
 
 ## TEAM INSIGHTS & SYMPTOMS
 
@@ -143,27 +164,41 @@
   * [S16 - Unused Data Sources](team-insights-and-symptoms/symptoms-catalog/s16-unused-data-sources.md)
 * [Engineering Benchmarks](team-insights-and-symptoms/engineering-benchmarks.md)
 
-## DevEx Surveys
+## AI Hub <a href="#ai-impact" id="ai-impact"></a>
 
-* [DevEx Surveys](devex-surveys/devex-surveys.md)
+* [AI Impact Overview](ai-impact/ai-impact-overview.md)
+* [AI Usage](ai-impact/ai-usage.md)
+* [AI Cost & Credits](ai-impact/ai-cost-and-credits.md)
+* [GitHub Copilot - AI Impact](ai-impact/github-copilot-ai-impact.md)
+* [Claude Code - AI Impact](ai-impact/claude-code-ai-impact/README.md)
+  * [Oobeya Collector Installation (Docker)](ai-impact/claude-code-ai-impact/oobeya-collector-installation-docker.md)
 
-## GAMIFICATION
+## Documents <a href="#document-analytics" id="document-analytics"></a>
 
-* [Gamification (Oyunlaştırma)](gamification/gamification-tr.md)
-* [Gamification](gamification/gamification.md)
+* [Documents (Confluence)](document-analytics/document-analytics-confluence.md)
 
-## DEVELOPMENT ANALYTICS - GITWISER <a href="#gitwiser-repo-analytics" id="gitwiser-repo-analytics"></a>
+## Projects & Boards <a href="#project-analytics" id="project-analytics"></a>
+
+* [Projects & Boards - Metric Definitions](project-analytics/project-analytics-metric-definitions.md)
+* [Projects & Boards](project-analytics/project-analytics/README.md)
+  * [Starting a Board Analysis](project-analytics/project-analytics/starting-an-agile-board-analysis.md)
+  * [Board Overview](project-analytics/project-analytics/board-overview.md)
+  * [Sprint Reports](project-analytics/project-analytics/sprint-reports.md)
+  * [Updating a Board Analysis](project-analytics/project-analytics/updating-an-agile-board-analysis.md)
+* [Best practices for integrating Oobeya with Azure DevOps Scrum Boards](project-analytics/best-practices-for-integrating-oobeya-with-azure-devops-scrum-boards.md)
+
+## Coding, Review & Delivery <a href="#gitwiser-repo-analytics" id="gitwiser-repo-analytics"></a>
 
 * [Git Analytics - Metric Definitions](gitwiser-repo-analytics/git-analytics-metric-definitions/README.md)
   * [Coding Impact Score](gitwiser-repo-analytics/git-analytics-metric-definitions/coding-impact-score.md)
   * [Impact Ratio (team-level)](gitwiser-repo-analytics/git-analytics-metric-definitions/impact-ratio-team-level.md)
 * [Settings for Git Analytics](gitwiser-repo-analytics/settings-for-git-analytics/README.md)
-  * [Setting Up Development Analytics And DORA Metrics](gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics.md)
+  * [Setting Up Coding, Review & Delivery and DORA Metrics](gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics.md)
   * [Git Analytics Exclusions](gitwiser-repo-analytics/settings-for-git-analytics/git-analytics-exclusions.md)
-  * [Setting Automated Reanalyze For Gitwiser](gitwiser-repo-analytics/settings-for-git-analytics/setting-automated-reanalyze-for-gitwiser.md)
+  * [Setting Up Automated Reanalysis for Git Analytics](gitwiser-repo-analytics/settings-for-git-analytics/setting-automated-reanalyze-for-gitwiser.md)
   * [Merging Contributor Accounts](gitwiser-repo-analytics/settings-for-git-analytics/merging-contributor-accounts.md)
 * [Deployment Analytics (DORA Metrics)](gitwiser-repo-analytics/deployment-analytics-dora-metrics/README.md)
-  * [How To Start Deployment Analytics (DORA Metrics) For An Existing Gitwiser Analysis](gitwiser-repo-analytics/deployment-analytics-dora-metrics/how-to-start-deployment-analytics-dora-metrics-for-an-existing-gitwiser-analysis.md)
+  * [How To Start Deployment Analytics (DORA Metrics) For An Existing Git Analysis](gitwiser-repo-analytics/deployment-analytics-dora-metrics/how-to-start-deployment-analytics-dora-metrics-for-an-existing-gitwiser-analysis.md)
 
 ## DORA Metrics <a href="#deployment-analytics" id="deployment-analytics"></a>
 
@@ -176,48 +211,107 @@
 * [How To Calculate DORA Metrics for GitHub](deployment-analytics/how-to-calculate-dora-metrics-for-github.md)
 * [How To Calculate DORA Metrics for Azure DevOps](deployment-analytics/how-to-calculate-dora-metrics-for-azure-devops.md)
 
-## Project Analytics
-
-* [Project Analytics - Metric Definitions](project-analytics/project-analytics-metric-definitions.md)
-* [Project Analytics](project-analytics/project-analytics/README.md)
-  * [Starting an Agile Board Analysis](project-analytics/project-analytics/starting-an-agile-board-analysis.md)
-  * [Board Overview](project-analytics/project-analytics/board-overview.md)
-  * [Sprint Reports](project-analytics/project-analytics/sprint-reports.md)
-  * [Updating an Agile Board Analysis](project-analytics/project-analytics/updating-an-agile-board-analysis.md)
-* [Best practices for integrating Oobeya with Azure DevOps Scrum Boards](project-analytics/best-practices-for-integrating-oobeya-with-azure-devops-scrum-boards.md)
-
-## Bug Report
-
-* [Bug Report Modülü](bug-report/bug-report-modulu.md)
-* [Bug Report](bug-report/bug-report.md)
-
-## Document Analytics
-
-* [Document Analytics (Confluence)](document-analytics/document-analytics-confluence.md)
-
-## QUALITY ANALYTICS
+## Quality & Security <a href="#quality-analytics" id="quality-analytics"></a>
 
 * [Total Code Quality Index (TCQI)](quality-analytics/total-code-quality-index-tcqi.md)
 * [Code Quality Index (TCQI & PCQI) \[TR\]](quality-analytics/code-quality-index-tcqi-and-pcqi-tr.md)
 
-## ALLOCATIONS
+## Test Management <a href="#test-analytics" id="test-analytics"></a>
 
-* [Resource Allocation (Kaynak Tahsisi)](allocations/resource-allocation-tr.md)
-* [Resource Allocation](allocations/resource-allocation.md)
+```yaml
+hidden: true
+```
 
-## Activity Heatmap
+* [1. Yeni Test Analizi Oluşturma](test-analytics/yeni-test-analizi-olusturma.md)
+* [2. Test Management – Admin Settings](test-analytics/test-analytics-admin-ayarlari.md)
+* [3. Takım Eşlemesi (Team Mapping)](test-analytics/takim-eslemesi.md)
+* [Test Otomasyon Metrikleri ve API Dokümanı](test-analytics/test-otomasyon-metrikleri-ve-api-dokumani.md)
 
-* [Aktivite Isı Haritası (Activity Heatmap)](activity-heatmap/aktivite-isi-haritasi.md)
-* [Activity Heatmap](activity-heatmap/activity-heatmap.md)
+## Problem Management <a href="#problem-analytics" id="problem-analytics"></a>
 
-## Team Health
+* [Problem Management](problem-analytics/problem-analytics.md)
 
-* [Team Health](team-health/team-health-overview.md)
-* [Adding A Team](team-health/adding-a-team.md)
-* [Team Scorecard](team-health/team-scorecards.md)
-* [Project Analytics (Scrum Teams) Widget](team-health/project-analytics-scrum-teams-widget.md)
-* [Developer Onboarding Metrics Widget](team-health/developer-onboarding-metrics-widget.md)
-* [Updating Team Scorecard configuration to display DORA Metrics](team-health/updating-team-scorecard-configuration-to-display-dora-metrics.md)
+## Dev Activities <a href="#activity-heatmap" id="activity-heatmap"></a>
+
+* [Dev Activities (Aktivite Isı Haritası)](activity-heatmap/aktivite-isi-haritasi.md)
+* [Dev Activities](activity-heatmap/activity-heatmap.md)
+
+## GAMIFICATION
+
+* [Gamification (Oyunlaştırma)](gamification/gamification-tr.md)
+* [Gamification](gamification/gamification.md)
+
+## DevEx Surveys
+
+* [DevEx Surveys](devex-surveys/devex-surveys.md)
+
+## ADMINISTRATION
+
+* [User Management, Single Sign-On, Auth Settings](administration/user-management-single-sign-on-auth-settings/README.md)
+  * [Keycloak Integration](administration/user-management-single-sign-on-auth-settings/keycloak-integration.md)
+  * [Microsoft Entra (Azure AD) Integration](administration/user-management-single-sign-on-auth-settings/azure-ad-integration.md)
+  * [LDAP / Active Directory Integration](administration/user-management-single-sign-on-auth-settings/configuring-ldap-active-directory.md)
+  * [Importing a New User From LDAP / Active Directory](administration/user-management-single-sign-on-auth-settings/importing-a-new-user-from-ldap-ad.md)
+  * [Bulk User Import in Oobeya Using CSV](administration/user-management-single-sign-on-auth-settings/bulk-user-import-in-oobeya-using-csv.md)
+  * [Adding a New User](administration/user-management-single-sign-on-auth-settings/adding-a-new-user.md)
+  * [Deactivating a User](administration/user-management-single-sign-on-auth-settings/deactivating-a-user.md)
+  * [Understanding Roles in Oobeya](administration/user-management-single-sign-on-auth-settings/understanding-roles-in-oobeya.md)
+  * [Okta Integration](administration/user-management-single-sign-on-auth-settings/okta-integration.md)
+* [License Management](administration/license-management/README.md)
+  * [Updating The License Key](administration/license-management/updating-the-license-key.md)
+* [Automated Reanalysis for Analytics](administration/automated-reanalysis-for-analytics.md)
+* [Administration Settings](administration/administration-settings.md)
+* [API Keys](administration/api-keys.md)
+
+## ALERTS & NOTIFICATIONS
+
+```yaml
+hidden: true
+```
+
+* [Adding Notifications for Slack](alerts-and-notifications/adding-notifications-for-slack.md)
+* [Adding Notifications for MS Teams](alerts-and-notifications/adding-notifications-for-ms-teams.md)
+* [How to Retrieve Resource Utilization Data](alerts-and-notifications/how-to-retrieve-resource-utilization-data.md)
+
+## USE CASES
+
+* [Proactive Issue Detection (Engineering Insights)](use-cases/proactive-issue-detection.md)
+* [Optimizing Team and Resource Utilization](use-cases/optimizing-team-and-resource-utilization.md)
+* [Gamification for Engineering KPIs](use-cases/gamification-for-engineering-kpis.md)
+* [Measuring the Impact of AI Coding Assistants](use-cases/measuring-the-impact-of-ai-coding-assistants.md)
+* [Measuring and Improving Test Efficiency with Oobeya Test Management](use-cases/measuring-test-efficiency.md)
+
+## Best Practices
+
+* [Configuring Git Author Tracking in SonarQube](best-practices/configuring-git-author-tracking-in-sonarqube.md)
+* [Azure DevOps Guides](best-practices/azure-devops-guides.md)
+
+## API REFERENCE
+
+* [Oobeya REST API](api-reference/oobeya-rest-api.md)
+* ```yaml
+  type: builtin:openapi
+  props:
+    models: true
+    downloadLink: true
+    grouping: by-tag
+  dependencies:
+    spec:
+      ref:
+        kind: openapi
+        spec: oobeya-rest-api
+  ```
+
+## SECURITY
+
+* [Security at Oobeya](security/security-at-oobeya.md)
+* [Security at Oobeya](https://oobeya.io/security)
+* [Oobeya Managed SaaS](security/oobeya-managed-saas.md)
+
+## SUPPORT
+
+* [Support Request Workflow](support/support-request-workflow.md)
+* [Customer Success & Support Guide](support/customer-success-and-support-guide.md)
 
 ## PRODUCT DOCS <a href="#product" id="product"></a>
 
@@ -247,102 +341,8 @@ hidden: true
   * [QAD-1.0 - 1.4](product/release-notes/qad-1.0-1.4.md)
 * [Developer Experience Metrics](product/developer-experience-metrics.md)
 
-## Test Analytics
-
-```yaml
-hidden: true
-```
-
-* [1. Yeni Test Analizi Oluşturma](test-analytics/yeni-test-analizi-olusturma.md)
-* [2. Test Analytics – Admin Settings](test-analytics/test-analytics-admin-ayarlari.md)
-* [3. Takım Eşlemesi (Team Mapping)](test-analytics/takim-eslemesi.md)
-* [Test Otomasyon Metrikleri ve API Dokümanı](test-analytics/test-otomasyon-metrikleri-ve-api-dokumani.md)
-
 ## Guides
 
 ```yaml
 hidden: true
 ```
-
-## PROFILES  <a href="#scorecards" id="scorecards"></a>
-
-* [Introduction](scorecards/introduction.md)
-* [Adding A Profile](scorecards/adding-a-profile.md)
-* [Developer Scorecard](scorecards/individual-scorecards.md)
-* [Adding A Related Account Information To Oobeya Profile](scorecards/adding-a-related-account-information-to-oobeya-profile.md)
-
-## Organization
-
-* [Organization](organization/organization.md)
-
-## Trend Reports
-
-* [Trend Reports](trend-reports/trend-reports.md)
-
-## Problem Analytics
-
-* [Problem Analytics](problem-analytics/problem-analytics.md)
-
-## USE CASES
-
-* [Proactive Issue Detection (Engineering Insights)](use-cases/proactive-issue-detection.md)
-* [Optimizing Team and Resource Utilization](use-cases/optimizing-team-and-resource-utilization.md)
-* [Gamification for Engineering KPIs](use-cases/gamification-for-engineering-kpis.md)
-* [Measuring the Impact of AI Coding Assistants](use-cases/measuring-the-impact-of-ai-coding-assistants.md)
-* [Measuring and Improving Test Efficiency with Oobeya Test Analytics](use-cases/measuring-test-efficiency.md)
-
-## Best Practices
-
-* [Configuring Git Author Tracking in SonarQube](best-practices/configuring-git-author-tracking-in-sonarqube.md)
-* [Azure DevOps Guides](best-practices/azure-devops-guides.md)
-
-## CUSTOM DASHBOARDS <a href="#dashboards" id="dashboards"></a>
-
-```yaml
-hidden: true
-```
-
-* [Adding A New Dashboard](dashboards/creating-a-new-dashboard.md)
-* [Adding A New Widget](dashboards/adding-a-new-widget.md)
-* [Updating And Deleting Widgets](dashboards/updating-and-deleting-widgets.md)
-* [Widgets](dashboards/widgets/README.md)
-  * [Adding Jira Sprint Progress Widget](dashboards/widgets/adding-jira-sprint-progress-widget.md)
-  * [Adding Jira Board Metrics Widget (Metrics With JQL)](dashboards/widgets/adding-jira-board-metrics-widget-metrics-with-jql.md)
-  * [Test Quality Report Widget](dashboards/widgets/test-quality-report-widget.md)
-
-## ALERTS & NOTIFICATIONS
-
-```yaml
-hidden: true
-```
-
-* [Adding Notifications for Slack](alerts-and-notifications/adding-notifications-for-slack.md)
-* [Adding Notifications for MS Teams](alerts-and-notifications/adding-notifications-for-ms-teams.md)
-* [How to Retrieve Resource Utilization Data](alerts-and-notifications/how-to-retrieve-resource-utilization-data.md)
-
-## API REFERENCE
-
-* [Oobeya REST API](api-reference/oobeya-rest-api.md)
-* ```yaml
-  type: builtin:openapi
-  props:
-    models: true
-    downloadLink: true
-    grouping: by-tag
-  dependencies:
-    spec:
-      ref:
-        kind: openapi
-        spec: oobeya-rest-api
-  ```
-
-## SECURITY
-
-* [Security at Oobeya](security/security-at-oobeya.md)
-* [Security at Oobeya](https://oobeya.io/security)
-* [Oobeya Managed SaaS](security/oobeya-managed-saas.md)
-
-## SUPPORT
-
-* [Support Request Workflow](support/support-request-workflow.md)
-* [Customer Success & Support Guide](support/customer-success-and-support-guide.md)

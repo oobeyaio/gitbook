@@ -19,6 +19,8 @@ layout:
     visible: true
   actions:
     visible: true
+  anchors:
+    visible: true
 ---
 
 # Resource Allocation (Kaynak Tahsisi)
@@ -31,7 +33,7 @@ Bu modül, yöneticilerin&#x20;
 * **Aşırı** **veya** **yetersiz** **yüklenen** takımları ve takım üyelerini tespit etmesine,
 * **Kaynak planlamasını daha sağlıklı yapmasına** yardımcı olur.
 
-<figure><img src="../.gitbook/assets/Screenshot 2025-07-31 at 14.25.10.png" alt=""><figcaption><p>Resource Allocations Module</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/Screenshot 2025-07-31 at 14.25.10.png" alt=""><figcaption><p>Resource Allocation Module</p></figcaption></figure>
 
 ***
 
@@ -40,17 +42,17 @@ Bu modül, yöneticilerin&#x20;
 Resource Allocation modülünü kullanmadan önce aşağıdaki şartların sağlandığından emin olun:
 
 * [x] **Proje yönetim aracı entegrasyonu aktif durumda olmalı:**\
-  Bu modül, Jira veya Azure Boards gibi proje yönetim araçlarına bağlanarak verileri Oobeya'nın AgileSpace modülü üzerinden çeker.&#x20;
-* [x] **Projeler AgileSpace üzerinde analiz edilmiş olmalı:**\
-  Jira veya Azure Boards projelerinizin AgileSpace modülünde aktif olarak analiz edildiğinden emin olun.
+  Bu modül, Jira veya Azure Boards gibi proje yönetim araçlarına bağlanarak verileri Oobeya'nın Projects & Boards modülü üzerinden çeker.&#x20;
+* [x] **Projeler Projects & Boards üzerinde analiz edilmiş olmalı:**\
+  Jira veya Azure Boards projelerinizin Projects & Boards modülünde aktif olarak analiz edildiğinden emin olun.
 * [x] **Contributors profilleri oluşturulmuş olmalı:**\
   Proje teslimat sürecine dahil olan her kullanıcının Oobeya'da bir katkıcı (contributor) profili olmalıdır.
 * [x] **Hesaplar birleştirilmiş (gerekiyorsa) olmalı:**\
   Jira/Azure Boards üzerindeki mükerrer kullanıcı hesapları birleştirilmelidir. Aksi halde hesaplamalarda eksiklikler oluşabilir.
 * [x] **Kapsama dahil edilmiş roller seçilmiş olmalı:**\
-  Sadece belirli roller (örn. Developer) hesaplamalara dahil edilir. Rolleri `Administration > Resource Allocations` menüsünden yönetebilirsiniz. Detaylar [aşağıda](resource-allocation-tr.md#admin-ayarlari) açıklanmıştır.
+  Sadece belirli roller (örn. Developer) hesaplamalara dahil edilir. Rolleri `Administration > Resource Allocation` menüsünden yönetebilirsiniz. Detaylar [aşağıda](resource-allocation-tr.md#admin-ayarlari) açıklanmıştır.
 * [x] **Gereksiz iş öğesi tipleri hariç tutulmuş olmalı:**\
-  Analizin doğruluğunu artırmak için gereksiz iş öğesi tiplerini (örn. soru, yorum) analiz kapsamından hariç turtmak amacıyla `Administration > AgileSpace > Work Item Type Exclusion` bölümünden filtreleme yapabilirsiniz.
+  Analizin doğruluğunu artırmak için gereksiz iş öğesi tiplerini (örn. soru, yorum) analiz kapsamından hariç turtmak amacıyla `Administration > Projects & Boards > Work Item Type Exclusion` bölümünden filtreleme yapabilirsiniz.
 
 ***
 
@@ -118,7 +120,7 @@ Takım Ortalama Kapasitesi = Teslim Edilen İş Sayısı / Katılımcı Sayısı
 | > %130                              | Aşırı Yüklenmiş (Overloaded)                |
 
 {% hint style="info" %}
-Bu varsayılar eşik değerler, `Administration > Resource Allocations` menüsünden özelleştirilebilir.
+Bu varsayılar eşik değerler, `Administration > Resource Allocation` menüsünden özelleştirilebilir.
 {% endhint %}
 
 <figure><img src="../.gitbook/assets/image (473).png" alt=""><figcaption><p>Resource Status</p></figcaption></figure>
@@ -153,8 +155,8 @@ Bu, Ayşe’nin zamanının %50’sini Proje A’ya ayırdığı anlamına gelir
 
 ### Ek Bilgiler
 
-* Veriler AgileSpace (Oobeya’nın Agile analiz modülü) üzerinden alınır.
-* Sadece seçili roller (örn. Developer) hesaplamalara dahil edilir. Bu roller `Administration > Resource Allocations` üzerinden düzenlenebilir.
+* Veriler Projects & Boards (Oobeya’nın Agile analiz modülü) üzerinden alınır.
+* Sadece seçili roller (örn. Developer) hesaplamalara dahil edilir. Bu roller `Administration > Resource Allocation` üzerinden düzenlenebilir.
 * Modülde **İş Sayısı (Item Count)** ve **Effort (story points ya da süre tahmini)** arasında geçiş yapılabilir.
 * Doğru analiz sonuçları için Oobeya'da kullanıcı profilleri (contributor profile) oluşturulmalı ve gerekiyor ise hesap birleştirme (account merge) işlemleri tamamlanmalıdır.
 

@@ -51,7 +51,7 @@ The **Delivery Pipeline** splits the team's work into four stages. Each stage ca
 | **Code Quality**       | Open issues                        | Code quality from SonarQube: Code Quality & Technical Debt Trends, [Total Code Quality Index](https://docs.oobeya.io/quality-analytics/total-code-quality-index-tcqi), and TCQI Breakdown.                                                                                                                                                                                                                |
 | **Delivery**           | Deployment frequency               | [DORA metrics](https://docs.oobeya.io/deployment-analytics/dora-metrics-introduction) for production and development pipelines: Lead Time for Changes broken down into Development Time, Waiting For Deploy, and Deployment Time; Change Failure Rate; Deployment Frequency; Time to Restore Service; a deployment frequency chart; and DORA Metrics by Teams.                                            |
 
-Teams that have Fortify, Veracode, Dynatrace, Azure Application Insights, or Test Analytics configured also see their security, monitoring, and test widgets.
+Teams that have Fortify, Veracode, Dynatrace, Azure Application Insights, or Test Management configured also see their security, monitoring, and test widgets.
 
 ### Symptoms
 
@@ -68,24 +68,24 @@ The scorecard configuration decides which analyses feed the scorecard. Open it w
 3. Click **Save**. **Reset Tab** discards the changes of the current module. The footer shows **Unsaved changes** until you save and **All modules synced** after.
 4. Click **View Team Scorecard** to go back to the scorecard.
 
-| Module                                          | What you select                                                                                                                                                                 |
-| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Analyses**                                    | Git repositories (Development Analytics) of the team. Repositories the team's developers committed to in the last 6 months are preselected. Required for the Development stage. |
-| **Deployments**                                 | Deployment analyses (pipelines and environments) of the team. Required for DORA metrics in the Delivery stage.                                                                  |
-| **Agile Boards**                                | Board analyses of the team. Boards the team members worked on in the last 3 months are preselected.                                                                             |
-| **Testing** > **Test Projects**                 | Test Analytics project analyses.                                                                                                                                                |
-| **Testing** > **Automation Coverage**           | Automation coverage software modules.                                                                                                                                           |
-| **Code Quality** > **Unit Test Coverage**       | SonarQube data sources, projects, and branches used for the team's unit test coverage.                                                                                          |
-| **Code Quality** > **TCQI Projects**            | SonarQube data source, code quality projects, and unit test projects for the TCQI calculation.                                                                                  |
-| **Monitoring** > **Dynatrace**                  | Dynatrace applications or services.                                                                                                                                             |
-| **Monitoring** > **Azure Application Insights** | The Application Insights resource for Apdex Score, Error Rate, and Response Time.                                                                                               |
-| **Security** > **Fortify**                      | Fortify applications and versions.                                                                                                                                              |
-| **Working Branch**                              | Branches used for symptom detection and pull request size. If none is selected, all branches are analyzed.                                                                      |
+| Module                                          | What you select                                                                                                                                                                     |
+| ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Analyses**                                    | Git repositories (Coding, Review & Delivery) of the team. Repositories the team's developers committed to in the last 6 months are preselected. Required for the Development stage. |
+| **Deployments**                                 | Deployment analyses (pipelines and environments) of the team. Required for DORA metrics in the Delivery stage.                                                                      |
+| **Agile Boards**                                | Board analyses of the team. Boards the team members worked on in the last 3 months are preselected.                                                                                 |
+| **Testing** > **Test Projects**                 | Test Management project analyses.                                                                                                                                                   |
+| **Testing** > **Automation Coverage**           | Automation coverage software modules.                                                                                                                                               |
+| **Code Quality** > **Unit Test Coverage**       | SonarQube data sources, projects, and branches used for the team's unit test coverage.                                                                                              |
+| **Code Quality** > **TCQI Projects**            | SonarQube data source, code quality projects, and unit test projects for the TCQI calculation.                                                                                      |
+| **Monitoring** > **Dynatrace**                  | Dynatrace applications or services.                                                                                                                                                 |
+| **Monitoring** > **Azure Application Insights** | The Application Insights resource for Apdex Score, Error Rate, and Response Time.                                                                                                   |
+| **Security** > **Fortify**                      | Fortify applications and versions.                                                                                                                                                  |
+| **Working Branch**                              | Branches used for symptom detection and pull request size. If none is selected, all branches are analyzed.                                                                          |
 
 The modules you see depend on the integrations connected on the [Integrations](https://docs.oobeya.io/integrations/adding-new-integration) page. Data from a module appears only after its analysis has run at least once.
 
 {% hint style="info" %}
-To show DORA metrics for a team, select the team's pipelines in the **Deployments** module and save. The deployment analyses must exist first: see [Setting Up Development Analytics And DORA Metrics](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics).
+To show DORA metrics for a team, select the team's pipelines in the **Deployments** module and save. The deployment analyses must exist first: see [Setting Up Coding, Review & Delivery and DORA Metrics](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics).
 {% endhint %}
 
 ### Related

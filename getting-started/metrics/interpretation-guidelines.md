@@ -15,7 +15,7 @@ A single value rarely provides enough context. Review:
 
 ### Do Not Rank Developers Using Activity Volume Alone
 
-Metrics such as commits, code lines, pull requests, or Activity Heatmap scores should not be used alone to evaluate individual performance.
+Metrics such as commits, code lines, pull requests, or Dev Activities scores should not be used alone to evaluate individual performance.
 
 They do not directly measure:
 

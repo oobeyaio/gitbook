@@ -12,7 +12,7 @@ Dış sistemlerden API aracılığıyla toplanan test sonuçlarını işleyerek,
 
 {% hint style="info" %}
 🔗 Manual testler (Xray) için bkz. [Yeni Test Analizi Oluşturma](yeni-test-analizi-olusturma.md)\
-🔗 Global ayarlar için bkz. [Test Analytics – Admin Settings](test-analytics-admin-ayarlari.md)
+🔗 Global ayarlar için bkz. [Test Management – Admin Settings](https://docs.oobeya.io/test-analytics/test-analytics-admin-ayarlari.md)
 {% endhint %}
 
 <figure><img src="../.gitbook/assets/image (490).png" alt=""><figcaption><p>Test Automation Dashboard</p></figcaption></figure>
@@ -96,7 +96,7 @@ Automation verileri işlendiğinde aşağıdaki metrikler otomatik olarak hesapl
 <table><thead><tr><th width="287.94293212890625">Metrik</th><th>Açıklama</th></tr></thead><tbody><tr><td><strong>Automation Coverage (%)</strong></td><td>Otomasyona alınan kod oranı.</td></tr><tr><td><strong>Automation Success Rate (%)</strong></td><td>Geçen senaryoların toplam senaryolara oranı.</td></tr><tr><td><strong>Automation Execution Time (ms)</strong></td><td>Ortalama test yürütme süresi.</td></tr><tr><td><strong>Escaped Defects (%)</strong></td><td>Otomasyonun kaçırdığı hataların oranı.</td></tr><tr><td><strong>Test Efficiency (%)</strong></td><td>Başarılı testlerin toplam testlere oranı.</td></tr></tbody></table>
 
 {% hint style="info" %}
-Bu metriklerin renk durumu (yeşil/kırmızı), Admin Settings sayfasındaki **Metric Thresholds** değerlerine göre belirlenir.
+Bu metriklerin renk durumu (yeşil/kırmızı), Administration > Test Management sayfasındaki **Metric Thresholds** değerlerine göre belirlenir.
 {% endhint %}
 
 ***
@@ -106,7 +106,7 @@ Bu metriklerin renk durumu (yeşil/kırmızı), Admin Settings sayfasındaki **M
 Test Otomasyon analizinden gelen metriklerin takımlara yansıtılması için, ilgili uygulama veya modülün **takım ile ilişkilendirilmesi** gerekmektedir.
 
 **Menü Yolu:**\
-`Insights > Teams > Scorecard > Update > Test Projects`
+`Teams & Organization > Team Health > Scorecard > Update > Test Projects`
 
 Burada, test otomasyon verisini içeren projeler takımla eşleştirilmelidir.\
 Detaylı bilgi için bkz. [Takım Eşlemesi](takim-eslemesi.md)

@@ -6,7 +6,7 @@ description: >-
 
 # Gamification
 
-Gamification converts selected Oobeya metrics and manually defined KPIs into configurable points, rounds, leagues, and rankings. It can use metrics from Project Management, Development Analytics, Pull Request Analytics, Code Quality, Security, Engineering Symptoms, and manually defined KPIs.
+Gamification converts selected Oobeya metrics and manually defined KPIs into configurable points, rounds, leagues, and rankings. It can use metrics from Project Management, Git Analytics, Pull Request Analytics, Code Quality, Security, Engineering Symptoms, and manually defined KPIs.
 
 See [Gamification](https://docs.oobeya.io/gamification/gamification).
 

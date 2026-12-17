@@ -5,9 +5,9 @@ description: >-
 icon: bug
 ---
 
-# Bug Report
+# Bugs & Defects
 
-The Oobeya Bug Report module helps you track bug records occurring during your teams' software development processes by collecting data from project management tools such as Jira and Azure Boards. It provides organization and team-level visibility into open and closed bugs. This empowers you to make data-driven decisions that improve software quality and detect bottlenecks at an early stage.
+The Oobeya Bugs & Defects module helps you track bug records occurring during your teams' software development processes by collecting data from project management tools such as Jira and Azure Boards. It provides organization and team-level visibility into open and closed bugs. This empowers you to make data-driven decisions that improve software quality and detect bottlenecks at an early stage.
 
 ### Key Features
 
@@ -23,11 +23,11 @@ The Oobeya Bug Report module helps you track bug records occurring during your t
 
 ### Prerequisites (Admin Settings)
 
-To ensure the Bug Report module functions correctly, certain configurations must be completed in the **Admin Panel**.
+To ensure the Bugs & Defects module functions correctly, certain configurations must be completed in the **Administration**.
 
 #### **1. Category Mapping Settings**
 
-Under `Administration > AgileSpace`, define the relevant issue types (_e.g., Bug, Defect, Problem, Incident, Error_) mapped to the **Bug Fixing** category.
+Under `Administration > Projects & Boards`, define the relevant issue types (_e.g., Bug, Defect, Problem, Incident, Error_) mapped to the **Bug Fixing** category.
 
 {% hint style="warning" %}
 If this mapping is not configured, related work items will not be classified as bugs and won't be reflected in the report.
@@ -100,7 +100,7 @@ Displays a full list of bugs, including:
 
 <summary><strong>Is this module available to all users?</strong></summary>
 
-Yes. The Bug Report Dashboard is available organization-wide. Users can filter results based on the teams to which they belong.
+Yes. The Bugs & Defects Dashboard is available organization-wide. Users can filter results based on the teams to which they belong.
 
 </details>
 
@@ -108,7 +108,7 @@ Yes. The Bug Report Dashboard is available organization-wide. Users can filter r
 
 <summary><strong>Why are severity levels not showing correctly?</strong></summary>
 
-Please verify your severity mapping settings in the Admin Panel. The fields in Jira or Azure Boards might not be correctly matched to Oobeya's categories.
+Please verify your severity mapping settings in Administration. The fields in Jira or Azure Boards might not be correctly matched to Oobeya's categories.
 
 </details>
 
@@ -124,4 +124,4 @@ This might be due to incorrect category mapping or excluded work item types in y
 
 ### Conclusion
 
-The Bug Report module is a powerful tool for teams aiming to streamline issue tracking and improve software quality. When properly configured, it enables clear visibility into bug volume, resolution trends, and risk zones.
+The Bugs & Defects module is a powerful tool for teams aiming to streamline issue tracking and improve software quality. When properly configured, it enables clear visibility into bug volume, resolution trends, and risk zones.

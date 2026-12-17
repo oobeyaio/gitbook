@@ -1,12 +1,12 @@
 ---
 description: >-
-  Connect Confluence Cloud or Confluence Server / Data Center to Oobeya for
-  Document Analytics.
+  Connect Confluence Cloud or Confluence Server / Data Center to Oobeya for the
+  Documents module.
 ---
 
 # Confluence Integration
 
-Oobeya reads space and page metadata from Confluence (creation and update dates, versions, and contributors) and reports documentation health in [Document Analytics](https://docs.oobeya.io/document-analytics/document-analytics-confluence). Both **Confluence Cloud** (since Oobeya 2.1) and **Confluence Server / Data Center** are supported. Confluence is in the **Project Management** category of the Integrations page.
+Oobeya reads space and page metadata from Confluence (creation and update dates, versions, and contributors) and reports documentation health in [Documents](https://docs.oobeya.io/document-analytics/document-analytics-confluence). Both **Confluence Cloud** (since Oobeya 2.1) and **Confluence Server / Data Center** are supported. Confluence is in the **Project Management** category of the Integrations page.
 
 ### 1. Prepare the credentials
 
@@ -37,5 +37,5 @@ Since Oobeya 2.1 there is no separate install step: the integration is enabled w
 
 ### **Next Steps**
 
-* [Document Analytics (Confluence)](https://docs.oobeya.io/document-analytics/document-analytics-confluence)
+* [Documents (Confluence)](https://docs.oobeya.io/document-analytics/document-analytics-confluence)
 * [Network Access Requirements](https://docs.oobeya.io/integrations/network-access-requirements)

@@ -12,12 +12,12 @@ Team Scorecards, Developer Profiles, and Custom Dashboards do not create a separ
 
 Team Scorecards can include:
 
-* Development Analytics
+* Git Analytics
 * Pull Request Analytics
 * DORA Metrics
-* Project Analytics
+* Projects & Boards
 * Code Quality
-* Test Analytics
+* Test Management
 * Bug Analytics
 * AI Impact
 * Resource Allocation

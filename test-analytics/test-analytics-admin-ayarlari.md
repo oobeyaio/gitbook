@@ -2,9 +2,9 @@
 hidden: true
 ---
 
-# 2. Test Analytics – Admin Settings
+# 2. Test Management – Admin Settings
 
-**Test Analytics** modülünde, test yönetim araçları projelerinden gelen verilerin doğru şekilde analiz edilmesi için belirli alanların Oobeya standartlarıyla eşleştirilmesi gerekir.\
+**Test Management** modülünde, test yönetim araçları projelerinden gelen verilerin doğru şekilde analiz edilmesi için belirli alanların Oobeya standartlarıyla eşleştirilmesi gerekir.\
 Bu ayarlar, şirket genelinde uygulanır ve tüm test analizlerinde geçerli olur.
 
 {% hint style="info" %}
@@ -57,7 +57,7 @@ Bu ayar, test sürecinde tespit edilen **UAT hatalarını (bugs)** doğru şekil
 <figure><img src="https://docs.oobeya.io/assets/test-analytics-uat-defects.png" alt=""><figcaption><p>UAT Defect Tip Seçimi</p></figcaption></figure>
 
 {% hint style="info" %}
-Bu eşleştirme, Test Analytics Dashboard üzerindeki “Defect Rate” metriğinin doğru hesaplanması için gereklidir.
+Bu eşleştirme, Test Management Dashboard üzerindeki “Defect Rate” metriğinin doğru hesaplanması için gereklidir.
 {% endhint %}
 
 ***

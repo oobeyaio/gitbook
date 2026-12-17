@@ -1,14 +1,14 @@
 ---
 description: >-
   The objective of this document is to guide you through the process of setting
-  up development analytics on Oobeya.
+  up Coding, Review & Delivery on Oobeya.
 ---
 
-# Setting Up Development Analytics And DORA Metrics
+# Setting Up Coding, Review & Delivery and DORA Metrics
 
-**Oobeya Development Analytics** (Gitwiser) module offers comprehensive insights into the development process, providing visibility into the coding, code review, and delivery cycles. Through Development Analytics, Oobeya analyzes **all development activities, including commits, pull requests,** and **deployments**, offering valuable insights. By leveraging Development Analytics, teams can identify bottlenecks, pinpoint problematic areas, and enhance engineering productivity and efficiency.
+**Oobeya Coding, Review & Delivery**module offers comprehensive insights into the development process, providing visibility into the coding, code review, and delivery cycles. Through Coding, Review & Delivery, Oobeya analyzes **all development activities, including commits, pull requests,** and **deployments**, offering valuable insights. By leveraging Coding, Review & Delivery, teams can identify bottlenecks, pinpoint problematic areas, and enhance engineering productivity and efficiency.
 
-### Initializing Oobeya Development Analytics In 6 Steps
+### Initializing Oobeya Coding, Review & Delivery In 6 Steps
 
 * Select **Coding, Review & Delivery** in the **Analytics** section of the left menu. Then click the **+ Analysis** button.
 * Select the Version Control System tool (Github, GitLab, Azure DevOps, Bitbucket, Gitea).
@@ -44,7 +44,7 @@ Review and confirm the summary of selections and settings made in the previous s
 
 ***
 
-Once the analysis is completed, you can see the results on the **Development Analytics** page. Click on the repository name and navigate to the analytics result.
+Once the analysis is completed, you can see the results on the **Coding, Review & Delivery** page. Click on the repository name and navigate to the analytics result.
 
 ***
 

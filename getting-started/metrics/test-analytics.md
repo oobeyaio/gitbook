@@ -4,9 +4,9 @@ description: >-
   volume from manual and automated tests.
 ---
 
-# Test Analytics
+# Test Management
 
-Test Analytics combines manual and automated test data from supported test management and automation systems.
+Test Management combines manual and automated test data from supported test management and automation systems.
 
 See [Measuring and Improving Test Efficiency](https://docs.oobeya.io/use-cases/measuring-test-efficiency).
 

@@ -30,7 +30,7 @@ It provides:
 
 ### Symptom Severity
 
-Every symptom has a **default severity**, which determines its relative importance when it is detected. Administrators can configure the severity of each symptom in **Administration → Symptoms Settings**.
+Every symptom has a **default severity**, which determines its relative importance when it is detected. Administrators can configure the severity of each symptom in **Administration → Symptoms**.
 
 <table><thead><tr><th width="140.427978515625">Severity</th><th>Description</th></tr></thead><tbody><tr><td><strong>Critical</strong></td><td>A high-priority signal that may indicate a significant risk to delivery, engineering quality, team health, or the reliability of engineering insights. Requires prompt investigation.</td></tr><tr><td><strong>Warning</strong></td><td>A signal that deserves attention and may require corrective action or continuous improvement.</td></tr><tr><td><strong>Info</strong></td><td>An informational signal that provides useful context or identifies a lower-urgency improvement opportunity.</td></tr></tbody></table>
 

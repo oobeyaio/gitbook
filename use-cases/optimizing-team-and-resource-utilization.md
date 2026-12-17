@@ -47,12 +47,12 @@ Use real-time insights to guide team expansion, reallocation, or vendor decision
 
 Before using the Resource Allocation module, make sure the following conditions are met:
 
-* **Project Management tool integration is active**: The module pulls data from the project management tools like Jira or Azure Boards via Oobeya's AgileSpace module.
-* **Projects are analyzed on AgileSpace**: Ensure your Jira or Azure Boards projects are being actively analyzed in AgileSpace.
+* **Project Management tool integration is active**: The module pulls data from the project management tools like Jira or Azure Boards via Oobeya's Projects & Boards module.
+* **Projects are analyzed in Projects & Boards**: Ensure your Jira or Azure Boards projects are being actively analyzed in Projects & Boards.
 * **Contributor Profiles are created**: Every contributor involved in project delivery work must have a contributor profile in Oobeya.
 * **Accounts are merged (if needed)**: Duplicate Jira/Azure Boards accounts should be merged to avoid miscalculations.
-* **Relevant roles are configured**: Only selected roles (e.g., Developer) are included in allocation calculations. Roles can be managed via `Administration > Resource Allocations`. [See the details](https://docs.oobeya.io/allocations/resource-allocation#admin-settings).
-* **Exclude unnecessary work item types**: Go to `Administration > AgileSpace > Work Item Type Exclusion` to exclude irrelevant work item types (e.g., questions, comments) from the analysis to improve accuracy.
+* **Relevant roles are configured**: Only selected roles (e.g., Developer) are included in allocation calculations. Roles can be managed via `Administration > Resource Allocation`. [See the details](https://docs.oobeya.io/allocations/resource-allocation#admin-settings).
+* **Exclude unnecessary work item types**: Go to `Administration > Projects & Boards > Work Item Type Exclusion` to exclude irrelevant work item types (e.g., questions, comments) from the analysis to improve accuracy.
 
 ***
 

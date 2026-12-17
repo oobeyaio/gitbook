@@ -4,11 +4,11 @@ description: >-
   level.
 ---
 
-# Bug Report
+# Bugs & Defects
 
-The Bug Report module gives organization- and team-level visibility into open defects, severity, ownership, and bug trends. It depends on correct category and severity mapping in the administration settings.
+The Bugs & Defects module gives organization- and team-level visibility into open defects, severity, ownership, and bug trends. It depends on correct category and severity mapping in the administration settings.
 
-See [Bug Report Dashboard](https://docs.oobeya.io/bug-report/bug-report-dashboard).
+See [Bugs & Defects Dashboard](https://docs.oobeya.io/bug-report/bug-report-dashboard).
 
 ### Metrics
 

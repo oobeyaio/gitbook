@@ -25,7 +25,7 @@ This document highlights **the essential DevEx metrics offered by Oobeya**, help
 * **Cycle Time** (Agile Analytics)
 * **Lead Time for Changes (DORA)**
 * **Time in States** (Agile Analytics)
-* **WIP > 5 Days** (Project Analytics)
+* **WIP > 5 Days** (Projects & Boards)
 * **Coding Impact Score** (Git Analytics)
 
 These help evaluate how smoothly and quickly developers can move work through the pipeline.
@@ -74,7 +74,7 @@ A maintainable, secure codebase reduces frustration and improves DevEx.
 **Relevant Oobeya Metrics:**
 
 * **Work Type Distribution** (Git analytics)
-* **Work Type Distribution** (Project analytics- Innovation Rate)
+* **Work Type Distribution** (Projects & Boards - Innovation Rate)
 * **Help Others / Rework / Refactor %**
 
 These help assess whether developers are empowered to work on meaningful and proactive tasks.

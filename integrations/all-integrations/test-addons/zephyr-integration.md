@@ -1,10 +1,10 @@
 ---
-description: Connect Zephyr (Zephyr Scale) to Oobeya for Test Analytics.
+description: Connect Zephyr (Zephyr Scale) to Oobeya for Test Management.
 ---
 
 # Zephyr Integration
 
-Zephyr is a test management tool for Jira. Oobeya reads Zephyr test projects and execution results for [Test Analytics](https://docs.oobeya.io/test-analytics/yeni-test-analizi-olusturma). Both Zephyr on Jira Server / Data Center and **Zephyr Scale Cloud** are supported. Zephyr is in the **Test** category of the Integrations page.
+Zephyr is a test management tool for Jira. Oobeya reads Zephyr test projects and execution results for [Test Management](https://docs.oobeya.io/test-analytics/yeni-test-analizi-olusturma). Both Zephyr on Jira Server / Data Center and **Zephyr Scale Cloud** are supported. Zephyr is in the **Test** category of the Integrations page.
 
 ### 1. Prepare the credentials
 
@@ -49,5 +49,5 @@ Since Oobeya 2.1 there is no separate install step: the integration is enabled w
 
 ### **Next Steps**
 
-* [Test Analytics: creating a new test analysis](https://docs.oobeya.io/test-analytics/yeni-test-analizi-olusturma)
+* Test Management[: creating a new test analysis](https://docs.oobeya.io/test-analytics/yeni-test-analizi-olusturma)
 * [Network Access Requirements](https://docs.oobeya.io/integrations/network-access-requirements)
