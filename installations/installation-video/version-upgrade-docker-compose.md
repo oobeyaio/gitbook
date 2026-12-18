@@ -10,7 +10,7 @@ Upgrading to **Oobeya 2.1 or later**? If your `docker-compose.yml` mounts `nginx
 
 ## **Access Requirements**
 
-* Access to [Azure Container Registry (ACR)](https://oobeya.azurecr.io)
+* Access to Azure Container Registry (ACR): `oobeya.azurecr.io`
 * Docker login credentials for ACR access (provided by the Oobeya Team if you don't have one).
 
 ***

@@ -54,8 +54,6 @@ Bu ayar, test sürecinde tespit edilen **UAT hatalarını (bugs)** doğru şekil
 
 <table><thead><tr><th width="228.096923828125">Alan</th><th>Açıklama</th></tr></thead><tbody><tr><td><strong>UAT Defect Work Types</strong></td><td>Proje yönetimi araçlarında (Jira, Azure DevOps) hata takibi için kullanılacak iş tiplerini belirler (ör. Story, Task, Bug, Defect).</td></tr></tbody></table>
 
-<figure><img src="https://docs.oobeya.io/assets/test-analytics-uat-defects.png" alt=""><figcaption><p>UAT Defect Tip Seçimi</p></figcaption></figure>
-
 {% hint style="info" %}
 Bu eşleştirme, Test Management Dashboard üzerindeki “Defect Rate” metriğinin doğru hesaplanması için gereklidir.
 {% endhint %}

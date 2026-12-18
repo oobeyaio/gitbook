@@ -87,7 +87,7 @@ Oobeya’s **Team Mapping** automatically associates test metrics with the right
 * Identify teams with higher escaped defect ratios.
 * Correlate test efficiency with release stability and developer activity.
 
-<div><figure><img src="https://docs.oobeya.io/assets/test-analytics-team-scorecard.png" alt=""><figcaption></figcaption></figure> <figure><img src="../.gitbook/assets/image (489).png" alt=""><figcaption><p>Team Scorecard – Test Analytics Metrics</p></figcaption></figure></div>
+<figure><img src="../.gitbook/assets/image (489).png" alt=""><figcaption><p>Team Scorecard – Test Analytics Metrics</p></figcaption></figure>
 
 ***
 
