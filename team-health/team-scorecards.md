@@ -65,7 +65,7 @@ Your choice is saved only for you. Your colleagues keep their own. **Reset to De
 | **Project**      | Sprint Predictability, Critical Symptoms, Sprint Velocity, Issue Cycle Time, Unplanned Work                                                                              |
 | **AI Coding**    | AI Share of New Code, Developers Using AI, AI Rework, AI PR Size (median), AI Maturity, Reclaimed Capacity, AI-Assisted PRs, AI Suggestion Acceptance, AI Code Retention |
 
-AI Coding metrics need the AI Usage module. A metric marked **No trend yet** has no trend line. Some of these metrics show only their value, and others are not available yet. The [Metrics List](https://docs.oobeya.io/getting-started/metrics) explains the metrics.
+AI Coding metrics need the AI Usage module. A metric marked **No trend yet** has no trend line. Some of these metrics show only their value, and others are not available yet. The [Metrics List](https://docs.oobeya.io/getting-started/metrics) explains the metrics. See also [AI Coding Impact and AI Maturity](https://docs.oobeya.io/team-health/ai-coding-impact-and-ai-maturity).
 
 </details>
 
@@ -73,17 +73,17 @@ AI Coding metrics need the AI Usage module. A metric marked **No trend yet** has
 
 The pipeline follows the work through its stages. Each stage shows one main figure and its open symptoms. Click a stage to see its details below.
 
-| Stage                  | The question it answers                                                                                                                           |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Adaptation**         | How fast do new developers settle in? See [Developer Onboarding Metrics](https://docs.oobeya.io/team-health/developer-onboarding-metrics-widget). |
-| **AI Coding Impact**   | What has changed since the team started to code with AI?                                                                                          |
-| **Project Management** | Does the team finish what it plans? See [Scrum and Kanban](https://docs.oobeya.io/team-health/project-analytics-scrum-teams-widget).              |
-| **Development**        | What is the team working on, and which pull requests are waiting?                                                                                 |
-| **Code Quality**       | Does the code stay easy to maintain?                                                                                                              |
-| **Security**           | Which vulnerabilities are open?                                                                                                                   |
-| **Test**               | How well is the product tested?                                                                                                                   |
-| **Delivery**           | How fast and how safely do changes reach production? See [DORA Metrics](https://docs.oobeya.io/deployment-analytics/dora-metrics-introduction).   |
-| **Monitoring**         | How does the product behave in production?                                                                                                        |
+| Stage                  | The question it answers                                                                                                                                               |
+| ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Adaptation**         | How fast do new developers settle in? See [Developer Onboarding Metrics](https://docs.oobeya.io/team-health/developer-onboarding-metrics-widget).                     |
+| **AI Coding Impact**   | What has changed since the team started to code with AI? See [AI Coding Impact and AI Maturity](https://docs.oobeya.io/team-health/ai-coding-impact-and-ai-maturity). |
+| **Project Management** | Does the team finish what it plans? See [Scrum and Kanban](https://docs.oobeya.io/team-health/project-analytics-scrum-teams-widget).                                  |
+| **Development**        | What is the team working on, and which pull requests are waiting?                                                                                                     |
+| **Code Quality**       | Does the code stay easy to maintain?                                                                                                                                  |
+| **Security**           | Which vulnerabilities are open?                                                                                                                                       |
+| **Test**               | How well is the product tested?                                                                                                                                       |
+| **Delivery**           | How fast and how safely do changes reach production? See [DORA Metrics](https://docs.oobeya.io/deployment-analytics/dora-metrics-introduction).                       |
+| **Monitoring**         | How does the product behave in production?                                                                                                                            |
 
 **Project Management**, **Development**, **Code Quality** and **Delivery** are always there. They are grey when they have no data. The other stages appear only when the tool or the module behind them is set up.
 
