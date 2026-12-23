@@ -21,48 +21,48 @@ Every board opens with a status that sums up the selected period.
 
 ### Board-Level Metrics
 
-| Metric                           | What it measures                                                                                          |
-| -------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| **Predictability (%)**           | Committed work that was done, divided by committed work, over the sprints that started with a commitment. |
-| **Delivery Rate (%)**            | Delivered work divided by all work in the sprints.                                                        |
-| **Velocity (Items / Sprint)**    | Average number of work items delivered per sprint.                                                        |
-| **Velocity (Effort / Sprint)**   | Average effort delivered per sprint.                                                                      |
-| **Delivery Pace (Items / Week)** | Average number of work items completed per working week. Also called Throughput.                          |
-| **Lead Time**                    | Average time from work-item creation to done.                                                             |
-| **Cycle Time**                   | Average time from the first In Progress state to done.                                                    |
-| **Completed Sprints**            | Number of sprints started and completed during the selected period.                                       |
-| **Completed Work Items**         | Number of work items completed during the selected period.                                                |
+| Metric                           | What it measures                                                                                                                                                   |
+| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Predictability (%)**           | Committed work that was done, divided by committed work, over the sprints that started with a commitment. Uses at most the last 8 completed sprints of the period. |
+| **Delivery Rate (%)**            | Delivered work divided by all work in the sprints.                                                                                                                 |
+| **Velocity (Items / Sprint)**    | Average number of work items delivered per sprint.                                                                                                                 |
+| **Velocity (Effort / Sprint)**   | Average effort delivered per sprint.                                                                                                                               |
+| **Delivery Pace (Items / Week)** | Average number of work items completed per working week. Also called Throughput.                                                                                   |
+| **Lead Time**                    | Average time from work-item creation to done.                                                                                                                      |
+| **Cycle Time**                   | Average time from the first In Progress state to done.                                                                                                             |
+| **Completed Sprints**            | Number of sprints started and completed during the selected period.                                                                                                |
+| **Completed Work Items**         | Number of work items completed during the selected period.                                                                                                         |
 
 ### Flow and Reaction Time Metrics
 
-| Metric                     | What it measures                                                                                      |
-| -------------------------- | ----------------------------------------------------------------------------------------------------- |
-| **Pickup Time**            | Average time from creation until the item reaches the configured ready state.                         |
-| **Actual Reaction Time**   | Average time from creation, or from the configured ready state, to the first work state.              |
-| **Total Reaction Time**    | Average time from creation to the first work state: Pickup Time plus Actual Reaction Time.            |
-| **Time in States**         | Share of time that work items spent in each workflow state.                                           |
-| **Working Time (%)**       | Share of the time in which work items were in a working state.                                        |
-| **Queued Time (%)**        | Share of the time in which work items waited in a queue.                                              |
-| **Lead Time Breakdown**    | Lead Time split into reaction, development, waiting, and other configured phases.                     |
-| **Lead Time Distribution** | Lead Time of the fastest and slowest items, including items that were closed without being worked on. |
-| **Backflow**               | Number of times that items moved back in the workflow, for example from Test to Development.          |
+| Metric                     | What it measures                                                                                                                      |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| **Pickup Time**            | Average time from creation to the start point of Actual Reaction Time.                                                                |
+| **Actual Reaction Time**   | Average time from the configured start point (sprint start date, creation date, or a reference state) to the first In Progress state. |
+| **Total Reaction Time**    | Average time from creation to the first work state: Pickup Time plus Actual Reaction Time.                                            |
+| **Time in States**         | Share of time that work items spent in each workflow state.                                                                           |
+| **Working Time (%)**       | Share of the time in which work items were in a working state.                                                                        |
+| **Queued Time (%)**        | Share of the time in which work items waited in a queue.                                                                              |
+| **Lead Time Breakdown**    | Lead Time split into reaction, development, waiting, and other configured phases.                                                     |
+| **Lead Time Distribution** | Lead Time of the fastest and slowest items, including items that were closed without being worked on.                                 |
+| **Backflow**               | Number of times that items moved back in the workflow, for example from Test to Development.                                          |
 
 ### Sprint Planning Metrics
 
 A work item counts as planned when it is in the sprint at the planning cut-off date. Board Trends and Sprint Review use shorter names for the same values:
 
-| Metric                         | On the board pages    | What it measures                                             |
-| ------------------------------ | --------------------- | ------------------------------------------------------------ |
-| **Planned**                    | Committed             | Work items in the sprint at the planning cut-off date.       |
-| **Pulled in Extra**            | Added After Start     | Work items added after the cut-off date.                     |
-| **Dropped**                    | Removed               | Work items removed from the sprint after the cut-off date.   |
-| **Done**                       | Delivered             | Work items completed by the end of the sprint.               |
-| **Done Planned**               | Delivered · Committed | Planned work items completed by the end of the sprint.       |
-| **Done Pulled in Extra**       | Delivered · Added     | Added work items completed by the end of the sprint.         |
-| **Unfinished**                 | Carried Over          | Work items that were not done when the sprint ended.         |
-| **Unfinished Planned**         | -                     | Planned work items that were not done when the sprint ended. |
-| **Unfinished Pulled in Extra** | -                     | Added work items that were not done when the sprint ended.   |
-| **End of Sprint**              | In Sprint             | All work items in the sprint at its end, done or not.        |
+| Metric                         | On the board pages            | What it measures                                             |
+| ------------------------------ | ----------------------------- | ------------------------------------------------------------ |
+| **Planned**                    | Committed, Committed at Start | Work items in the sprint at the planning cut-off date.       |
+| **Pulled in Extra**            | Added After Start             | Work items added after the cut-off date.                     |
+| **Dropped**                    | Removed                       | Work items removed from the sprint after the cut-off date.   |
+| **Done**                       | Delivered                     | Work items completed by the end of the sprint.               |
+| **Done Planned**               | Delivered · Committed         | Planned work items completed by the end of the sprint.       |
+| **Done Pulled in Extra**       | Delivered · Added             | Added work items completed by the end of the sprint.         |
+| **Unfinished**                 | Carried Over                  | Work items that were not done when the sprint ended.         |
+| **Unfinished Planned**         | -                             | Planned work items that were not done when the sprint ended. |
+| **Unfinished Pulled in Extra** | -                             | Added work items that were not done when the sprint ended.   |
+| **End of Sprint**              | -                             | All work items in the sprint at its end, done or not.        |
 
 Each of these metrics is also available by effort, for example **Planned Effort** or **Effort Dropped**.
 
@@ -88,17 +88,17 @@ Each of these metrics is also available by effort, for example **Planned Effort*
 
 ### Backlog and Work in Progress Metrics
 
-| Metric                     | What it measures                                                           |
-| -------------------------- | -------------------------------------------------------------------------- |
-| **Backlog Size**           | Uncompleted items in the backlog, without the work in progress.            |
-| **Backlog Age**            | The longest time an item has been in the backlog.                          |
-| **Open Bugs**              | Bugs in the backlog that are not done.                                     |
-| **Removed from a Sprint**  | Items taken out of a sprint after it started.                              |
-| **Sprints to Complete**    | Backlog Size divided by the average velocity. For Scrum boards.            |
-| **Backlog Runway**         | Time to clear the backlog at the current Delivery Pace. For Kanban boards. |
-| **Work in Progress**       | Items currently in an active workflow state.                               |
-| **Aging WIP**              | In Progress items open longer than 5 days.                                 |
-| **Work Item Reopen Count** | Number of times that items were reopened after completion.                 |
+| Metric                     | What it measures                                                                            |
+| -------------------------- | ------------------------------------------------------------------------------------------- |
+| **Backlog Size**           | Work items of the board that are not done, with the work in progress.                       |
+| **Backlog Age**            | The longest time since the last status change of an item that is not done.                  |
+| **Open Bugs**              | Bugs that are not done.                                                                     |
+| **Removed from a Sprint**  | Items taken out of a sprint after it started.                                               |
+| **Sprints to Complete**    | Backlog Size divided by the average velocity. For Scrum boards.                             |
+| **Backlog Runway**         | Time to clear all items that are not done, at the current Delivery Pace. For Kanban boards. |
+| **Work in Progress**       | Items currently in an active workflow state.                                                |
+| **Aging WIP**              | In Progress items open longer than 5 days.                                                  |
+| **Work Item Reopen Count** | Number of times that items were reopened after completion.                                  |
 
 ### Work Mix and Distribution Metrics
 
