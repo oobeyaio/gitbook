@@ -104,7 +104,7 @@ Oobeya developed a mechanism for calculating [DORA Metrics](https://oobeya.io/do
 
 Furthermore, no changes to workflows or pipelines are required; Oobeya seamlessly integrates with existing tools to calculate DORA metrics.
 
-<figure><img src="../../.gitbook/assets/image (406).png" alt=""><figcaption><p>Oobeya DORA Metrics</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cra-deployments-dora-tab.png" alt=""><figcaption><p>Oobeya DORA Metrics</p></figcaption></figure>
 
 ## DORA Metrics Blog Posts :books:
 

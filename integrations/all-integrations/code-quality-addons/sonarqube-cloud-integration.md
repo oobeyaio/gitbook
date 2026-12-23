@@ -84,7 +84,7 @@ View them in:
 
 * **Engineering Insights / Symptoms** — to proactively detect unhealthy practices
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FfHlXLua9Qx96i9VSBnrI%2Fimage.png?alt=media&#x26;token=4650bf21-1cf6-4f5a-b075-2449e01444e5" alt=""><figcaption><p>Code Quality Insights: Auto-detected Symptoms</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/symptom-sonar-overview.png" alt=""><figcaption><p>Code Quality Insights: Auto-detected Symptoms</p></figcaption></figure>
 
 * **Gamification** — to drive positive behaviors
 

@@ -169,6 +169,8 @@ hidden: true
   * [S20 - No Recent Code Quality Analysis](team-insights-and-symptoms/symptoms-catalog/s20-no-recent-code-quality-analysis.md)
   * [S21 - Inactive Team Members](team-insights-and-symptoms/symptoms-catalog/s21-inactive-team-members.md)
   * [S22 - Incomplete Team Data Coverage](team-insights-and-symptoms/symptoms-catalog/s22-incomplete-team-data-coverage.md)
+* [Working with Symptoms](team-insights-and-symptoms/working-with-symptoms.md)
+* [Symptom History](team-insights-and-symptoms/symptom-history.md)
 * [Engineering Benchmarks](team-insights-and-symptoms/engineering-benchmarks.md)
 
 ## AI Hub <a href="#ai-impact" id="ai-impact"></a>

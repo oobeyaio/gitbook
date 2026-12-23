@@ -21,7 +21,7 @@ You can deactivate user accounts that you do not want to log in to the Oobeya. C
 
 2\. Open the **LDAP** tab.
 
-![](https://firebasestorage.googleapis.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FDa4ol0C1eo55KexQJfIg%2Ffile.png?alt=media)
+![](../../.gitbook/assets/admin-ldap-disabled.png)
 
 3\. Click the switch to enable LDAP authentication.
 
@@ -29,7 +29,7 @@ You can deactivate user accounts that you do not want to log in to the Oobeya. C
 
 1\. After enabling LDAP authentication, fill in the form with your own LDAP configuration.
 
-![](https://firebasestorage.googleapis.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2F7amKVKT1ucohK7KBGdXf%2Ffile.png?alt=media)
+![](../../.gitbook/assets/admin-ldap-enabled.png)
 
 2\. Click the **"Save"** button.
 

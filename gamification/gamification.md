@@ -173,4 +173,4 @@ The following actions can only be performed by authorized users:
 * Defining metrics and scoring rules (Role: Gamification Admin)
 * Approving round results (Role: League Referee)
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FTWLd8ShRmOvdnHYsHXGk%2Fimage.png?alt=media&#x26;token=f73a7ee9-709a-4404-bd1e-d7282aa9e519" alt=""><figcaption><p>Manage user roles</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/admin-user-roles.png" alt=""><figcaption><p>Manage user roles</p></figcaption></figure>

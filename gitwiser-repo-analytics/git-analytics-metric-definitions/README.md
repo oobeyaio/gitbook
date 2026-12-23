@@ -74,4 +74,4 @@ Oobeya analyzes commit activities by running an algorithm to identify the type o
 Changing this parameter will delete all commits and reanalyze them. Please note that analyzing all repositories will take time.
 {% endhint %}
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FV3trJ63OhG50eb9O9okS%2Fimage.png?alt=media&#x26;token=809c5932-a099-4184-b713-47f5a6bfa8bd" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/admin-crd-work-type-threshold.png" alt=""><figcaption></figcaption></figure>

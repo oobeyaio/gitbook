@@ -17,7 +17,7 @@ To start a board analysis:
 
 This opens the board analysis wizard.
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2Fu5iJDssDb2rkQgHhCyYh%2Fimage.png?alt=media&#x26;token=b458a147-a0c6-4dc1-afcc-918193e1b989" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pb-board-list.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -29,7 +29,7 @@ In this step, you define the main context of the analysis.
 
 * **Data Source**: Select one of the previously configured Agile data sources\
   _(e.g. Jira Cloud, Jira Data Center, Azure DevOps, GitHub, ServiceNow)_
-* **Board**: Select the Agile board to analyze
+* **Board**: Select the Agile board to analyze. For Azure DevOps, select the Project and the Team instead
 * **Board Type**: Scrum or Kanban
 
 {% hint style="info" %}
@@ -41,12 +41,12 @@ For GitHub, select a GitHub Projects board. Scrum sprints come from the **Iterat
 * **Area:** For Azure DevOps boards, select one or more Areas. If no Area is selected, all Areas will be included in the calculations.
 * **Product Owner**: Select the responsible Product Owner
 * **Scrum Master**: Select the Scrum Master
-* **Team(s)**: Associate one or more teams with this analysis
+* **Oobeya Team(s)**: Associate one or more teams with this analysis
 * **Analysis Date Range**: Time period to analyze (default: Last 24 Months)
 
 Click **Next** to continue.
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FIWUZedm2NX3S7Q1bMjvp%2Fimage.png?alt=media&#x26;token=b29180d3-41a9-41a6-9be4-445b93e04ef7" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pb-wizard-general.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -72,7 +72,7 @@ Map workflow states to Oobeya’s standard flow categories. By default, Oobeya a
 
 Click **Next** to continue.
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FLkNHrx0A77RcLLk4b4wS%2Fimage.png?alt=media&#x26;token=e4d5b719-e358-4b22-b0a5-e504aba7ccf6" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pb-wizard-state-mapping.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -94,7 +94,7 @@ Configure how effort and sprint planning behavior are interpreted.
 
 Click **Next** to proceed.
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2Fb5Si5Y4n2S0h0lGrR3iI%2Fimage.png?alt=media&#x26;token=bce8cd97-4379-4d1a-9260-0a915da8f6af" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pb-wizard-field-mapping.png" alt=""><figcaption></figcaption></figure>
 
 ***
 

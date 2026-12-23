@@ -29,7 +29,7 @@ There are three ways to merge accounts on Oobeya:
 
 1. Select **Coding, Review & Delivery** in the **Analytics** section of the left menu:
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FQUKjbwPScpaSzYKEW3S6%2Fimage.png?alt=media&#x26;token=b690da0a-7b3d-472d-982f-845f3b689ec7" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cra-analysis-list.png" alt=""><figcaption></figcaption></figure>
 
 2. Choose one of the analyses.
 3. Scroll down to the **Contributor Statistics** table:
@@ -46,7 +46,7 @@ There are three ways to merge accounts on Oobeya:
 
 1. Navigate to the **Team Health** page.
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FBGnhIYjIrEx7vVYoF6b6%2Fimage.png?alt=media&#x26;token=ad22de6b-3a7e-4d20-ac92-6543db9c1ffd" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/team-health-list.png" alt=""><figcaption></figcaption></figure>
 
 2. Click on **Profiles,** click on the **Manage Profile** icon and **Update Profile** on the profile you want to merge accounts with:
 

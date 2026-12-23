@@ -10,7 +10,7 @@ description: >-
 
 Application Roles are pre-defined roles within Oobeya that manage the permissions of users. They determine what a user can access and what operations they can perform within the application. The default Application Role is **Role User**.
 
-<figure><img src="../../.gitbook/assets/image (430).png" alt=""><figcaption><p>Oobeya Application Roles</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/admin-user-roles.png" alt=""><figcaption><p>Oobeya Application Roles</p></figcaption></figure>
 
 ***
 

@@ -26,7 +26,7 @@ Bu modül sayesinde:
 * Takım seçimi ve rol bazlı filtreleme
 * Çalışma günü filtresi (Administration > Time Settings üzerinden yapılandırılır)
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FnEJ2Mw9DOl1Yt1LU0XiI%2Fimage.png?alt=media&#x26;token=6524f1c1-2b3b-4bcd-827f-d53644ea5972" alt=""><figcaption><p>Dev Activities Genel Görünüm</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/dev-activities.png" alt=""><figcaption><p>Dev Activities Genel Görünüm</p></figcaption></figure>
 
 ***
 

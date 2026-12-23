@@ -159,4 +159,4 @@ Aşağıdaki işlemleri yalnızca yetkili kullanıcılar gerçekleştirebilir:
 * Metrik ve puanlama kurallarını tanımlama.  (Role Gamification Admin)
 * Round sonuçlarını onaylama. (League Referees)
 
-<figure><img src="../.gitbook/assets/image (471).png" alt=""><figcaption><p>Manage user roles</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/admin-user-roles.png" alt=""><figcaption><p>Manage user roles</p></figcaption></figure>

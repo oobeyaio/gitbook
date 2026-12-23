@@ -27,7 +27,7 @@ Admins can define exclusion patterns that apply to all repositories across the p
 
 📌 These exclusions are global and affect all repos.
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2Fr6S1IAPmmBEEzOR5HUqa%2Fimage.png?alt=media&#x26;token=f096e7f2-3d56-49ee-bc69-ffac2d1a36d3" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/admin-crd-exclusion-list.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -46,11 +46,11 @@ You can configure exclusion patterns for a specific repository.
 
 * Go to:\
   **Coding, Review & Delivery** → select the repository → **Git Analytics**
-* Click the **three dots** (⋯) in the top-right corner of the **Git Analytics** page
+* Click the **gear icon** in the top-right corner of the **Git Analytics** page
 * Select **Update Analysis**
 * You'll be able to edit exclusion patterns here
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FQe2GC0ZJXef43moxinLU%2Fimage.png?alt=media&#x26;token=a7683009-d26b-429a-b01b-b5e41cdba266" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cra-update-analysis-dialog.png" alt=""><figcaption></figcaption></figure>
 
 ***
 
@@ -60,13 +60,13 @@ Specific commits can also be manually excluded from analytics.
 
 * Navigate to:\
   **Coding, Review & Delivery** → select the repository → **Git Analytics**
-* Scroll to the **Contributions During the Selected Period** section
+* Scroll to the **Commit Activities** section
 * Click **Exclude** next to the commit(s) you want to exclude
-* Excluded commits appear in the **Excluded Commits** section at the bottom
+* Excluded commits stay in the list, highlighted in red. Click **Include** to count a commit again
 
 🧠 Useful for filtering out noise like formatting commits, reverts, or merge commits.
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FBepLfpTqyw6wXRamZS3J%2Fimage.png?alt=media&#x26;token=f7e46393-e3e8-41c4-b66c-b1f77eab2588" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/cra-commit-activities-exclude.png" alt=""><figcaption></figcaption></figure>
 
 ***
 

@@ -34,7 +34,7 @@ Bugs & Defects modülünün doğru çalışabilmesi için **Administration menü
 Bu tanımlama yapılmadığı takdirde, ilgili iş tipleri bug olarak sınıflandırılamaz ve rapora yansımaz.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/image (21).png" alt=""><figcaption><p>Category Mapping</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/admin-pb-category-mapping.png" alt=""><figcaption><p>Category Mapping</p></figcaption></figure>
 
 #### 2. Severity Mapping
 

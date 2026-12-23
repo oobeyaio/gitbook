@@ -75,7 +75,7 @@ Azure DevOps does not allow adding new states to the default processes.
 This is crucial because all widgets and metrics in Oobeya are generated based on these mapped states.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/image (47).png" alt=""><figcaption><p>Projects &#x26; Boards state mapping - Oobeya</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/pb-wizard-state-mapping.png" alt=""><figcaption><p>Projects &#x26; Boards state mapping - Oobeya</p></figcaption></figure>
 
 ***
 

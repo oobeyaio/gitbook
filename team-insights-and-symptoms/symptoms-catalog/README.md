@@ -54,3 +54,5 @@ Each symptom has a dedicated detail page with:
 * **Detection Method** – The condition or formula used by Oobeya to identify the symptom.
 
 Symptoms should guide investigation rather than be treated as definitive diagnoses. Interpret them alongside team context, data coverage, and trends over time.
+
+To open the symptoms of a team, read their root causes and history, or deactivate a symptom for a team, see [Working with Symptoms](https://docs.oobeya.io/team-insights-and-symptoms/working-with-symptoms). To follow how the symptoms of a team change over time, see [Symptom History](https://docs.oobeya.io/team-insights-and-symptoms/symptom-history).

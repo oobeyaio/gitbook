@@ -33,7 +33,7 @@ Under `Administration > Projects & Boards`, define the relevant issue types (_e.
 If this mapping is not configured, related work items will not be classified as bugs and won't be reflected in the report.
 {% endhint %}
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FZzIW76y26Xvzw4FABiyk%2Fimage.png?alt=media&#x26;token=2b7f5491-6ad0-43f4-b59d-e88d2daeaf26" alt=""><figcaption><p>Category Mapping</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/admin-pb-category-mapping.png" alt=""><figcaption><p>Category Mapping</p></figcaption></figure>
 
 #### **2. Severity Mapping**
 

@@ -77,7 +77,7 @@ You can explore this data in:
 
 * **Engineering Insights / Symptoms** — to proactively detect unhealthy code practices **-** [_learn more here_](https://docs.oobeya.io/use-cases/proactive-issue-detection)_._<br>
 
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FfHlXLua9Qx96i9VSBnrI%2Fimage.png?alt=media&#x26;token=4650bf21-1cf6-4f5a-b075-2449e01444e5" alt=""><figcaption><p>Code Quality Insights: Auto-detected Symptoms</p></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/symptom-sonar-overview.png" alt=""><figcaption><p>Code Quality Insights: Auto-detected Symptoms</p></figcaption></figure>
 
 * **Gamification -** [_learn more here_](https://docs.oobeya.io/use-cases/gamification-for-engineering-kpis)_._
 
