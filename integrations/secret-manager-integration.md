@@ -25,6 +25,8 @@ Oobeya can read passwords and tokens from the secret manager you already use. Yo
 
 This step is for the person who manages the Oobeya server. There is no screen for it in Oobeya: you add a few environment variables and restart the services.
 
+Before you start, make sure that the Oobeya server can reach the secret manager. For the addresses and ports, see [Network Access Requirements](https://docs.oobeya.io/integrations/network-access-requirements).
+
 {% hint style="warning" %}
 Use a safe, vault or AWS secret that only Oobeya uses. When Oobeya starts, it also looks there for [its own settings](https://docs.oobeya.io/integrations/secret-manager-integration#optional-keep-the-settings-of-oobeya-there-too), and a value it finds replaces the environment variable. In a shared vault, a secret of another team with the same name, for example `RABBITMQ_PASSWORD`, would replace yours.
 {% endhint %}

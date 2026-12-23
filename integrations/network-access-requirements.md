@@ -99,3 +99,17 @@ The Oobeya server's access must be defined in the inbound settings of the addon 
 | **Authentication**     | LDAP                                | Server                   | 389 / 636                   | —                     | LDAP / LDAPS |
 
 > **Note:** Same default port and DNS/HTTPS principles apply here as in Section 2. The whitelisting requirement for public/cloud environments described above applies equally to inbound rules.
+
+### 4. Secret Manager Access (Outbound, Optional)
+
+Open these addresses only if Oobeya reads passwords and tokens from a secret manager. The Oobeya services connect to it when they start, and they do not start if they cannot reach it. For the setup, see [Secret Manager Integration](https://docs.oobeya.io/integrations/secret-manager-integration).
+
+| Secret Manager          | Address                                        | Port                            | Protocol | When it is needed                                                                                     |
+| ----------------------- | ---------------------------------------------- | ------------------------------- | -------- | ----------------------------------------------------------------------------------------------------- |
+| **Azure Key Vault**     | `<vault>.vault.azure.net`                      | 443                             | HTTPS    | Always                                                                                                |
+| **Azure Key Vault**     | `login.microsoftonline.com`                    | 443                             | HTTPS    | When Oobeya signs in with a client secret or a workload identity. Not needed with a managed identity. |
+| **AWS Secrets Manager** | `secretsmanager.<region>.amazonaws.com`        | 443                             | HTTPS    | Always                                                                                                |
+| **AWS Secrets Manager** | `sts.<region>.amazonaws.com`                   | 443                             | HTTPS    | When an IAM role is connected to the Kubernetes service account (IRSA)                                |
+| **CyberArk**            | Your CCP server, the address in `CYBERARK_URL` | 443, or the port in the address | HTTPS    | Always                                                                                                |
+
+If the secret manager accepts only listed addresses, for example with the Azure Key Vault firewall or the allowed machines of a CyberArk application, add the Oobeya server to that list. Azure and AWS use other addresses in some regions, such as China. In that case, use the addresses from the provider's documentation.
