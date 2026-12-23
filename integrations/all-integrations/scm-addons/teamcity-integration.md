@@ -7,6 +7,10 @@ icon: plug
 
 ### 1. **Generate** TeamCity **API Token**
 
+Use a separate TeamCity user with the role **Project Viewer**. An administrator opens **Admin** > **Users**, clicks the user, and on the **Roles** tab clicks **Assign role**. Then sign in to TeamCity with this user and continue.
+
+If there is no **Roles** tab, per-project permissions are turned off (**Admin** > **Authentication**). The user can then see all projects, but can also start builds. Talk to your TeamCity administrator before you turn this setting on, because it affects all users.
+
 1. Open TeamCity and click on the "Profile" button.
 
 <figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2F6QYekXJVV9sNsqKNMz9R%2Fimage.png?alt=media&#x26;token=17ecca32-daca-4d42-b5d3-64b059f8d4b0" alt=""><figcaption></figcaption></figure>
@@ -15,7 +19,7 @@ icon: plug
 
 <figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2Fa9aeKD7BLso14l4irqlc%2Fimage.png?alt=media&#x26;token=a6c80abe-cebb-423e-8738-6080ceceddb5" alt=""><figcaption></figcaption></figure>
 
-3\. Give a name to your token and then store it securely.
+3\. Enter a token name and set when it expires. Keep the permissions scope **Same as current user**. Click **Create** and copy the token now, because TeamCity shows it only once.
 
 <figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FUZ29fPxlatSpMSh4Svxh%2Fimage.png?alt=media&#x26;token=b5712b0f-946b-4f37-846c-ac423fd8152b" alt=""><figcaption></figcaption></figure>
 

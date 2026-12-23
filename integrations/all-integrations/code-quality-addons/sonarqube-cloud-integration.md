@@ -16,18 +16,18 @@ Delivering **high-quality software** requires continuous attention to **code rel
 A **Personal Access Token (PAT)** allows Oobeya to connect to your **SonarQube Cloud** organization securely.
 
 {% hint style="info" %}
-The token creation & lifecycle rules are managed in your **SonarQube Cloud** **My Account → Security** page. See **Managing Personal Access Tokens** in the official docs. [docs.sonarsource.com](https://docs.sonarsource.com/sonarqube-cloud/managing-your-account/managing-tokens?utm_source=chatgpt.com)
+You create and manage tokens in **SonarQube Cloud** under **My Account → Access Tokens**. See [Managing Personal Access Tokens](https://docs.sonarsource.com/sonarqube-cloud/managing-your-account/managing-tokens) in the official docs. Use an account that is a member of your organization and can browse the projects you want to analyze.
 {% endhint %}
 
 **Steps**
 
 1. Log in to **SonarQube Cloud**.
-2. Click your **user avatar** (top-right) → **My Account** → **Security**.
-3. In **Tokens**, enter a name (e.g., `oobeya-integration`) and select **Generate**.
+2. Click your **user avatar** (top-right) → **My Account** → **Access Tokens**.
+3. Enter a name (e.g., `oobeya-integration`), choose when the token expires (up to one year), and click **Generate Token**.
 4. Copy and **store the token securely** — it’s shown only once.
 
 {% hint style="info" %}
-**Good to know:** SonarQube Cloud may automatically remove **inactive tokens** after a period (e.g., 60 days of inactivity). Rotate/renew tokens as needed. [docs.sonarsource.com](https://docs.sonarsource.com/sonarqube-cloud/managing-your-account/managing-tokens?utm_source=chatgpt.com)
+**Good to know:** SonarQube Cloud removes tokens without an expiration date after 60 days without use. Create another token before yours expires, and update the data source in Oobeya.
 {% endhint %}
 
 ***
@@ -94,7 +94,7 @@ View them in:
 
 #### 5. Troubleshooting
 
-<table><thead><tr><th width="186.00115966796875">Issue</th><th width="209.07318115234375">Possible Cause</th><th>Fix</th></tr></thead><tbody><tr><td><strong>401 Unauthorized</strong></td><td>Invalid/expired token</td><td>Re-generate a valid token in <strong>My Account → Security</strong> and update the data source. <a href="https://docs.sonarsource.com/sonarqube-cloud/managing-your-account/managing-tokens?utm_source=chatgpt.com">docs.sonarsource.com</a></td></tr><tr><td><strong>Organization not found</strong></td><td>Wrong <strong>Organization Key</strong> (display name vs key)</td><td>Use the <strong>org key</strong> from the org URL or settings page. <a href="https://docs.sonarsource.com/sonarqube-cloud/getting-started/viewing-organizations?utm_source=chatgpt.com">docs.sonarsource.com</a></td></tr><tr><td><strong>No projects discovered</strong></td><td>Token user lacks access / projects private via ALM binding</td><td>Ensure the token’s user actually has access to the organization and projects in SonarQube Cloud. Re-check ALM bindings/visibility in SonarQube Cloud.</td></tr><tr><td><strong>Connection timeout</strong></td><td>Corporate firewall/proxy blocks egress</td><td>Allow outbound access from Oobeya to <code>https://sonarcloud.io</code> and required endpoints.</td></tr><tr><td><strong>SSL / TLS error</strong></td><td>Middlebox/proxy inspection or cert issue</td><td>Ensure standard TLS outbound is allowed; avoid interception that breaks TLS handshakes.</td></tr></tbody></table>
+<table><thead><tr><th width="186.00115966796875">Issue</th><th width="209.07318115234375">Possible Cause</th><th>Fix</th></tr></thead><tbody><tr><td><strong>401 Unauthorized</strong></td><td>Invalid/expired token</td><td>Generate a valid token in <strong>My Account → Access Tokens</strong> and update the data source.</td></tr><tr><td><strong>Organization not found</strong></td><td>Wrong <strong>Organization Key</strong> (display name vs key)</td><td>Use the <strong>org key</strong> from the org URL or settings page. <a href="https://docs.sonarsource.com/sonarqube-cloud/getting-started/viewing-organizations?utm_source=chatgpt.com">docs.sonarsource.com</a></td></tr><tr><td><strong>No projects discovered</strong></td><td>Token user lacks access / projects private via ALM binding</td><td>Ensure the token’s user actually has access to the organization and projects in SonarQube Cloud. Re-check ALM bindings/visibility in SonarQube Cloud.</td></tr><tr><td><strong>Connection timeout</strong></td><td>Corporate firewall/proxy blocks egress</td><td>Allow outbound access from Oobeya to <code>https://sonarcloud.io</code> and required endpoints.</td></tr><tr><td><strong>SSL / TLS error</strong></td><td>Middlebox/proxy inspection or cert issue</td><td>Ensure standard TLS outbound is allowed; avoid interception that breaks TLS handshakes.</td></tr></tbody></table>
 
 **Need help?** Contact **Oobeya Support** or your **Customer Success Manager**.
 

@@ -7,6 +7,8 @@ icon: jira
 
 ### 1. **Generate Jira Cloud API Token**
 
+Use a separate, normal Atlassian account. Tokens of Atlassian service accounts do not work with Oobeya. Give the account the **Browse Projects** permission (in some sites **Browse spaces**) in the projects you want to analyze, and share the filter of each board with it. Sign in to Jira with this account before you start.
+
 1. Click on the **profile** picture at the top right of the screen, then select **Account Settings**.
 
 ![](https://firebasestorage.googleapis.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FbJT79Dk5G6ERsBMk17Ej%2Ffile.png?alt=media)
@@ -19,7 +21,7 @@ icon: jira
 
 ![](https://firebasestorage.googleapis.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2F0mpsKeUqc89JaOJOoVZv%2Ffile.png?alt=media)
 
-4\. Click the "**Create API token**" button at the top of the page.
+4\. Click the "**Create API token**" button at the top of the page. Do not choose "**Create API token with scopes**": a token with scopes does not work with your site address. Enter a name and an expiration date (up to one year), and click **Create**.
 
 <figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FknosWWLqYDAZWUeyJEce%2Fimage.png?alt=media&#x26;token=6a34b4f5-aeb2-47c9-99ae-c751cea3438f" alt=""><figcaption></figcaption></figure>
 

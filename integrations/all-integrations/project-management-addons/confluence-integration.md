@@ -10,10 +10,10 @@ Oobeya reads space and page metadata from Confluence (creation and update dates,
 
 ### 1. Prepare the credentials
 
-* **Confluence Cloud:** use the e-mail address of an Atlassian account and an [Atlassian API token](https://id.atlassian.com/manage-profile/security/api-tokens) of that account.
-* **Confluence Server / Data Center:** use a Confluence user's username and password, or a personal access token.
+* **Confluence Cloud:** use the e-mail address of an Atlassian account and an [Atlassian API token](https://id.atlassian.com/manage-profile/security/api-tokens) of that account. Click **Create API token**, not **Create API token with scopes**: a token with scopes does not work with your site address. Use a separate, normal Atlassian account. Tokens of Atlassian service accounts do not work either.
+* **Confluence Server / Data Center:** use a Confluence user's username and password.
 
-The account needs read access to the spaces you want to analyze.
+The account needs the **View** permission in the spaces you want to analyze.
 
 ### 2. Connect Confluence in Oobeya
 
@@ -22,12 +22,12 @@ The account needs read access to the spaces you want to analyze.
 3. Select the version **Confluence v1** and fill in the form (see the fields below).
 4. Click **Test Connection** to verify the connection, then click **Add**.
 
-| Field                | Value                                                                                                                               |
-| -------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
-| **Data Source Name** | A name you choose for this connection, for example _Confluence Cloud_.                                                              |
-| **Server URL**       | The address of your Confluence Cloud site or of your Confluence Server / Data Center, for example `https://confluence.example.com`. |
-| **Username**         | The Atlassian account e-mail (Cloud) or the Confluence username (Server / Data Center).                                             |
-| **Password / Token** | The API token (Cloud), or the password or personal access token (Server / Data Center).                                             |
+| Field                | Value                                                                                                                                                                                                               |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Data Source Name** | A name you choose for this connection, for example _Confluence Cloud_.                                                                                                                                              |
+| **Server URL**       | Cloud: the address of your site with `/wiki` at the end, for example `https://your-company.atlassian.net/wiki`. Server / Data Center: the address of your Confluence, for example `https://confluence.example.com`. |
+| **Username**         | The Atlassian account e-mail (Cloud) or the Confluence username (Server / Data Center).                                                                                                                             |
+| **Password / Token** | The API token (Cloud), or the password (Server / Data Center).                                                                                                                                                      |
 
 <figure><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2Fuorzz6K9GTJoVrWMx1qf%2Fform-confluence.png?alt=media&#x26;token=f65c2d01-e89b-4e4e-aca8-fdde3d12565f" alt="Confluence data source form in Oobeya"><figcaption><p>The Confluence data source form on the Integrations page.</p></figcaption></figure>
 

@@ -7,6 +7,8 @@ icon: bitbucket
 
 ### 1. **Create an Atlassian API token**
 
+Use an Atlassian account that can read the repositories you want to analyze.
+
 1. Navigate to [Atlassian Account – Security → API tokens](https://id.atlassian.com/manage-profile/security/api-tokens).
 2. Click **Create API token with scopes**.
 
@@ -20,10 +22,10 @@ icon: bitbucket
 
 <figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FseoUs61pNEUTvc8L2g4T%2Fimage.png?alt=media&#x26;token=4498ea9b-1563-484c-a32f-645fd3d15025" alt=""><figcaption></figcaption></figure>
 
-5. Select the scopes as shown below:<br>
-
-<figure><img src="https://3582076375-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FZw5lo2mvHEu6kpIvBf1z%2Fimage.png?alt=media&#x26;token=bf6dbe96-78b6-448c-81ec-c755d97d81ec" alt=""><figcaption></figcaption></figure>
-
+5. Select these three scopes:
+   * `read:repository:bitbucket`: repositories and commits.
+   * `read:pullrequest:bitbucket`: pull requests and their comments.
+   * `read:pipeline:bitbucket`: pipelines and deployments.
 6. Review the token and complete the token creation process.
 
 ### 2. Connect Bitbucket Cloud in Oobeya
@@ -33,12 +35,12 @@ icon: bitbucket
 3. Select the version **BitbucketCloud 2.0** and fill in the form (see the fields below).
 4. Click **Test Connection** to verify the connection, then click **Add**.
 
-| Field                | Value                                                                  |
-| -------------------- | ---------------------------------------------------------------------- |
-| **Data Source Name** | A name you choose for this connection, for example _Bitbucket Cloud_.  |
-| **Username**         | The e-mail address of your Atlassian account.                          |
-| **App Password**     | The API token from step 1. The field is still labelled _App Password_. |
-| **Workspace**        | Your Bitbucket Cloud workspace ID.                                     |
+| Field                | Value                                                                                              |
+| -------------------- | -------------------------------------------------------------------------------------------------- |
+| **Data Source Name** | A name you choose for this connection, for example _Bitbucket Cloud_.                              |
+| **Username**         | The e-mail address of your Atlassian account.                                                      |
+| **App Password**     | The API token from step 1. The field is still labelled _App Password_.                             |
+| **Workspace**        | Your Bitbucket Cloud workspace ID: the part after `bitbucket.org/` in the address of a repository. |
 
 <figure><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FtU2T0pxZDtKI0hWrl8Q1%2Fform-bitbucket-cloud.png?alt=media&#x26;token=903c1d0b-6f4c-414a-829f-e1f8e0876db0" alt="Bitbucket Cloud data source form in Oobeya"><figcaption><p>The Bitbucket Cloud data source form on the Integrations page.</p></figcaption></figure>
 

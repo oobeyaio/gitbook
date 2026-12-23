@@ -6,21 +6,12 @@ description: Learn about Sentry & Oobeya Integration.
 
 ### 1. Generate Sentry Auth Token
 
-1. Click on your **account** name on Sentry and select the "**API keys**" as in the following:
+Use a separate Sentry user, and add it to the teams that own your projects. Oobeya lists only the projects of these teams.
 
-![](https://firebasestorage.googleapis.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2F02MyNKdx6EC4OSpB9seu%2Ffile.png?alt=media)
-
-2\. Click to the "**Create New Token**" button:
-
-![](https://firebasestorage.googleapis.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2Fg8cOw0U6XLkbBb8Z6vl6%2Ffile.png?alt=media)
-
-3\. Configure the "**Scopes**" area by selecting permissions and then click the "**Create Token**" button.
-
-![Inserting image...](https://firebasestorage.googleapis.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FbiL51gPGL9GYDblzgT2q%2Ffile.png?alt=media)
-
-4\. Copy and save the auth token.
-
-![](https://firebasestorage.googleapis.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FaEoYHdQaKLCuzuhLyA4A%2Ffile.png?alt=media)
+1. Sign in to Sentry with that user. Open the account menu, click **Settings**, and open **Developer Settings** > **Personal Tokens**. In older versions, this page is called **User Auth Tokens**.
+2. Click **Create New Token** and enter a name.
+3. Under **Permissions**, set **Project** to **Read** and **Issue & Event** to **Read**. Leave everything else at **No Access**.
+4. Click **Create Token**. Copy the token now, because Sentry shows it only once.
 
 ### 2. Connect Sentry in Oobeya
 
@@ -29,11 +20,11 @@ description: Learn about Sentry & Oobeya Integration.
 3. Select the version **Sentry v0** and fill in the form (see the fields below).
 4. Click **Test Connection** to verify the connection, then click **Add**.
 
-| Field                | Value                                                        |
-| -------------------- | ------------------------------------------------------------ |
-| **Data Source Name** | A name you choose for this connection, for example _Sentry_. |
-| **Server URL**       | The URL of your Sentry instance.                             |
-| **Token**            | The auth token from step 1.                                  |
+| Field                | Value                                                                                                                                        |
+| -------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Data Source Name** | A name you choose for this connection, for example _Sentry_.                                                                                 |
+| **Server URL**       | The URL of your own Sentry server without a path. For Sentry in the cloud: `https://sentry.io`, or `https://de.sentry.io` for the EU region. |
+| **Token**            | The auth token from step 1.                                                                                                                  |
 
 <figure><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2Fm2pGUBcXo6bUjxsovySl%2Fform-sentry.png?alt=media&#x26;token=26bd5a4c-d950-4289-a35d-fb17382da1d7" alt="Sentry data source form in Oobeya"><figcaption><p>The Sentry data source form on the Integrations page.</p></figcaption></figure>
 

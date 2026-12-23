@@ -10,9 +10,9 @@ Zephyr is a test management tool for Jira. Oobeya reads Zephyr test projects and
 
 * **Zephyr on Jira Server / Data Center:** a Jira user with read access to the test projects, with its password or a personal access token.
 * **Zephyr Scale Cloud:** three values:
-  * the e-mail address of an Atlassian account,
-  * a Jira API token of that account,
-  * a Zephyr API token, created in Jira from the Zephyr Scale settings of your profile.
+  * the e-mail address of a separate, normal Atlassian account with the **Browse Projects** permission in the test projects,
+  * a Jira API token of that account. Click **Create API token**, not the one with scopes. Tokens of Atlassian service accounts do not work,
+  * a Zephyr API token of the same account. Sign in to Jira with this account and open **Settings** > **General settings**. Under **Apps**, open **Zephyr API Access Tokens** and click **Create access token**.
 
 ### 2. Connect Zephyr in Oobeya
 

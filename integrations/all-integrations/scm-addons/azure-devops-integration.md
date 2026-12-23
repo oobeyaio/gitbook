@@ -20,9 +20,8 @@ Oobeya **Azure DevOps addon** is compatible with both Azure DevOps Services (clo
 The required permissions are:
 
 * Build – _Read_
-* Code – _Read_
+* Code – _Read_ (also covers pull requests and their comments)
 * Project and Team – _Read_
-* Pull Request Threads – _Read_
 * Release – _Read_
 * Test Management – _Read_
 * Work Items – _Read_

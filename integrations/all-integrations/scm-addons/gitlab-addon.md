@@ -7,12 +7,16 @@ icon: gitlab
 
 ### 1. **Create GitLab Access Token**
 
-1. Navigate to GitLab **Settings** and click the **"Access Tokens"** tab.
-2. Select _**read**_ permissions for the connection and click the **"Create personal access token"** button.
+Use a separate GitLab user for Oobeya. Add it to the groups you want to analyze with the **Reporter** role.
 
-![](https://firebasestorage.googleapis.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FmbU5bPqLafKgvMjjxiqA%2Ffile.png?alt=media)
+1. Sign in to GitLab with that user. Click the avatar, select **Edit profile**, and open **Access** > **Personal access tokens**. In older versions, this page is called **Access tokens**.
+2. Click **Generate token** and select **Legacy token**. In older versions, click **Add new token**.
+3. Enter a token name and an expiration date, and select these two scopes:
+   * `read_api`: projects, merge requests, and pipelines.
+   * `read_repository`: code and commits.
+4. Click **Generate token**. Copy the token now, because GitLab shows it only once.
 
-3\. Copy and save the _access token_ to use on the Oobeya data source connection.
+Do not select `api`. It also allows changes, and Oobeya does not need it.
 
 ### 2. Connect GitLab in Oobeya
 
