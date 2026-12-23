@@ -18,7 +18,7 @@ A **data source** is one connection to one tool: for example, one GitHub organiz
 5. Fill in the form. The fields depend on the tool; typical fields are:
    * **Data Source Name**: a name you choose, shown in analysis forms (for example, _GitHub - Platform_).
    * **Server URL**: the address of a self-hosted tool. Cloud-only tools do not ask for it.
-   * **Username**, **Password**, **Token**, or **API key**: the credentials Oobeya uses to read data. Use a read-only service account where possible.
+   * **Username**, **Password**, **Token**, or **API key**: the credentials Oobeya uses to read data. Use a read-only service account where possible. Oobeya can also read them from your secret manager, see [Secret Manager Integration](https://docs.oobeya.io/integrations/secret-manager-integration).
 6. Click **Test Connection** to check that Oobeya can reach the tool with these credentials.
 7. Click **Add**.
 

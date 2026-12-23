@@ -46,5 +46,5 @@ See [DORA Metrics Introduction](https://docs.oobeya.io/deployment-analytics/dora
 | **Time to Restore Service Trend**      | Change in restoration time over time.                                             |
 
 {% hint style="info" %}
-Change Failure Rate and Time to Restore Service require a correctly configured failure-detection source and production deployment mapping.
+Change Failure Rate and Time to Restore Service require a correctly configured failure-detection source and production deployment mapping. With Jenkins, you can count only the runs that deploy to production: filter them by a parameter, for example ENV=production, or select a stage. With a stage, a run counts as a successful deployment only if that stage succeeded.
 {% endhint %}

@@ -36,7 +36,7 @@ You can deactivate user accounts that you do not want to log in to the Oobeya. C
 * **Hostname:** Hostname or IP address of the server running LDAP. _(Example: ldap.mydomain.com)_
 * **Port:** Port of the server running LDAP.
 * **User DN:** _Bind DN_, A read only user that can perform LDAP searches. _(Example: cn=user,dc=domain,dc=name)_
-* **Password:** Password of the bind user.
+* **Password:** Password of the bind user. You can also read it from your secret manager, see [Secret Manager Integration](https://docs.oobeya.io/integrations/secret-manager-integration).
 * **Base DN:** Root LDAP node from which to search for users and groups. _(Example: cn=users,dc=mydomain,dc=com)_
 
 ### WHAT'S NEXT?

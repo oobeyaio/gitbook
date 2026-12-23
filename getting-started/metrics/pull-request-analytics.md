@@ -21,29 +21,31 @@ Pull Request Analytics shows review responsiveness, collaboration, flow efficien
 
 ### Pull Request Time Metrics
 
-| Metric                                   | What it measures                                                                |
-| ---------------------------------------- | ------------------------------------------------------------------------------- |
-| **Coding Time**                          | Time between the first commit and the opening of the pull request.              |
-| **Code Review Cycle Time**               | Time between the pull request opening and merge.                                |
-| **Time to Merge**                        | Time between the first commit and merge.                                        |
-| **Average Review Time**                  | Average time taken by reviewers to complete a pull request review.              |
-| **Coding Time Over Goal (%)**            | Percentage of pull requests whose Coding Time exceeds the configured goal.      |
-| **Code Review Cycle Time Over Goal (%)** | Percentage of pull requests whose review cycle exceeds the configured goal.     |
-| **Time to Merge Over Goal (%)**          | Percentage of pull requests whose Time to Merge exceeds the configured goal.    |
-| **PRs Merged Within Goal (%)**           | Percentage of merged pull requests completed within the configured target time. |
+| Metric                                   | What it measures                                                                                       |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| **Coding Time**                          | Time between the first commit and the opening of the pull request.                                     |
+| **Code Review Cycle Time**               | Time between the pull request opening and merge.                                                       |
+| **Time to Merge**                        | Time between the first commit and merge.                                                               |
+| **Average Review Time**                  | Average time taken by reviewers to complete a pull request review.                                     |
+| **Coding Time Over Goal (%)**            | Percentage of pull requests whose Coding Time exceeds the configured goal.                             |
+| **Code Review Cycle Time Over Goal (%)** | Percentage of pull requests whose review cycle exceeds the configured goal.                            |
+| **Time to Merge Over Goal (%)**          | Percentage of pull requests whose Time to Merge exceeds the configured goal.                           |
+| **PRs Merged Within Goal (%)**           | Percentage of merged pull requests completed within the configured target time.                        |
+| **PR Cycle Time**                        | On the Team Scorecard: average time between the first commit and the merge, over merged pull requests. |
 
 ### Pull Request Size and Review Metrics
 
-| Metric                              | What it measures                                                      |
-| ----------------------------------- | --------------------------------------------------------------------- |
-| **Pull Request Size**               | Total number of lines added, removed, and changed in a pull request.  |
-| **Average Pull Request Size**       | Average size of pull requests during the selected period.             |
-| **Pull Request Size Over Goal (%)** | Percentage of pull requests exceeding the configured size goal.       |
-| **Number of PR Reviewers**          | Number of reviewers assigned to or participating in pull requests.    |
-| **Review Comment Count**            | Number of review comments added to pull requests.                     |
-| **PR Approvals**                    | Number of pull request approvals.                                     |
-| **PR Needs Work**                   | Number of pull requests returned for changes.                         |
-| **PR Revert Rate (%)**              | Percentage of merged pull requests whose changes were later reverted. |
+| Metric                              | What it measures                                                                                              |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| **Pull Request Size**               | Total number of lines added, removed, and changed in a pull request.                                          |
+| **Average Pull Request Size**       | Average size of pull requests during the selected period.                                                     |
+| **Pull Request Size Over Goal (%)** | Percentage of pull requests exceeding the configured size goal.                                               |
+| **Number of PR Reviewers**          | Number of reviewers assigned to or participating in pull requests.                                            |
+| **Review Comment Count**            | Number of review comments added to pull requests.                                                             |
+| **PR Approvals**                    | Number of pull request approvals.                                                                             |
+| **PR Needs Work**                   | Number of pull requests returned for changes.                                                                 |
+| **PR Revert Rate (%)**              | Percentage of merged pull requests whose changes were later reverted.                                         |
+| **PR Size (median)**                | On the Team Scorecard: median size of merged pull requests. A few very large pull requests do not distort it. |
 
 ### Pull Request Risk Indicators
 

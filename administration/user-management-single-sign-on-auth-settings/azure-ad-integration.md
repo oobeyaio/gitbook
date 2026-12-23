@@ -41,7 +41,7 @@ You can deactivate user accounts that you do not want to log in to the Oobeya. C
 
 1. In Oobeya, select **Administration** in the left menu, then **Authentication** in the **Platform** section.
 2. Open the **Microsoft Entra ID** tab and turn on **Let users sign in to Oobeya with their Microsoft Entra ID accounts**.
-3. Fill in **Tenant ID**, **Client ID**, and **Client Secret** from the app registration above. **Email Key**, **Given Name Key**, and **Family Name Key** are optional claim names.
+3. Fill in **Tenant ID**, **Client ID**, and **Client Secret** from the app registration above. **Email Key**, **Given Name Key**, and **Family Name Key** are optional claim names. You can also read the client secret from your secret manager, see [Secret Manager Integration](https://docs.oobeya.io/integrations/secret-manager-integration).
 4. Optionally, turn on **Automatically remove user accounts from Oobeya if removed from Microsoft Entra ID**.
 5. Click **Save**.
 

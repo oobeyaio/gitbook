@@ -68,3 +68,57 @@ See [GitHub Copilot - AI Impact](https://docs.oobeya.io/ai-impact/github-copilot
 | **User Adoption and Engagement**            | Adoption and engagement indicators shown at user level.                                                      |
 | **Actual Contribution vs. AI Contribution** | Comparison between overall development contribution and AI-assisted contribution signals.                    |
 | **AI Contribution Rate (%)**                | Share of tracked development contribution associated with AI-assisted activity, where supported.             |
+
+### AI Coding Metrics on the Team Scorecard
+
+These metrics show how much code a team writes with AI and what comes of it. They come from [AI Coding Impact](https://docs.oobeya.io/team-health/ai-coding-impact-and-ai-maturity) and need the AI Usage module, a Git analysis, and [Blamely](https://blamely.ai/docs/welcome) for the AI lines.
+
+| Metric                           | What it measures                                                                                                                        |
+| -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| **AI Share of New Code (%)**     | New lines written with AI, divided by all new lines.                                                                                    |
+| **Developers Using AI**          | Developers who wrote a line with AI or used an AI assistant in the period.                                                              |
+| **AI-Assisted PRs (%)**          | Merged pull requests with at least one AI-written line, divided by all merged pull requests.                                            |
+| **AI PR Size (median)**          | Median size of AI-heavy pull requests, in which at least half of the new lines were written with AI.                                    |
+| **AI Rework (%)**                | AI-written lines that were changed again within the rework window, divided by all new AI-written lines. The default window is 21 days.  |
+| **AI Code Retention (%)**        | The part of AI-written code that was not reworked: `100 - AI Rework`.                                                                   |
+| **AI Suggestion Acceptance (%)** | Accepted AI lines divided by suggested AI lines.                                                                                        |
+| **Reclaimed Capacity (hours)**   | Estimated coding time saved. Oobeya compares each AI commit with the usual coding time of commits of a similar size written without AI. |
+| **Seats in Use**                 | Developers with AI assistant activity, out of the licensed seats of the team.                                                           |
+| **Cost per Assistant User**      | AI assistant cost in the period, divided by the developers who used an assistant.                                                       |
+| **Adoption Date**                | The first month in which the AI share of new code reached 20%.                                                                          |
+
+### AI Maturity
+
+| Metric                 | What it measures                                                                      |
+| ---------------------- | ------------------------------------------------------------------------------------- |
+| **AI Maturity Level**  | The level of the team: 1 Exploring, 2 Adopting, 3 Scaling, 4 Integrated, 5 AI-native. |
+| **Adoption breadth**   | How many of the active developers use AI.                                             |
+| **Usage depth**        | How much of the AI code comes from chat and agents, not from code completion.         |
+| **Flow impact**        | Whether coding, merging, and lead time got faster since the adoption date.            |
+| **Quality guardrails** | Whether rework stays low and pull requests stay small.                                |
+| **Value**              | How much coding time the team gets back.                                              |
+
+Each of the five scores is between 1 and 5. See [how the level is calculated](https://docs.oobeya.io/team-health/ai-coding-impact-and-ai-maturity#ai-maturity).
+
+### Before and After AI
+
+Oobeya compares the three months before the adoption date with the selected period. You can also compare AI users with non-users, developers with higher and lower adoption, and teams with high and low adoption. These comparisons leave out the metrics that exist only for a whole team: Lead Time for Changes, Deployment Frequency, Change Failure Rate, and New Quality Issues per 1k Lines.
+
+| Metric                              | What it measures                                                                                 |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------ |
+| **Coding Time per Commit**          | Time from the first commit to the opening of the pull request, divided by the number of commits. |
+| **PR Time to Merge**                | Time from the opening of a pull request to its merge.                                            |
+| **PR Size (Median Lines)**          | Median size of merged pull requests.                                                             |
+| **Lead Time for Changes**           | Time from commit to production.                                                                  |
+| **Deployment Frequency**            | How often the team deploys to production.                                                        |
+| **Change Failure Rate (%)**         | Share of deployments that led to a failure.                                                      |
+| **Rework Rate (%)**                 | Share of new code that was changed again within the rework window.                               |
+| **Coding Efficiency (%)**           | Share of code changes that were not rework.                                                      |
+| **New Quality Issues per 1k Lines** | New SonarQube issues per 1,000 added lines.                                                      |
+| **Bug Count per Team**              | Bugs that SonarQube found in the code of the team.                                               |
+
+Each metric gets a verdict: **Improved**, **No change**, or **Worsened**.
+
+{% hint style="info" %}
+These comparisons show trends that happen at the same time. They do not prove that AI is the cause.
+{% endhint %}

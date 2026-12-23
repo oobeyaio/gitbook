@@ -12,19 +12,20 @@ See [Total Code Quality Index](https://docs.oobeya.io/quality-analytics/total-co
 
 ### Core Quality Metrics
 
-| Metric                           | What it measures                                                                                |
-| -------------------------------- | ----------------------------------------------------------------------------------------------- |
-| **Technical Debt - Overall**     | Estimated remediation time required to fix all maintainability issues in the analyzed codebase. |
-| **Technical Debt - New Period**  | Technical debt introduced during the selected period or on new code.                            |
-| **Technical Debt per Developer** | Technical debt attributed to each developer based on source-control author information.         |
-| **Added Technical Debt**         | Technical debt introduced during the selected period.                                           |
-| **Code Quality Issues**          | Total number of quality issues detected by the connected code-quality platform.                 |
-| **Bugs**                         | Number of reliability issues.                                                                   |
-| **Vulnerabilities**              | Number of security issues.                                                                      |
-| **Code Smells**                  | Number of maintainability issues.                                                               |
-| **Duplicated Lines (%)**         | Percentage of code identified as duplicated.                                                    |
-| **Test Coverage (%)**            | Percentage of analyzed code covered by tests.                                                   |
-| **Lines of Code**                | Total analyzed codebase size used as an input for normalization and quality analysis.           |
+| Metric                              | What it measures                                                                                     |
+| ----------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| **Technical Debt - Overall**        | Estimated remediation time required to fix all maintainability issues in the analyzed codebase.      |
+| **Technical Debt - New Period**     | Technical debt introduced during the selected period or on new code.                                 |
+| **Technical Debt per Developer**    | Technical debt attributed to each developer based on source-control author information.              |
+| **Added Technical Debt**            | Technical debt introduced during the selected period.                                                |
+| **Code Quality Issues**             | Total number of quality issues detected by the connected code-quality platform.                      |
+| **Bugs**                            | Number of reliability issues.                                                                        |
+| **Vulnerabilities**                 | Number of security issues.                                                                           |
+| **Code Smells**                     | Number of maintainability issues.                                                                    |
+| **Duplicated Lines (%)**            | Percentage of code identified as duplicated.                                                         |
+| **Test Coverage (%)**               | Percentage of analyzed code covered by tests.                                                        |
+| **Lines of Code**                   | Total analyzed codebase size used as an input for normalization and quality analysis.                |
+| **New Quality Issues per 1k Lines** | New quality issues per 1,000 added lines of code. Shown in the AI comparisons of the Team Scorecard. |
 
 ### Severity and Risk Metrics
 
@@ -42,6 +43,7 @@ See [Total Code Quality Index](https://docs.oobeya.io/quality-analytics/total-co
 | **Project Security Risk Score**             | Aggregated security risk for the analyzed project.                                    |
 | **Project Reliability Risk Score**          | Aggregated reliability risk for the analyzed project.                                 |
 | **Project Maintainability Risk Score**      | Aggregated maintainability risk for the analyzed project.                             |
+| **Security Vulnerabilities**                | On the Team Scorecard: number of blocker and high-severity security issues.           |
 
 The Issue Risk calculation follows this structure:
 
