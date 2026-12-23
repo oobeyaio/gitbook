@@ -1,5 +1,7 @@
 ---
-description: Drive performance through visibility and recognition.
+description: >-
+  Turn engineering KPIs into a friendly league for teams or developers, and
+  celebrate progress.
 icon: trophy
 ---
 
@@ -7,58 +9,56 @@ icon: trophy
 
 ### What is Gamification in Software Engineering?
 
-**Gamification** refers to applying game design elements — such as goals, feedback, competition, and rewards — to non-game contexts. In software engineering, it means helping teams engage with their performance metrics in a transparent, collaborative, and motivating way.
+**Gamification** adds game elements, such as goals, points, rounds and leagues, to daily work. In software engineering, it helps teams look at their **engineering KPIs** together and improve one habit at a time.
 
-Gamification isn’t about turning work into play. It’s about utilizing motivational techniques and transparent feedback loops to promote accountability, drive improvement, and facilitate data-driven coaching. When paired with **Engineering KPIs**, it becomes a powerful strategy for optimizing performance.
-
-***
+It does not turn work into play, and it does not grade people. The rules are open, the data comes from your connected tools, and everybody in the league sees the same points.
 
 ### Motivate Teams with Transparent Scoring
 
-Turn **engineering KPIs** into a source of motivation with **Oobeya’s Gamification module**. Track progress, foster healthy competition, and celebrate achievements through automated scorecards, team leagues, and customizable performance rules — all powered by real engineering data.
+In **Oobeya Gamification**, you create a league: choose the KPIs, set their points and select the participants. After each round, Oobeya calculates the points, a referee approves them, and the leaderboard shows the progress.
 
-***
+* **Team league:** teams earn points together. This is the best start, because good delivery is teamwork.
+* **Individual league:** developers earn points for themselves. It fits a group that wants to practice a habit, such as reviewing quickly or helping others.
+
+<figure><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2Fu8xR4ItCHDMYgo7LW23K%2Fgam-leaderboard.png?alt=media&#x26;token=9e79ba01-3917-45bb-b193-72a3f0cba6cc" alt="A league: Leaderboard with the points of the last rounds"><figcaption><p>A league: Leaderboard with the points of the last rounds</p></figcaption></figure>
 
 {% stepper %}
 {% step %}
-#### **Align goals with measurable outcomes**
+#### Align goals with measurable outcomes
 
-Define **what success looks like** using clear, data-driven scoring rules tied to engineering KPIs such as review responsiveness, delivery speed, and code quality.
+Choose one habit and a few KPIs for it, for example quicker code reviews. Give each KPI **scoring rules**, such as 5 points for a Code Review Cycle Time below 1 day. Share the rules before the first round.
 {% endstep %}
 
 {% step %}
 #### Make performance fun, visible, and rewarding
 
-Introduce **healthy competition** **between teams** with transparent scoreboards, weekly rounds, and league-style rankings that engage without adding pressure.
+Play in **rounds** of one week, two weeks or a month. Everybody in the league sees the positions, the points and the rule behind each point.
 {% endstep %}
 
 {% step %}
 #### Recognize achievements and promote engagement
 
-Automatically highlight top performers and most improved teams to **reinforce positive behaviors** and **boost morale**.
+The arrows in the **leaderboard** compare each round with the one before. Celebrate the team that improved the most, not only the winner.
 {% endstep %}
 {% endstepper %}
 
-<p align="center"><a href="https://oobeya.io/schedule-a-demo" class="button primary">Learn how to gamify your KPIs ></a></p>
-
-***
-
 ### Why Gamification Matters for Engineering Leaders?
 
-With distributed teams and increasingly complex delivery pipelines, leaders need better tools for visibility, alignment, and performance management.
+* **Data Transparency:** The points come from your connected tools. Open a round to see the value and the rule behind every score.
+* **Alignment:** Shared KPIs show every team what good looks like.
+* **Ownership:** Teams see which KPI gave them points, and which one they can work on next.
+* **Better Coaching:** The trend over the rounds shows where a team needs help.
+* **Higher Engagement:** Visible progress is easy to celebrate.
 
-* **Data Transparency:** Real-time insight into individual and team performance
-* **Alignment**: Shared KPIs help teams align on what success looks like
-* **Ownership**: Developers take more responsibility when they see their impact
-* **Better Coaching**: Leaders can identify trends and coach without micromanaging
-* **Higher Engagement**: Teams stay motivated by seeing and celebrating progress
+{% hint style="warning" %}
+**Keep it a game.** Do not use league points for salaries or performance reviews.
+{% endhint %}
 
-<figure><img src="../.gitbook/assets/image (459).png" alt=""><figcaption><p>Oobeya Gamification</p></figcaption></figure>
+### Start Your First League
 
-***
+* [Gamification](https://docs.oobeya.io/gamification/gamification): how leagues, rounds and points work
+* [Gamification for Teams](https://docs.oobeya.io/gamification/gamification-for-teams): create a team league, with videos
+* [Gamification for Individuals](https://docs.oobeya.io/gamification/gamification-for-individuals): create an individual league, with a video
+* [Manage Rounds](https://docs.oobeya.io/gamification/manage-rounds): check and approve the points
 
-:information\_source: **View the full Gamification documentation:**
-
-{% content-ref url="../gamification/gamification.md" %}
-[gamification.md](../gamification/gamification.md)
-{% endcontent-ref %}
+<p align="center"><a href="https://oobeya.io/schedule-a-demo" class="button primary">Learn how to gamify your KPIs ></a></p>
