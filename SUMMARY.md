@@ -120,10 +120,12 @@ hidden: true
 ## Team Health
 
 * [Team Health](team-health/team-health-overview.md)
-* [Adding A Team](team-health/adding-a-team.md)
+* [Create and Manage Teams](team-health/adding-a-team.md)
 * [Team Scorecard](team-health/team-scorecards.md)
-* [Project Analytics (Scrum Teams) Widget](team-health/project-analytics-scrum-teams-widget.md)
-* [Developer Onboarding Metrics Widget](team-health/developer-onboarding-metrics-widget.md)
+* [Set Up a Team Scorecard](team-health/set-up-a-team-scorecard.md)
+* [Executive View](team-health/executive-view.md)
+* [Scrum and Kanban on the Team Scorecard](team-health/project-analytics-scrum-teams-widget.md)
+* [Developer Onboarding Metrics](team-health/developer-onboarding-metrics-widget.md)
 * [Updating Team Scorecard configuration to display DORA Metrics](team-health/updating-team-scorecard-configuration-to-display-dora-metrics.md)
 
 ## Organization Stats <a href="#organization" id="organization"></a>

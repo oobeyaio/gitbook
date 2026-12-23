@@ -1,64 +1,50 @@
 ---
-description: >-
-  Learn how to feed onboarding data into Oobeya and interpret the Developer
-  Onboarding Metrics widget.
+description: Follow how new developers settle in, and connect your HR and ticketing data.
 ---
 
-# Developer Onboarding Metrics Widget
+# Developer Onboarding Metrics
 
-The **Developer Onboarding Metrics** widget helps teams understand how effectively new developers onboard into their teams. It combines hire date, first commit, early task effort, and support data to show how quickly developers become active and how much support they need during onboarding.
-
-The widget is available on the **Team Scorecard** screen and can be filtered by the selected team and date range.
-
-### What the widget shows
-
-The widget provides both a summary view and a developer-level table.
-
-It tracks the following metrics:
-
-| Metric                | Description                                                                                                  |
-| --------------------- | ------------------------------------------------------------------------------------------------------------ |
-| Hires                 | Number of developers hired within the selected period.                                                       |
-| Avg. Commit Days      | Average number of days between hire date and first commit.                                                   |
-| Avg. Effort Fit (%)   | Average ratio of estimated effort to actual effort for the developer's first four completed tasks.           |
-| Avg. Support Requests | Average number of support requests created before the first commit.                                          |
-| Avg. Total Support    | Average total number of support requests and incidents created before the first commit.                      |
-| Terminations          | Number of developers whose termination date falls within the selected period.                                |
-| Terminated            | Percentage of terminated developers who left within the first half of the selected period after being hired. |
+This widget shows how new developers settle in: how soon they make their first commit, how their first tasks go, and how much support they need. You find it in the **Adaptation** stage of the [Team Scorecard](https://docs.oobeya.io/team-health/team-scorecards).
 
 {% hint style="info" %}
-All averages exclude developers whose corresponding field has no data.
+The widget needs data from your HR and ticketing systems. You send it once with the [REST API](https://docs.oobeya.io/api-reference/oobeya-rest-api), and then keep it up to date. The steps below are for the person who sets this up.
 {% endhint %}
 
-### Prerequisites
+## What You See
 
-Before using the Developer Onboarding Metrics widget, make sure that:
+The widget lists the developers of the team who were **hired in the selected period**.
 
-1. The user exists in Oobeya.
-2. The user has a developer profile.
-3. The developer profile is linked to the relevant version control and issue tracking accounts.
-4. The developer is assigned to at least one team.
-5. API requests include the following header:
+| Metric                    | Meaning                                                                                                                                                                       |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Hires**                 | Developers hired in the period.                                                                                                                                               |
+| **Avg. Commit Days**      | Average number of days from the hire date to the first commit.                                                                                                                |
+| **Avg. Effort Fit (%)**   | Estimated effort compared with actual effort for the first four tasks with logged time. Below 100% means that the tasks took longer than estimated.                           |
+| **Avg. Support Requests** | Average number of support requests before the first commit.                                                                                                                   |
+| **Avg. Total Requests**   | Average number of support requests and incidents before the first commit.                                                                                                     |
+| **Terminations**          | How many of these new developers have a termination date.                                                                                                                     |
+| **Terminated**            | Of the developers who left, the percentage who left early: within half the length of the selected period after they were hired. For a period of one year, that is six months. |
 
-```http
-Oobeya-API-Key: <your-key>
-```
+Below the summary, a table shows the same data for each developer. You can export it to Excel. A dash means that Oobeya has no data. Averages leave these developers out.
 
-### Data Integration Flow
+## Where the Data Comes From
 
-To populate the widget, follow these steps:
+| Data                           | Source                                 |
+| ------------------------------ | -------------------------------------- |
+| Hire and termination dates     | You send them (step 1)                 |
+| First commit                   | Oobeya finds it in your Git analyses   |
+| Effort of the first tasks      | Oobeya finds it in your board analyses |
+| Support requests and incidents | You send them (step 3)                 |
 
-1. Register the developer's hire date and termination date.
-2. Retrieve the developer's first commit data from Oobeya.
-3. Calculate onboarding support metrics in your own ticketing system.
-4. Push the calculated support metrics to Oobeya.
-5. View the consolidated report in the widget.
+## Before You Start
 
-### Step 1: Register Hire and Termination Dates
+* An administrator has switched on **Show Team Member Onboarding Metrics on Team Scorecard** in the feature settings.
+* You have an Oobeya API key. Send it in the `Oobeya-API-Key` header of every request.
+* Every new developer has a profile in Oobeya and is a member of a team.
+* The Git and board accounts of the developer are [linked to the profile](https://docs.oobeya.io/scorecards/adding-a-related-account-information-to-oobeya-profile).
 
-#### Create a new user
+## Step 1: Send the Hire Date
 
-Use the following endpoint to create a new user with hire and termination information.
+Add `hireDate` when you create a user:
 
 ```http
 POST /apis/v1/users
@@ -68,101 +54,65 @@ Oobeya-API-Key: <your-key>
 
 ```json
 {
+  "name": "Jane",
+  "surname": "Doe",
   "username": "jane.doe",
-  "email": "jane.doe@company.com",
-  "fullName": "Jane Doe",
-  "roles": ["ROLE_USER"],
-  "hireDate": "2024-08-17T00:00:00+03:00",
-  "terminationDate": null
+  "email": "jane.doe@example.com",
+  "password": "<initial-password>",
+  "userType": "DB",
+  "companyRole": "DEVELOPER",
+  "hireDate": "2026-08-17T00:00:00+03:00"
 }
 ```
 
-#### Update an existing user
-
-Use the following endpoint to add or update hire and termination dates for an existing user.
+For a user who already exists, send the same body with the `id` of the user:
 
 ```http
-PUT /apis/v1/users/{userId}
+PUT /apis/v1/users
 Content-Type: application/json
 Oobeya-API-Key: <your-key>
 ```
 
-```json
-{
-  "username": "jane.doe",
-  "email": "jane.doe@company.com",
-  "fullName": "Jane Doe",
-  "roles": ["ROLE_USER"],
-  "hireDate": "2024-08-17T00:00:00+03:00",
-  "terminationDate": "2025-08-17T00:00:00+03:00"
-}
-```
+| Field             | What to send                                                                             |
+| ----------------- | ---------------------------------------------------------------------------------------- |
+| `id`              | The id of the user. Only for updates. `GET /apis/v1/users?username=jane.doe` returns it. |
+| `companyRole`     | The code of a [company role](https://docs.oobeya.io/api-reference/company-roles).        |
+| `hireDate`        | The hire date with the time zone. The widget shows only developers with a hire date.     |
+| `terminationDate` | The last day, in the same format. Leave it out while the developer works for you.        |
 
-| Field             | Description                                                                                    |
-| ----------------- | ---------------------------------------------------------------------------------------------- |
-| `hireDate`        | Developer's hire date in ISO 8601 format. Required for onboarding metrics.                     |
-| `terminationDate` | Developer's termination date in ISO 8601 format. Send `null` if the developer is still active. |
-
-### Step 2: Retrieve First Commit Data
-
-After users are registered, Oobeya can return each developer's first commit based on their hire date.
-
-```http
-GET /apis/v1/reports/onboarding/first-commits?hireDateFrom=2024-08-17T00:00:00+03:00
-Oobeya-API-Key: <your-key>
-```
-
-| Parameter      | Description                                                              |
-| -------------- | ------------------------------------------------------------------------ |
-| `hireDateFrom` | Returns first commit data for users whose hire date is after this value. |
-
-#### Example response
-
-```json
-[
-  {
-    "userId": "60a1b2c3d4e5f6a7b8c9d0e1",
-    "developerId": "60a1b2c3d4e5f6a7b8c9d0e2",
-    "username": "jane.doe",
-    "userEmail": "jane.doe@company.com",
-    "fullName": "Jane Doe",
-    "hireDate": "2025-03-17T00:00:00",
-    "firstCommitDate": "2025-03-24T09:14:33",
-    "firstCommitSha": "a3f9d1e2b7c04..."
-  }
-]
-```
-
-Use the `username`, `userEmail`, and `firstCommitDate` values to calculate support request and incident counts in your own ticketing system.
-
-{% hint style="info" %}
-First commit data is calculated by Oobeya. You do not need to push it back.
+{% hint style="warning" %}
+When you update a user, always send `hireDate` again, even if you only add `terminationDate`. A date that you leave out is deleted. `password` is required in the request, but an update does not change it.
 {% endhint %}
 
-### Step 3: Push Onboarding Support Metrics
+## Step 2: Get the First Commits
 
-Support request and incident metrics are calculated on the customer side, using ticketing system data.
-
-Once calculated, these values can be pushed to Oobeya.
-
-#### Single metric upsert
+Oobeya finds the first commit of every developer. You need this date to count the support tickets before it.
 
 ```http
-POST /apis/v1/reports/onboarding/metrics
-Content-Type: application/json
+GET /apis/v1/reports/onboarding/first-commits?hireDateFrom=2026-08-17
 Oobeya-API-Key: <your-key>
 ```
 
+`hireDateFrom` returns the people hired from that date on. Without it, you get the people hired in the last 12 months.
+
+Each entry in the response looks like this:
+
 ```json
 {
+  "userId": "60a1b2c3d4e5f6a7b8c9d0e1",
+  "developerId": "60a1b2c3d4e5f6a7b8c9d0e2",
   "username": "jane.doe",
-  "email": "jane.doe@company.com",
-  "type": "REQUEST",
-  "count": 3
+  "userEmail": "jane.doe@example.com",
+  "fullName": "Jane Doe",
+  "hireDate": "2026-08-17T00:00:00",
+  "firstCommitDate": "2026-08-24T09:14:33",
+  "firstCommitSha": "a3f9d1e2b7c04"
 }
 ```
 
-#### Bulk metric upsert
+## Step 3: Send the Support Numbers
+
+In your ticketing system, count the tickets that the developer opened between the hire date and the first commit. Then send the numbers for several developers at once:
 
 ```http
 POST /apis/v1/reports/onboarding/metrics/bulk
@@ -173,167 +123,54 @@ Oobeya-API-Key: <your-key>
 ```json
 {
   "items": [
-    {
-      "username": "jane.doe",
-      "email": "jane.doe@company.com",
-      "type": "REQUEST",
-      "count": 3
-    },
-    {
-      "username": "jane.doe",
-      "email": "jane.doe@company.com",
-      "type": "INCIDENT",
-      "count": 4
-    },
-    {
-      "username": "john.smith",
-      "email": "john.smith@company.com",
-      "type": "REQUEST",
-      "count": 5
-    },
-    {
-      "username": "john.smith",
-      "email": "john.smith@company.com",
-      "type": "INCIDENT",
-      "count": 6
-    }
+    { "username": "jane.doe", "email": "jane.doe@example.com", "type": "REQUEST", "count": 3 },
+    { "username": "jane.doe", "email": "jane.doe@example.com", "type": "INCIDENT", "count": 1 }
   ]
 }
 ```
 
-| Field      | Description                                                             |
-| ---------- | ----------------------------------------------------------------------- |
-| `username` | Oobeya first tries to match the user by username.                       |
-| `email`    | Used as a fallback if the username cannot be matched.                   |
-| `type`     | Use `REQUEST` for support requests and `INCIDENT` for incident tickets. |
-| `count`    | Pre-calculated ticket count from the customer's ticketing system.       |
+To send a single number, use `POST /apis/v1/reports/onboarding/metrics` with one of these items as the body.
 
-{% hint style="info" %}
-These endpoints use upsert logic. Calling the endpoint again with a new count replaces the previous value.
-{% endhint %}
+| Field      | What to send                                              |
+| ---------- | --------------------------------------------------------- |
+| `username` | Oobeya looks for the user by this name first.             |
+| `email`    | Used if no user has that name.                            |
+| `type`     | `REQUEST` for support requests, `INCIDENT` for incidents. |
+| `count`    | The number of tickets. A new number replaces the old one. |
 
-### Step 4: Read the Consolidated Report
+If Oobeya does not find one of the users, it does not save the entries after it. Correct the entry and send the request again.
 
-After the data is pushed, you can retrieve the consolidated onboarding report.
+## Step 4: Check the Result
 
 ```http
-GET /apis/v1/reports/onboarding/metrics/report?hireDateFrom=2024-08-17T00:00:00+03:00
+GET /apis/v1/reports/onboarding/metrics/report?hireDateFrom=2026-08-17
 Oobeya-API-Key: <your-key>
 ```
 
-This endpoint joins user data, first commit data, effort data, and custom onboarding metrics. It returns one row per developer.
+The report lists the developers for whom you sent support numbers, with their hire date, first commit and numbers. Then open the Team Scorecard and choose a period that includes the hire dates.
 
-This is the same data source used by the widget table.
+## Common Questions
 
-### Metric Definitions
+<details>
 
-#### Time to First Commit
+<summary>A developer is missing from the widget. Why?</summary>
 
-Measures how many calendar days passed between the developer's hire date and first Git commit.
+Check that the user has a hire date in the selected period, and that the developer is a member of the team.
 
-```
-Commit Days = First Commit Date - Hire Date
-```
+</details>
 
-The widget header shows the average across developers who have first commit data.
+<details>
 
-#### First Four Tasks Effort Fit
+<summary>First Commit Date shows a dash. Why?</summary>
 
-Measures whether the developer completed their first four assigned tasks within the estimated effort.
+The Git account is not linked to the profile, or the repository has no Git analysis yet.
 
-```
-Effort Fit (%) = Target Effort / Actual Effort × 100
-```
+</details>
 
-| Field         | Description                                                  |
-| ------------- | ------------------------------------------------------------ |
-| Target Effort | Sum of estimated effort for the first four qualifying tasks. |
-| Actual Effort | Sum of actual effort for the same tasks.                     |
+<details>
 
-Tasks without both estimated effort and actual effort values are excluded.
+<summary>Effort Fit shows a dash. Why?</summary>
 
-A value below `100%` means the actual effort was higher than the estimated effort.
+The first tasks have no estimated or no actual effort, or the board account is not linked to the profile.
 
-#### Support Requests
-
-The number of request tickets opened by the developer between their hire date and first commit date.
-
-Examples can include access requests, environment setup issues, or other onboarding-related requests.
-
-This value is calculated in the customer's ticketing system and pushed to Oobeya with:
-
-```json
-"type": "REQUEST"
-```
-
-#### Support Incidents
-
-The number of incident tickets opened by the developer between their hire date and first commit date.
-
-This value is calculated in the customer's ticketing system and pushed to Oobeya with:
-
-```json
-"type": "INCIDENT"
-```
-
-#### Total Support
-
-Total Support is calculated automatically by Oobeya.
-
-```
-Total Support = Support Requests + Support Incidents
-```
-
-#### Terminated
-
-The **Terminated** value shows whether a developer left within the first half of the selected date range after being hired.
-
-For example:
-
-| Selected Period | Terminated = Yes if the developer left within |
-| --------------- | --------------------------------------------- |
-| 1 year          | 6 months after hire date                      |
-| 6 months        | 3 months after hire date                      |
-| 3 months        | 1.5 months after hire date                    |
-
-This helps identify early turnover during the onboarding period.
-
-### Table Columns
-
-| Column            | Description                                                                                      |
-| ----------------- | ------------------------------------------------------------------------------------------------ |
-| Name              | Developer's full name.                                                                           |
-| Role              | Developer's role or title.                                                                       |
-| Teams             | Teams the developer belongs to.                                                                  |
-| Hiring Date       | Developer's hire date.                                                                           |
-| First Commit Date | Date and time of the developer's first commit.                                                   |
-| Commit Days       | Number of calendar days from hire date to first commit.                                          |
-| Target Effort     | Sum of estimated effort for the developer's first four qualifying tasks.                         |
-| Actual Effort     | Sum of actual effort for the same tasks.                                                         |
-| Effort Fit (%)    | Target effort as a percentage of actual effort.                                                  |
-| Support Requests  | Number of request tickets before first commit.                                                   |
-| Support Incidents | Number of incident tickets before first commit.                                                  |
-| Total Support     | Sum of support requests and incidents.                                                           |
-| Termination Date  | Developer's termination date, if available.                                                      |
-| Terminated        | Shows whether the developer left within the first half of the selected period after being hired. |
-
-### Excel Export
-
-The widget includes an Excel export option.
-
-The exported file contains one row per developer and includes the same columns shown in the widget table.
-
-{% hint style="info" %}
-The Excel export does not include the summary header. It only includes developer-level rows.
-{% endhint %}
-
-### Missing Data Behavior
-
-If data is missing, the widget displays `-`.
-
-| Missing Data                                   | Widget Behavior                                                  |
-| ---------------------------------------------- | ---------------------------------------------------------------- |
-| No first commit data                           | First commit related fields show `-`.                            |
-| No support metrics pushed                      | Support Requests, Support Incidents, and Total Support show `-`. |
-| No tasks with both estimated and actual effort | Effort related fields show `-`.                                  |
-| Missing values in summary calculations         | `-` values are excluded from averages.                           |
+</details>

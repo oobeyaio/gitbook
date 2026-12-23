@@ -1,95 +1,152 @@
 ---
-description: Let's learn about the Team Scorecard
+description: One page that shows how a team works, from planning to production.
 ---
 
 # Team Scorecard
 
-The **Team Scorecard** shows how one team works across its whole delivery pipeline: planning, coding, code review, code quality, and delivery, together with the team's active symptoms. It reads the analyses selected in the team's scorecard configuration, for the period you choose.
+The Team Scorecard shows how one team works, from planning to production, on a single page. It tells you what is getting better, what is slowing the team down, and where to look next.
 
-To open it, select **Team Health** in the left menu and click a team name on the **Teams** tab. Use the team selector at the top of the scorecard to switch to another team.
+To open it, go to **Team Health** and click a team.
 
-<figure><img src="https://images.gitbook.com/__img/dpr=2,width=760,onerror=redirect,format=auto,signature=1165585774/https%3A%2F%2Ffiles.gitbook.com%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2F04urjvL9rnhjsRAw1BmY%2Fteam-scorecard.png%3Falt%3Dmedia%26token%3D95e7c399-6fad-4203-9b94-aacf4702a6ca" alt="Team Scorecard with team card, most critical active signal, and Key Metrics Overview"><figcaption><p>Team Health > team > Team Scorecard.</p></figcaption></figure>
+<figure><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FfHSZO17nm7YKA5kopLHp%2Fth-scorecard.png?alt=media&#x26;token=13591f3f-0b59-4f98-879f-0cabc3e47942" alt="Team Scorecard in the Detailed view"><figcaption><p>Team Scorecard in the Detailed view</p></figcaption></figure>
 
-### Toolbar
+{% embed url="https://youtu.be/rvzpunsGZLo" %}
 
-| Control           | What it does                                                                                                                                                                                               |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Team selector** | Opens another team's scorecard.                                                                                                                                                                            |
-| **Date range**    | Sets the period for every widget (for example **Last 90 Days**).                                                                                                                                           |
-| **Excel export**  | Exports **Team Coding Efficiency**, **Developer Coding Efficiency** (when the Individual Scorecard is licensed), **Development Excellence**, and, when Fortify is configured, the **Fortify Issue Board**. |
-| **Update**        | Opens the scorecard configuration. Shown to users who can update the team's scorecard.                                                                                                                     |
+## Two Views
 
-### Team card and most critical signal
+| View          | Best for                                                                                                  |
+| ------------- | --------------------------------------------------------------------------------------------------------- |
+| **Detailed**  | Teams and team leads who want to find the cause of a problem. This page describes it.                     |
+| **Executive** | Leaders who want a short report. See [Executive View](https://docs.oobeya.io/team-health/executive-view). |
 
-The team card shows the **Team Lead**, the **Team Level** in your organizational chart, the **Members**, and the **Tools** the team's analyses come from.
+Switch between them at the top right. Oobeya remembers your choice on this browser.
 
-Below it, **Most critical active signal** shows the team's most severe active [symptom](https://docs.oobeya.io/team-insights-and-symptoms/symptoms-catalog) with its description and possible causes. **View symptoms** opens the full list.
+## The Top Bar
 
-### Key Metrics Overview
+| Control         | What it does                                                                                                  |
+| --------------- | ------------------------------------------------------------------------------------------------------------- |
+| **Team name**   | Click the arrow next to it to open another team.                                                              |
+| **Members**     | Add and remove members. Only administrators, the team's leads and people with this permission see the button. |
+| **Excel icon**  | Exports a report, for example **Team Coding Efficiency** or **Development Excellence**.                       |
+| **Update**      | Opens the [setup](https://docs.oobeya.io/team-health/set-up-a-team-scorecard) of the team.                    |
+| **Round arrow** | Checks the symptoms of the team again. You need the permission to edit the team.                              |
+| **Date range**  | Sets the period for the page, for example the last 90 days.                                                   |
 
-| Metric                          | What it shows                                                                                                                                                     |
-| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Coding Efficiency**           | Percentage of analyzed code changes that are productive work rather than short-term rework (code churn), as a trend for the period and compared with the average. |
-| **Coding Impact per Developer** | Coding Impact Score per developer in the period (scope of the code changes), compared with the average.                                                           |
-| **% of PRs Merged Within Goal** | Percentage of merged pull requests completed within the configured target time.                                                                                   |
-| **Avg Time To Merge**           | Average time between the first commit of a pull request and its merge.                                                                                            |
-| **Lead Time for Changes**       | DORA lead time with its performance level (Elite, High, Medium, Low).                                                                                             |
-| **Change Failure Rate**         | DORA change failure rate with its performance level.                                                                                                              |
-| **Sprint Predictability**       | Percentage of originally planned sprint work that is completed.                                                                                                   |
-| **Critical Symptoms**           | Number of active critical symptoms.                                                                                                                               |
+## The Most Critical Signal
 
-All metrics are defined in the [Metrics List](https://docs.oobeya.io/getting-started/metrics).
+The left side starts with the team: its lead, level, members and tools.
 
-### Delivery Pipeline
+Below it, **Most critical active signal** names the most serious open [symptom](https://docs.oobeya.io/team-insights-and-symptoms/symptoms-catalog) of the team, with possible causes. Click **View symptoms** to see all of them. If the team has no open symptoms, the card says so.
 
-The **Delivery Pipeline** splits the team's work into four stages. Each stage card shows a headline figure; select a stage to open its details below.
+## Key Metrics Overview
 
-| Stage                  | Card                               | Details                                                                                                                                                                                                                                                                                                                                                                                                   |
-| ---------------------- | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Project Management** | Sprints, cycle time, and lead time | Project Analytics for **Scrum Teams** (Summary, Delivery Report, Backlog Health, Allocations, Value Area Report, Work Item Report, Resolution Time Report) and **Kanban Teams** (Summary, Delivery Report). Use the Work item types filter to limit the metrics to selected types. See [Project Analytics (Scrum Teams) Widget](https://docs.oobeya.io/team-health/project-analytics-scrum-teams-widget). |
-| **Development**        | Commits and repositories           | Development Analytics: Work Type (by Members and by Teams), Code Changes (by Teams and by Members), Commit Distribution, and Pipeline Analytics. The member table lists revisions, coding efficiency, coding impact, impact ratio, new work, refactor, help others, and code churn.                                                                                                                       |
-| **Code Quality**       | Open issues                        | Code quality from SonarQube: Code Quality & Technical Debt Trends, [Total Code Quality Index](https://docs.oobeya.io/quality-analytics/total-code-quality-index-tcqi), and TCQI Breakdown.                                                                                                                                                                                                                |
-| **Delivery**           | Deployment frequency               | [DORA metrics](https://docs.oobeya.io/deployment-analytics/dora-metrics-introduction) for production and development pipelines: Lead Time for Changes broken down into Development Time, Waiting For Deploy, and Deployment Time; Change Failure Rate; Deployment Frequency; Time to Restore Service; a deployment frequency chart; and DORA Metrics by Teams.                                            |
+The overview shows up to eight metrics, each compared with the previous period. Click one of the first four cards to see its trend in the large chart.
 
-Teams that have Fortify, Veracode, Dynatrace, Azure Application Insights, or Test Management configured also see their security, monitoring, and test widgets.
+### Choose Your Own Metrics
 
-### Symptoms
+1. Click **Customize Metrics**.
+2. Remove a metric you do not need, then add another one from the list. You can choose up to eight.
+3. Drag the metrics into the order you want. The first four become the large cards.
+4. Click **Save**.
 
-The **Symptoms** panel lists the team's symptoms across all pipeline steps. Filter by **Active**, **Deactive**, or **All**; the levels are **Critical**, **Warning**, and **Info**. Select a symptom to see why it is a symptom, its possible causes, improvement areas, detection method, and the teams where it is detected. See the [Symptoms Catalog](https://docs.oobeya.io/team-insights-and-symptoms/symptoms-catalog).
+<figure><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FXXYsYRwcvQtMdc0m9cPN%2Fth-customize.png?alt=media&#x26;token=aace221c-6805-4f5c-952e-ca6b98294c68" alt="Customize Key Metrics"><figcaption><p>Customize Key Metrics</p></figcaption></figure>
 
-### Configure the Team Scorecard
+Your choice is saved only for you. Your colleagues keep their own. **Reset to Default** brings back the standard selection.
 
-The scorecard configuration decides which analyses feed the scorecard. Open it with **Update** on the scorecard. A team without a configuration shows **New Setup**.
+<details>
 
-<figure><img src="https://images.gitbook.com/__img/dpr=2,width=760,onerror=redirect,format=auto,signature=-744388013/https%3A%2F%2Ffiles.gitbook.com%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FnsPWY4OkvVPddT52WH5E%2Fteam-scorecard-config.png%3Falt%3Dmedia%26token%3D64a0ac56-681b-42aa-ae12-6b2a3e9c43b8" alt="Team Scorecard Configuration page with the Modules list and the Analyses selection"><figcaption><p>Team Scorecard Configuration &#x26; Addon Settings. Repository names are sample values.</p></figcaption></figure>
+<summary>All metrics you can choose</summary>
 
-1. Select a module in the **Modules** list.
-2. Move items from the **Source** list to the **Target** list to select them for the team, or back to remove them. Some lists are preselected from the team's recent activity.
-3. Click **Save**. **Reset Tab** discards the changes of the current module. The footer shows **Unsaved changes** until you save and **All modules synced** after.
-4. Click **View Team Scorecard** to go back to the scorecard.
+| Group            | Metrics                                                                                                                                                                  |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **DORA**         | Lead Time for Changes, Change Failure Rate, Deployment Frequency, Mean Time to Restore                                                                                   |
+| **Development**  | Coding Efficiency, Coding Impact per Developer, PR Cycle Time, Time to First Review, PR Size (median), Rework Rate                                                       |
+| **Code Quality** | Added Technical Debt, Code Quality Issues, Test Coverage, Production Bugs, Security Vulnerabilities                                                                      |
+| **Project**      | Sprint Predictability, Critical Symptoms, Sprint Velocity, Issue Cycle Time, Unplanned Work                                                                              |
+| **AI Coding**    | AI Share of New Code, Developers Using AI, AI Rework, AI PR Size (median), AI Maturity, Reclaimed Capacity, AI-Assisted PRs, AI Suggestion Acceptance, AI Code Retention |
 
-| Module                                          | What you select                                                                                                                                                                     |
-| ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Analyses**                                    | Git repositories (Coding, Review & Delivery) of the team. Repositories the team's developers committed to in the last 6 months are preselected. Required for the Development stage. |
-| **Deployments**                                 | Deployment analyses (pipelines and environments) of the team. Required for DORA metrics in the Delivery stage.                                                                      |
-| **Agile Boards**                                | Board analyses of the team. Boards the team members worked on in the last 3 months are preselected.                                                                                 |
-| **Testing** > **Test Projects**                 | Test Management project analyses.                                                                                                                                                   |
-| **Testing** > **Automation Coverage**           | Automation coverage software modules.                                                                                                                                               |
-| **Code Quality** > **Unit Test Coverage**       | SonarQube data sources, projects, and branches used for the team's unit test coverage.                                                                                              |
-| **Code Quality** > **TCQI Projects**            | SonarQube data source, code quality projects, and unit test projects for the TCQI calculation.                                                                                      |
-| **Monitoring** > **Dynatrace**                  | Dynatrace applications or services.                                                                                                                                                 |
-| **Monitoring** > **Azure Application Insights** | The Application Insights resource for Apdex Score, Error Rate, and Response Time.                                                                                                   |
-| **Security** > **Fortify**                      | Fortify applications and versions.                                                                                                                                                  |
-| **Working Branch**                              | Branches used for symptom detection and pull request size. If none is selected, all branches are analyzed.                                                                          |
+AI Coding metrics need the AI Usage module. A metric marked **No trend yet** has no trend line. Some of these metrics show only their value, and others are not available yet. The [Metrics List](https://docs.oobeya.io/getting-started/metrics) explains the metrics.
 
-The modules you see depend on the integrations connected on the [Integrations](https://docs.oobeya.io/integrations/adding-new-integration) page. Data from a module appears only after its analysis has run at least once.
+</details>
 
-{% hint style="info" %}
-To show DORA metrics for a team, select the team's pipelines in the **Deployments** module and save. The deployment analyses must exist first: see [Setting Up Coding, Review & Delivery and DORA Metrics](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics).
+## Delivery Pipeline
+
+The pipeline follows the work through its stages. Each stage shows one main figure and its open symptoms. Click a stage to see its details below.
+
+| Stage                  | The question it answers                                                                                                                           |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Adaptation**         | How fast do new developers settle in? See [Developer Onboarding Metrics](https://docs.oobeya.io/team-health/developer-onboarding-metrics-widget). |
+| **AI Coding Impact**   | What has changed since the team started to code with AI?                                                                                          |
+| **Project Management** | Does the team finish what it plans? See [Scrum and Kanban](https://docs.oobeya.io/team-health/project-analytics-scrum-teams-widget).              |
+| **Development**        | What is the team working on, and which pull requests are waiting?                                                                                 |
+| **Code Quality**       | Does the code stay easy to maintain?                                                                                                              |
+| **Security**           | Which vulnerabilities are open?                                                                                                                   |
+| **Test**               | How well is the product tested?                                                                                                                   |
+| **Delivery**           | How fast and how safely do changes reach production? See [DORA Metrics](https://docs.oobeya.io/deployment-analytics/dora-metrics-introduction).   |
+| **Monitoring**         | How does the product behave in production?                                                                                                        |
+
+**Project Management**, **Development**, **Code Quality** and **Delivery** are always there. They are grey when they have no data. The other stages appear only when the tool or the module behind them is set up.
+
+<figure><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FhWEUNRUczXY3dFCNJBqP%2Fth-delivery.png?alt=media&#x26;token=2b22c9f5-d2a7-434d-b473-73c99a36847f" alt="The Delivery stage: where the lead time goes"><figcaption><p>The Delivery stage: where the lead time goes</p></figcaption></figure>
+
+## Symptoms
+
+The **Symptoms** panel sits next to the stage you opened and shows the symptoms of that stage. **Show all** lists the symptoms of every stage.
+
+Click a symptom to read why it matters, what can cause it, and what helps. Open **Improvement Areas** for ideas you can try.
+
+<figure><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2F8lfT2IrJXwBpP0NlYtwa%2Fth-symptoms.png?alt=media&#x26;token=62c48288-7eec-4dc5-8814-34ac8f968098" alt="A symptom with its explanation"><figcaption><p>A symptom with its explanation</p></figcaption></figure>
+
+If a symptom does not apply to your team, click **Deactivate**. It moves to the **Deactive** tab and stays there, even when Oobeya finds it again. Click **Activate** to bring it back. You need the permission to edit the team, and you can do this only for a team, not for a unit above teams.
+
+## Units above Teams
+
+Departments and other units have a Team Scorecard too. It combines the teams below:
+
+| Numbers                 | How they are combined                                  |
+| ----------------------- | ------------------------------------------------------ |
+| **DORA metrics**        | The average of the units directly below.               |
+| **Code and AI numbers** | Calculated from all developers and repositories below. |
+| **Symptoms**            | Every symptom that a team below has.                   |
+
+These units have no setup of their own.
+
+## A Weekly Routine
+
+Fifteen minutes a week are enough. Use the same period every time.
+
+1. **Direction:** is Lead Time for Changes going up or down?
+2. **Delivery:** which part of the lead time is the slowest?
+3. **Pull requests:** what is waiting for a review?
+4. **Sprint:** did the plan fit?
+5. **Symptoms:** choose one improvement for this week.
+
+{% hint style="success" %}
+Use the page to start a conversation, not to grade people. There is no single score, because one number would hide the reason behind it.
 {% endhint %}
 
-### Related
+## Common Questions
 
-* [Team Health](https://docs.oobeya.io/team-health/team-health-overview)
-* [Adding A Team](https://docs.oobeya.io/team-health/adding-a-team)
-* [Developer Onboarding Metrics Widget](https://docs.oobeya.io/team-health/developer-onboarding-metrics-widget)
+<details>
+
+<summary>Why are the DORA metrics empty?</summary>
+
+The team has no deployments in its setup. [Add them in the Deployments module](https://docs.oobeya.io/team-health/set-up-a-team-scorecard).
+
+</details>
+
+<details>
+
+<summary>Why is a stage missing?</summary>
+
+The tool behind it is not connected, is not selected in the setup of the team, or is not part of your license. The four stages that are always there turn grey when they have no data.
+
+</details>
+
+<details>
+
+<summary>Why do I not see the Update button?</summary>
+
+You need the permission to edit the team. Units above teams never show the button, because they have no setup.
+
+</details>
