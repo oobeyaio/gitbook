@@ -124,6 +124,7 @@ hidden: true
 * [Team Scorecard](team-health/team-scorecards.md)
 * [Set Up a Team Scorecard](team-health/set-up-a-team-scorecard.md)
 * [Executive View](team-health/executive-view.md)
+* [AI Coding Impact and AI Maturity](team-health/ai-coding-impact-and-ai-maturity.md)
 * [Scrum and Kanban on the Team Scorecard](team-health/project-analytics-scrum-teams-widget.md)
 * [Developer Onboarding Metrics](team-health/developer-onboarding-metrics-widget.md)
 * [Updating Team Scorecard configuration to display DORA Metrics](team-health/updating-team-scorecard-configuration-to-display-dora-metrics.md)
