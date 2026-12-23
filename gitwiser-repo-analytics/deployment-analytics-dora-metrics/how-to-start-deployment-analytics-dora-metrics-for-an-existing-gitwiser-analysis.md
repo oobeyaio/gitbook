@@ -28,6 +28,15 @@ For GitHub Actions, select the Datasource, CD Organization, CD Repository, CD Wo
 
 <figure><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FHby5bh86YzL3piMeQBFB%2Fcra-deployment-form-github-actions.png?alt=media&#x26;token=dbd6cb31-eacd-454a-acd4-5beceaa69687" alt="Fields for GitHub Actions"><figcaption><p>Fields for GitHub Actions</p></figcaption></figure>
 
+For Jenkins, select the CI DataSource, CI Job Name, CD DataSource, and CD Job Name. If one job does both, select the same job in both places. Then select the Release Strategy and Analysis Type.
+
+Two optional fields help you count only real production deployments:
+
+* **CD Stage**: a run counts as a deployment only if this stage succeeded, even if a later stage failed. Without a stage, a run counts only if the whole run succeeded. If one job does both CI and CD, use **CI Stage** instead. The list shows the stages of the last run, so it is empty for freestyle jobs and for pipelines that have not run yet. For multibranch pipelines, it shows the stages of all branches.
+* **Parameter**: if your deployment job deploys to several environments, filter its runs by a build parameter, for example `ENV=production`. To use more than one parameter, separate them with commas, for example `ENV=production,REGION=eu`. A run must match all of them. Do not put spaces after the commas. If one job does both CI and CD, a value also matches longer values that contain it.
+
+If you change these fields later, Oobeya calculates the deployments again. Deployment statuses that you changed by hand are lost.
+
 **Incident Source** and **Hotfix Patterns** are optional. Oobeya uses them to detect production failures automatically.
 
 Congrats! You have successfully started "Deployment Analytics" for your existing analysis. Let's start tracking [DORA Metrics](https://oobeya.io/dora-metrics-four-key/) to create a high-performing team together!

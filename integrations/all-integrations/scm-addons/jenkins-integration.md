@@ -45,3 +45,4 @@ Now Oobeya is connected with your own Jenkins server to monitor the health statu
 
 * [Network Access Requirements](https://docs.oobeya.io/integrations/network-access-requirements)
 * [Create a new Git Analysis](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics)
+* [Count only production deployments in DORA Metrics](https://docs.oobeya.io/gitwiser-repo-analytics/deployment-analytics-dora-metrics/how-to-start-deployment-analytics-dora-metrics-for-an-existing-gitwiser-analysis)

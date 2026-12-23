@@ -91,6 +91,17 @@ Configure how effort and sprint planning behavior are interpreted.
   Excludes scope changes occurring on the sprint planning day.
 * **Planning Days**\
   Number of days considered as sprint planning (default: 1).
+* **Sprint Changeover Days**\
+  Number of days after a sprint ends during which finished items still count as Completed in that sprint, from 0 to 5 (default: 0). Available for Jira and Azure DevOps boards.
+
+{% hint style="info" %}
+Use **Sprint Changeover Days** if your team closes its last items a day or two after the sprint ends.
+
+* The days are calendar days. With 2 days, a sprint completed on a Friday includes the items done until the end of Sunday. In Jira, the days start when you complete the sprint.
+* An item must still be in the sprint when it is done. If it is already in the next sprint, it counts there. In Jira, this includes the open items that you move to the next sprint when you complete the sprint.
+* With 1 day or more, unfinished items that move straight to the next sprint on the last day count as Incomplete, not Removed.
+* If you change this setting on an existing board, Oobeya calculates the past sprints again.
+{% endhint %}
 
 Click **Next** to proceed.
 
