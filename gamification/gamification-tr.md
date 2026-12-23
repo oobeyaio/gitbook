@@ -5,158 +5,118 @@ icon: trophy
 
 # Gamification (Oyunlaştırma)
 
-Oobeya’nın **Gamification** modülü, mühendislik ekiplerinin performansını artırmak için puan tabanlı rekabetçi bir yapı sunar. Takımların ilerlemelerini görselleştirir, motivasyonu artırır ve başarıları görünür kılar. Bu özellik ile ligler oluşturabilir, performans metriklerini tanımlayabilir, takımlar arasında puanları karşılaştırabilir ve yüksek performansı ödüllendirebilirsiniz.
+Gamification, mühendislik KPI'larını dostça bir lige dönüştürür. Takımlar ya da kişiler her turda puan kazanır, kuralları herkes görür ve ilerlemeyi kutlamak kolaylaşır.
 
-<figure><img src="../.gitbook/assets/image (459).png" alt="Oobeya Gamification Module"><figcaption><p>Oobeya Gamification Module</p></figcaption></figure>
+<figure><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2Fu8xR4ItCHDMYgo7LW23K%2Fgam-leaderboard.png?alt=media&#x26;token=9e79ba01-3917-45bb-b193-72a3f0cba6cc" alt="Bir lig: son turların puanlarıyla Leaderboard"><figcaption><p>Bir lig: son turların puanlarıyla Leaderboard</p></figcaption></figure>
 
-***
+## Lig Türünü Seçin
 
-### 📌 Temel Kavramlar
+|                         | **Takım ligi (Team)**                                                                   | **Bireysel lig (Individual)**                                                                                                                                                       |
+| ----------------------- | --------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Kim puan kazanır**    | Takımlar                                                                                | Geliştiriciler                                                                                                                                                                      |
+| **Önce ne gerekir**     | Her takım için bir [Team Scorecard](https://docs.oobeya.io/team-health/team-scorecards) | **Individual Scorecard** özelliğinin açık olması ve kişilerin [hesaplarının bağlı](https://docs.oobeya.io/scorecards/adding-a-related-account-information-to-oobeya-profile) olması |
+| **KPI'lar**             | Teslimat (DORA) ve semptomlar dahil tüm kategoriler                                     | Tek kişi için ölçülebilen KPI'lar: kod inceleme, geliştirme, kişiye atanmış işler                                                                                                   |
+| **Kim görebilir**       | Ligdeki takımların üyeleri ve liderleri                                                 | Katılımcılar ve takımlarının liderleri                                                                                                                                              |
+| **Ne zaman uygun**      | Takımın birlikte çalışma ve teslimat biçimini iyileştirmek istediğinizde                | Bir grup, kod inceleme ya da yardımlaşma gibi bir alışkanlık kazanmak istediğinde                                                                                                   |
+| **Kurulum (İngilizce)** | [Gamification for Teams](https://docs.oobeya.io/gamification/gamification-for-teams)    | [Gamification for Individuals](https://docs.oobeya.io/gamification/gamification-for-individuals)                                                                                    |
 
-* **League (Lig)**: Takımların performans metriklerine göre puan topladığı yarışma yapısıdır.
-* **Round (Tur)**: Belirli aralıklarla puan hesaplamalarının yapıldığı dönemlerdir (örn. haftalık, iki haftalık ve aylık).
-* **Referees (Hakemler)**: Otomatik hesaplamalara ek olarak manuel puanlamayı denetleyen, sonuçları güncelleme ve onaylama hakkına sahip kullanıcılardır.
-* **Points (Puanlar)**: Belirlenen eşik değerlerine göre takımlara otomatik veya manuel olarak verilen sayısal değerlerdir.
+{% hint style="success" %}
+**Kararsız mısınız?** Takım ligiyle başlayın. İyi teslimat takım işidir ve takım, sonucu birlikte iyileştirebilir.
+{% endhint %}
 
-***
+## Temel Kavramlar
 
-### ⚙️ Nasıl Çalışır?
+| Terim                             | Anlamı                                                                                     |
+| --------------------------------- | ------------------------------------------------------------------------------------------ |
+| **League (Lig)**                  | Kendi adı, katılımcıları, KPI'ları ve tarihleri olan yarışma.                              |
+| **Round (Tur)**                   | Bir puanlama dönemi: bir hafta, iki hafta ya da bir ay.                                    |
+| **KPI**                           | Ölçülen değer. Otomatik KPI'lar bağlı araçlarınızdan gelir. Manuel KPI'ları hakem puanlar. |
+| **Scoring rule (Puan kuralı)**    | Bir sınır ve puanı. Örnek: Code Review Cycle Time 1 günün altındaysa 5 puan.               |
+| **Referee (Hakem)**               | Her turu kontrol eden, manuel KPI'ları puanlayan ve puanları onaylayan kişi.               |
+| **League Admin (Lig yöneticisi)** | Ligin ayarlarını yöneten kişi.                                                             |
 
-<figure><img src="../.gitbook/assets/image (460).png" alt=""><figcaption><p>Create New League - step by step</p></figcaption></figure>
+## Nasıl Çalışır?
 
-#### 1. Lig Oluşturma (League Setup)
+1. Gamification Admin ligi oluşturur: KPI'lar, puan kuralları, katılımcılar ve hakemler.
+2. Oobeya turları oluşturur ve her tur bittikten kısa süre sonra puanları hesaplar.
+3. Hakem turu kontrol eder ve onaylar.
+4. Onaylanan puanlar Leaderboard'da görünür.
 
-**Gamification > Leagues Management > New League** adımından yeni bir lig oluşturabilirsiniz.
+**Turun puanı,** tüm KPI'ların puanlarının toplamıdır. **Ligin puanı,** onaylanan tüm turların toplamıdır.
 
-Gerekli alanlar:
+{% hint style="info" %}
+**KPI'ların çoğu, turun sonuna kadarki son 30 güne bakar.** Haftalık ligde de böyledir. Bu yüzden bir iyileşme puanlara adım adım yansır: haftalık ligde dört beş, iki haftalık ligde iki üç tur sürer. Bazı KPI'lar bunun yerine son 5 sprinti ya da güncel genel değeri kullanır. Hakemler, turu kontrol ederken her KPI'ın dönemini **Scoring** sütununda görür.
+{% endhint %}
 
-* **Lig Adı** ve **Açıklama**
-* **Hakemler**: En az 1, en fazla 5 kullanıcı seçilmelidir.
-* **Puanlama Aralığı**: Haftalık, iki haftalık, aylık
-* **Başlangıç / Bitiş Tarihi** _(isteğe bağlı)_
-* **Lig Logosu** _(isteğe bağlı)_
+**Veri yoksa ne olur?**
 
-> ⚠️ Bitiş tarihi girilirse, başlangıç tarihinden en az 28 gün sonra ve en fazla 365 gün içinde olmalıdır. Bitiş tarihi boş bırakılırsa lig süresiz olarak devam eder.
+* Katılımcının bu KPI için veri kaynağı yoksa KPI puana katılmaz. Sıfır sayılmaz.
+* Kaynak bağlı ama hiç hareket yoksa, Pull Request Count gibi sayım yapan bazı KPI'lar en düşük kuralın puanını alır.
 
-***
+## Lig Oluşturma
 
-#### 2. Metrik Seçimi (Metric Selection)
+**Engagement > Gamification > League Management** sayfasında **New League** düğmesine tıklayın. Bunun için Gamification Admin, Admin ya da Super Admin rolü gerekir. **Choose a League Type** ekranı gelirse lig türünü seçin.
 
-<figure><img src="../.gitbook/assets/image (461).png" alt=""><figcaption><p>Metric Selection</p></figcaption></figure>
+<figure><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FxgqtDoecVIDUXfU5YWqd%2Fgam-choose-type.png?alt=media&#x26;token=92b440ca-af64-4001-9652-f439ceab3a89" alt="Lig türünü seçin"><figcaption><p>Lig türünü seçin</p></figcaption></figure>
 
-Lig kapsamında puanlanacak performans metriklerini seçin. Kategoriler:
+| Adım                                         | Ne yapılır                                                                                                                                                                                                                                     |
+| -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1. League Setup**                          | Lig adı, 1 ile 5 arasında hakem, puanlama aralığı (haftalık, iki haftalık, aylık) ve başlangıç tarihi. Açıklama, lig yöneticileri, bitiş tarihi ve logo isteğe bağlıdır. Bitiş tarihi, başlangıçtan en az 28, en fazla 365 gün sonra olabilir. |
+| **2. Metric Selection**                      | KPI'ları işaretleyin ve **>** okuna tıklayın. Takım liginde dört ile altı, bireysel ligde üç ile beş KPI yeterlidir.                                                                                                                           |
+| **3. KPI Scoring**                           | Hazır puan kurallarını kullanın ya da kendi sınırlarınızı girin. Hiçbir kuralın kapsamadığı değer 0 puan alır.                                                                                                                                 |
+| **4. Manual KPIs**                           | İsteğe bağlı. Hakemin her turda elle puanladığı KPI'lar.                                                                                                                                                                                       |
+| **5. Team Selection / Individual Selection** | Takımları ya da kişileri işaretleyin ve **>** okuna tıklayın. Team Scorecard'ı olmayan takımlar ve aktif olmayan kişiler lige alınmaz, ekranda uyarı çıkmaz.                                                                                   |
+| **6. Final Review**                          | Kontrol edin ve **Done** düğmesine tıklayın. Lig yaklaşık bir dakika sonra **Active** olur.                                                                                                                                                    |
 
-* **Proje Yönetimi** (Örn. Lead Time, Predictability)
-* **Geliştirme** (Örn. Rework Rate, Coding Efficiency)
-* **Kod İnceleme**
-* **Kod Kalitesi**
-* **Güvenlik**
-* **Semptomlar**
+{% hint style="warning" %}
+**Sonradan değiştirilemez:** lig türü, puanlama aralığı ve başlangıç tarihi.
+{% endhint %}
 
-> Bu adımda seçilen metrikler, **otomatik puanlama** için kullanılacaktır.
+## Ligi Okuma
 
-***
+**Engagement > Gamification > Leagues** sayfasını açın.
 
-#### 3. KPI Puanlama (KPI Scoring)
+* **Position Over Time:** her turdaki sıra. Yalnızca o turun puanına bakar, bu yüzden Leaderboard'dan farklı olabilir.
+* **Leaderboard:** **Point**, onaylanan tüm turların toplamıdır. **Last Points**, en fazla beş son turu gösterir. Oklar her turu bir öncekiyle karşılaştırır.
+* **KPI Trend:** turlara göre puanlar. Bir KPI seçip **Show Points** anahtarını kapatırsanız gerçek değerleri görürsünüz.
+* **KPIs applied in this league:** ligin kural kitabı. Sınırları ve puanları görmek için **+** işaretine tıklayın.
+* **Last 10 Rounds:** onaylanan ve onay bekleyen turlar. Bir tura tıklayınca her KPI'ın değerini ve puanını görürsünüz.
 
-<figure><img src="../.gitbook/assets/image (462).png" alt=""><figcaption><p>KPI Scoring</p></figcaption></figure>
+<figure><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FyW3ypCZ7Swm5t9pLZAHn%2Fgam-round-detail.png?alt=media&#x26;token=3ee42004-c42e-4c3e-9dd8-165c3920a3b7" alt="Bir tur: değerler, puanlar ve bir KPI&#x27;ın sınırları"><figcaption><p>Bir tur: değerler, puanlar ve bir KPI'ın sınırları</p></figcaption></figure>
 
-Her metrik için puanlama eşikleri tanımlayın. Örnek:
+## Tur Yönetimi
 
-* Cycle Time < 3 gün → 3 puan
-* 3–10 gün arası → 1 puan
-* 10 gün → 0 puan
+Puanlar ancak hakem turu onayladıktan sonra geçerli olur. Bekleyen tur için kimseye bildirim gitmez, bu yüzden kontrol için sabit bir gün belirleyin.
 
-> Eşiklerin mantıksal tutarlılığı kullanıcı sorumluluğundadır.
+1. **League Management** sayfasında ligin yanındaki **Rounds** düğmesine tıklayın.
+2. En eski bekleyen turda **View Scores** düğmesine tıklayın. Turlar sırayla onaylanır.
+3. Manuel KPI'lara puan verin, gerekirse hesaplanan puanı düzeltin ve her satırda **Update** düğmesine tıklayın.
+4. **Approve** ile onaylayın.
 
-***
+<figure><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FCfpU2Sc9qiksJrdBpg6f%2Fgam-rounds-check.png?alt=media&#x26;token=6e2d8eb0-daf9-40d8-a261-923350321190" alt="Confirm Team Points: her KPI&#x27;ın değeri ve puanı"><figcaption><p>Confirm Team Points: her KPI'ın değeri ve puanı</p></figcaption></figure>
 
-#### 4. Manuel KPI'lar (İsteğe Bağlı) (Manual KPIs)
+{% hint style="warning" %}
+**Recalculate, bu turda yaptığınız puan düzeltmelerini siler.** Bu yüzden önce yeniden hesaplayın, sonra düzeltin. Manuel KPI puanlarını da yeniden kontrol edin.
+{% endhint %}
 
-<figure><img src="../.gitbook/assets/image (463).png" alt=""><figcaption><p>Manual KPIs</p></figcaption></figure>
+Onaylanmış bir turu yeniden açmak için **Rounds** listesinde **State** filtresinden **Approved** seçin ve **Edit Round** düğmesine tıklayın. Tur yeniden onaylanana kadar puanları Leaderboard'dan çıkar. Ayrıntılar için: [Manage Rounds](https://docs.oobeya.io/gamification/manage-rounds) (İngilizce).
 
-Manuel olarak hakemler tarafından puanlanacak özel KPI’ları tanımlayın.
+## Yetkilendirme
 
-Her KPI için:
+| İşlem                                          | Kim yapabilir                                                                              |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| Lig oluşturma                                  | Gamification Admin, Admin, Super Admin                                                     |
+| Ligi güncelleme ya da silme                    | Ligin yöneticileri ve ligi oluşturan kişi (Gamification Admin rolüyle), Admin, Super Admin |
+| Puan verme ya da değiştirme                    | Ligin hakemleri                                                                            |
+| Turu onaylama, yeniden hesaplama, yeniden açma | Ligin hakemleri, Admin, Super Admin                                                        |
 
-* Etiket (Ad)
-* Açıklama
-* Maksimum Puan
+**Gamification Admin** rolü onay yetkisi vermez. Aynı kişi onay da verecekse onu ligin hakemi olarak ekleyin.
 
-***
+## Sağlıklı Bir Lig İçin Öneriler
 
-#### 5. Takım Seçimi (Team Selection)
-
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption><p>Team Selection</p></figcaption></figure>
-
-Lige dahil olacak takımları belirleyin. Sadece ilgili metriklerde verisi olan takımlar seçilmelidir.
-
-***
-
-#### 6. Son Kontrol ve Başlatma (Final Review)
-
-Tüm ayarları gözden geçirin ve **Lig Oluştur** butonu ile süreci başlatın.
-
-***
-
-### 🔄 Round (Tur) Yönetimi
-
-Her lig, seçilen zaman aralığında otomatik olarak bir tur **(round)** oluşturur.
-
-Round'lar o ligin hakemleri tarafından yönetilebilir **--> League Management > Manage Rounds**
-
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption><p>Manage Rounds</p></figcaption></figure>
-
-#### Round Özellikleri:
-
-<figure><img src="../.gitbook/assets/image (466).png" alt=""><figcaption></figcaption></figure>
-
-* **Hesaplama Tarihi (Round Date)**: Puanların hesaplandığı tarihtir.
-* **Round Durumları (State)**:
-  * `Sonraki Tur İçin Planlandı (Scheduled for the next round)`
-  * `İşleniyor (In Progress)`
-  * `Onay Bekliyor (Pending Approval)`
-  * `Onaylandı (Approved)`
-  * `Hata (Failed)`
-  * `İptal Edildi (Cancelled)`
-
-Hakemler, tur puanlarını **inceleyip onaylayabilir** veya gerekirse düzenleme yapabilir.
-
-***
-
-### ✏️ Puan Güncelleme (Update Scores)
-
-<figure><img src="../.gitbook/assets/image (467).png" alt=""><figcaption><p>Update Scores for a round</p></figcaption></figure>
-
-Her KPI için hakemler:
-
-* Gerçekleşen metrik değerini görebilir. (Value)
-* Otomatik hesaplanan puanı kontrol edebilir. (Calculated Score)
-* Gerekirse puanı manuel olarak düzenleyebilir. (Update)
-* “Onayla” butonu ile puanı sabitleyebilir.&#x20;
-
-> Tüm otomatik puanlar tekrar sağ üstte yer alan **Yeniden Hesapla (Recalculate)** butonu ile güncellenebilir.
-
-***
-
-### 📊 Lider Tablosu (Leaderboard)
-
-<figure><img src="../.gitbook/assets/image (469).png" alt=""><figcaption><p>Leaderboard</p></figcaption></figure>
-
-Lider tablosu, takımların toplam puanlarına göre sıralamasını gösterir:
-
-* Zaman içindeki ilerlemeyi izleyin.
-* Geçmiş turlara dönük detaylara ulaşın.
-* Hangi takımın hangi metrikten puan kazandığını görün.
-
-***
-
-### 🔐 Yetkilendirme
-
-Aşağıdaki işlemleri yalnızca yetkili kullanıcılar gerçekleştirebilir:
-
-* Lig oluşturma ve düzenleme. (Role Gamification Admin)
-* Metrik ve puanlama kurallarını tanımlama.  (Role Gamification Admin)
-* Round sonuçlarını onaylama. (League Referees)
-
-<figure><img src="../.gitbook/assets/admin-user-roles.png" alt=""><figcaption><p>Manage user roles</p></figcaption></figure>
+* **Tek bir alışkanlık seçin.** Çok fazla KPI olursa kimse neye odaklanacağını bilemez.
+* **Miktarı değil, alışkanlığı ödüllendirin.** Hızlı kod inceleme, yüksek commit sayısından daha iyi bir hedeftir.
+* **Ulaşılabilir sınırlar koyun.** Orta kuralı bugünkü değerlere yakın tutun.
+* **Kuralları önceden paylaşın.** KPI'ları, sınırları ve hakemleri ilk turdan önce anlatın.
+* **İlerlemeyi kutlayın.** Yalnızca birinciyi değil, en çok gelişeni de anın.
+* **Oyun olarak kalsın.** Lig puanlarını maaş ya da performans değerlendirmesinde kullanmayın.

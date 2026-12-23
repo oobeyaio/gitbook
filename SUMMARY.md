@@ -249,6 +249,9 @@ hidden: true
 
 * [Gamification (Oyunlaştırma)](gamification/gamification-tr.md)
 * [Gamification](gamification/gamification.md)
+* [Gamification for Teams](gamification/gamification-for-teams.md)
+* [Gamification for Individuals](gamification/gamification-for-individuals.md)
+* [Manage Rounds](gamification/manage-rounds.md)
 
 ## DevEx Surveys
 
