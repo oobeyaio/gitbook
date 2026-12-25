@@ -127,6 +127,7 @@ hidden: true
   * [Code Quality Stage](team-health/team-scorecards/code-quality-stage.md)
   * [Security Stage](team-health/team-scorecards/security-stage.md)
   * [Test Stage](team-health/team-scorecards/test-stage.md)
+  * [Delivery Stage](team-health/team-scorecards/delivery-stage.md)
   * [Monitoring Stage](team-health/team-scorecards/monitoring-stage.md)
 * [Set Up a Team Scorecard](team-health/set-up-a-team-scorecard.md)
 * [Executive View](team-health/executive-view.md)
