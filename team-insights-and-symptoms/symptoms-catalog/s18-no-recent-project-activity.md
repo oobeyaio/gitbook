@@ -20,6 +20,17 @@ This symptom refers to a team whose project management boards have no new work i
 * Check the board analyses and the connection of their data sources
 * Keep the status of work items up to date
 
+### What to Look For
+
+Open the **Root Causes** tab of the [symptom](https://docs.oobeya.io/team-insights-and-symptoms/working-with-symptoms). Compare it, and what you know about the work of the team, with this table.
+
+| You see                                                 | Try this                                                                                                                                                                                                                                           |
+| ------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Old dates, but the team works on a board every day      | The team works on another board. Select it in the [setup](https://docs.oobeya.io/team-health/set-up-a-team-scorecard) of the team.                                                                                                                 |
+| Work is done, but nobody moves the work items           | Update the status in the daily meeting, for example.                                                                                                                                                                                               |
+| The board in your tool has newer changes than Oobeya    | The analysis may have stopped. Check the board analysis, and ask an administrator to check the data source. See [S15 - Unreachable Data Sources](https://docs.oobeya.io/team-insights-and-symptoms/symptoms-catalog/s15-unreachable-data-sources). |
+| You corrected the setup, but the symptom is still there | A new analysis needs time to read its data. Wait until it is finished. Then open the symptoms of the team and click the round arrow (**Refresh**), or wait for the daily check. Only administrators and the leads of the team see the arrow.       |
+
 ### Detection Method
 
 Oobeya detects this symptom if no work item on the team's boards is updated for the specified number of days.

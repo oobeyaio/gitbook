@@ -1,56 +1,67 @@
 ---
-description: Learn about DORA Metrics & Oobeya Deployment Analytics.
+description: >-
+  Read the Deployments (DORA) tab: the delivery of one repository, from the four
+  metrics down to each deployment.
 ---
 
 # Deployment Analytics (DORA Metrics)
 
-## What are DORA Metrics?
+The **Deployments (DORA)** tab shows how the changes of one repository reach production. For a whole team, use the [Delivery stage](https://docs.oobeya.io/team-health/team-scorecards/delivery-stage) of the Team Scorecard.
 
-[DORA (DevOps Research and Assessment)](https://devops-research.com/) [metrics](https://oobeya.io/dora-metrics-four-key/) are a set of metrics that measure the performance of DevOps practices and processes in organizations. The metrics include [lead time, deployment frequency, mean time to restore, change failure rate](https://oobeya.io/dora-metrics-four-key/), and they aim to provide a comprehensive view of an organization’s ability to deliver value to customers. Learn more about DORA Metrics [here](https://oobeya.io/blog/how-to-measure-dora-metrics-accurately/).
+To open it, go to **Coding, Review & Delivery**, click the repository, and open the **Deployments (DORA)** tab.
 
-## DORA Metrics Definitions
+<figure><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FBXN9P5F9zFhUAUlz0uJY%2Fdora-deployments-tab.png?alt=media&#x26;token=0a62a81b-1497-45d6-8535-7a6a116b3402" alt="The top of the Deployments (DORA) tab: the parts of the lead time, the four metrics and the deployment frequency chart"><figcaption><p>The top of the Deployments (DORA) tab</p></figcaption></figure>
 
-1. **Lead Time For Changes:** The amount of time it takes a commit to get into production.
-2. **Deployment Frequency:** How often an organization successfully releases to production. High-performing software teams release often and in small batches.
-3. **Change Failure Rate:** The percentage of deployments causing a failure in production.
-4. **Time to Restore Service:** How long it takes an organization to recover from a failure in production.
+## Before You Start
 
-## Oobeya DORA Metrics - Why Oobeya is the best DORA tracking tool? :star:
+The analysis needs a deployment pipeline. If the tab shows only the **Start Deployment Analytics** button, there is none yet. See [How To Start Deployment Analytics For An Existing Git Analysis](https://docs.oobeya.io/gitwiser-repo-analytics/deployment-analytics-dora-metrics/how-to-start-deployment-analytics-dora-metrics-for-an-existing-gitwiser-analysis).
 
-Oobeya developed a mechanism for calculating [DORA Metrics](https://oobeya.io/dora-metrics-four-key/) across platforms/tools (VCS, CICD, and APM-Incident Management tools) so that any organization can accurately and effortlessly track the journey of a commit from development to production deployment.&#x20;
+## Choose What You See
 
-Furthermore, no changes to workflows or pipelines are required; Oobeya seamlessly integrates with existing tools to calculate DORA metrics.
+* **Select a pipeline:** if the repository has several pipelines, choose one or more. Without a choice, the tab shows all of them.
+* **Date range:** choose the period at the top right.
+* **Production / Development:** switch between the environments, if you have pipelines for both.
 
-<figure><img src="../../.gitbook/assets/cra-deployments-dora-tab.png" alt=""><figcaption><p>Oobeya DORA Metrics</p></figcaption></figure>
+## The Metrics
 
-## DORA Metrics Blog Posts :books:
+The top of the tab has three parts:
 
-[How to Measure DORA Metrics Accurately? ](https://oobeya.io/blog/how-to-measure-dora-metrics-accurately/)
+* **Lead Time For Changes (Breakdown):** where the time goes, in three steps. A green check is within the goal, an amber mark is over it. An administrator can change the goals. In this picture they are stricter than the defaults.
+* **The four metrics:** each with its level and its change from the time before.
+* **Deployment Frequency:** the number of deployments over time.
 
-> DORA metrics are quite popular in the industry. However, working with them is extremely difficult. Let’s take a look at how your company can calculate and track DORA Metrics to gain complete visibility into complex delivery cycles.
+What each metric means and how it is calculated:
 
-[How To Reduce Lead Time For Changes (Optimizing DORA Metrics)](https://oobeya.io/blog/how-to-reduce-lead-time-for-changes-dora-metrics/)
+* [Lead Time For Changes](https://docs.oobeya.io/deployment-analytics/dora-metrics-introduction/lead-time-for-changes-ltc)
+* [Deployment Frequency](https://docs.oobeya.io/deployment-analytics/dora-metrics-introduction/deployment-frequency-df)
+* [Change Failure Rate](https://docs.oobeya.io/deployment-analytics/dora-metrics-introduction/change-failure-rate-cfr)
+* [Time to Restore Service](https://docs.oobeya.io/deployment-analytics/dora-metrics-introduction/mean-time-to-restore-service-mttr)
 
-> In this article, we will take a closer look at one of [DORA Metrics](https://oobeya.io/dora-metrics-four-key/), **Lead Time For Changes** (Change Lead Time), and how it can be reduced to optimize software development and delivery processes.
+## DORA Metrics Trends
 
-[DORA Metrics Tracking: How to Effectively Detect Production Failures](https://oobeya.io/blog/dora-metrics-tracking-how-to-effectively-detect-production-failures/)
+One chart for each metric, each on its own tab, always for the last 12 months. The date range at the top does not change these charts. Each point shows the value from the start of the 12 months up to that week, not the value of the week alone. The lines therefore move slowly. For the current situation, look at the metrics at the top.
 
-> Detecting production failures is the most critical and challenging component of tracking DORA metrics. While it can be challenging, organizations can overcome these challenges by using the right tools and following best practices.
+## The Tables
 
-## How-to Docs :bookmark\_tabs:
+The three tables are tabs at the bottom.
 
-{% content-ref url="../../deployment-analytics/how-to-calculate-dora-metrics-for-github.md" %}
-[how-to-calculate-dora-metrics-for-github.md](../../deployment-analytics/how-to-calculate-dora-metrics-for-github.md)
-{% endcontent-ref %}
+| Table                                  | What it is for                                                                                                                           |
+| -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| **All Deployments**                    | Every deployment in the period that is not excluded, with its size, its lead time (**LTFC**), its contributors and its **Health Status** |
+| **Deployments Leading To An Incident** | Each failure, with the reason, the fix and the time to restore                                                                           |
+| **Excluded Deployments**               | Deployments that are left out of the metrics, with the person and the comment                                                            |
 
-{% content-ref url="../../deployment-analytics/how-to-calculate-dora-metrics-for-azure-devops.md" %}
-[how-to-calculate-dora-metrics-for-azure-devops.md](../../deployment-analytics/how-to-calculate-dora-metrics-for-azure-devops.md)
-{% endcontent-ref %}
+In **All Deployments**, open a row to see the parts of its lead time. Click the gear icon in the **Health Status** column to mark a deployment as **Failure** or to exclude it. See [Failure Detection](https://docs.oobeya.io/deployment-analytics/failure-detection-for-change-failure-rate-and-mttr).
 
-{% content-ref url="how-to-start-deployment-analytics-dora-metrics-for-an-existing-gitwiser-analysis.md" %}
-[how-to-start-deployment-analytics-dora-metrics-for-an-existing-gitwiser-analysis.md](how-to-start-deployment-analytics-dora-metrics-for-an-existing-gitwiser-analysis.md)
-{% endcontent-ref %}
+## What to Look For
 
-{% content-ref url="../../team-health/updating-team-scorecard-configuration-to-display-dora-metrics.md" %}
-[updating-team-scorecard-configuration-to-display-dora-metrics.md](../../team-health/updating-team-scorecard-configuration-to-display-dora-metrics.md)
-{% endcontent-ref %}
+| You see                      | Try this                                                                                                                                            |
+| ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A long lead time             | Find the part with the amber mark. Then look for the deployments with the longest **LTFC** in **All Deployments**.                                  |
+| A failure rate that goes up  | Read the reasons in **Deployments Leading To An Incident**.                                                                                         |
+| Large deployments            | Deploy smaller changes more often.                                                                                                                  |
+| Deployments that are missing | Check the selected pipeline and the period. Look in **Excluded Deployments** too. Runs that fail and runs without a new commit are not deployments. |
+
+## Learn More
+
+* [DORA Metrics Introduction](https://docs.oobeya.io/deployment-analytics/dora-metrics-introduction): the four metrics, their levels and how to read them together

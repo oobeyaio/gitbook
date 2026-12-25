@@ -42,11 +42,24 @@ Low deployment frequency (DORA) refers to a situation where software changes are
 * Optimizing code review and quality assurance: Streamline code review processes, establish clear guidelines, and ensure thorough quality assurance to expedite the review cycle and enhance the overall deployment frequency.
 * Leveraging deployment automation tools: Explore and adopt deployment automation tools and technologies, such as continuous integration and continuous deployment (CI/CD) pipelines, to streamline and accelerate the deployment process.
 
+### **What to Look For**
+
+Open the **Root Causes** tab of the [symptom](https://docs.oobeya.io/team-insights-and-symptoms/working-with-symptoms). Compare it, and what you know about the work of the team, with this table.
+
+| You see                                       | Try this                                                                                                                                                                                                                                                                  |
+| --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Finished work waits for a release day         | Agree on a fixed day for deployments, then make it more frequent.                                                                                                                                                                                                         |
+| Each deployment brings many changes           | Deploy smaller parts. Small deployments are easier to check and to fix.                                                                                                                                                                                                   |
+| The team deploys more often than Oobeya shows | The table can show only one of several pipelines. Check the [deployment analyses on the scorecard](https://docs.oobeya.io/team-health/updating-team-scorecard-configuration-to-display-dora-metrics). Only production deployments count, and excluded deployments do not. |
+| The team deploys about once a month           | This is close to the limit. With the default settings, the symptom clears when there are at least three deployments in the last 90 days.                                                                                                                                  |
+
 ### **Detection Method**
 
 Oobeya detects this symptom if the Deployment Frequency metric is less than the specified threshold in the selected period.
 
 **Formula:** (deployment\_frequency) < (threshold) in the selected period
 
-**Example:** In the past **3 months**, the Deployment Frequency metric is **less than 0.2 days**.
+**Default settings:** period 3 months, threshold 0.03 deployments per day. Administrators can change these values in **Administration → Symptoms**.
+
+**Example:** In the past **3 months**, the Deployment Frequency is **less than 0.03 deployments per day**. That is less than about one deployment a month. If there is no deployment at all, this symptom does not open. See [S19 - No Recent Deployment Data](https://docs.oobeya.io/team-insights-and-symptoms/symptoms-catalog/s19-no-recent-deployment-data).
 

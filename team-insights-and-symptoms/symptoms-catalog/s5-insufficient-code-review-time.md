@@ -27,6 +27,17 @@ Reviewing changes faster than their size allows raises the risk that defects, de
 * Require at least one approval before merging with branch protection rules
 * Track review time against change size and discuss outliers in retrospectives
 
+### What to Look For
+
+Open the **Root Causes** tab of the [symptom](https://docs.oobeya.io/team-insights-and-symptoms/working-with-symptoms). Compare it, and what you know about the work of the team, with this table.
+
+| You see                                                                   | Try this                                                                                                                       |
+| ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Many **Changed Lines**                                                    | Make pull requests smaller. A small one needs less time and gets a better review.                                              |
+| A **Review Time** of a few minutes, although approval is required         | An approval rule is not enough: a fast approval is still a fast review. Agree on what a reviewer checks, and plan time for it. |
+| The team looked at the change together before the pull request was opened | Oobeya sees only the time from the opening to the merge. Open the pull request first, and review it there.                     |
+| No new rows, but the symptom is still there                               | This is normal. A pull request leaves the list 6 months after it was opened (the default).                                     |
+
 ### Detection Method
 
 Oobeya detects this symptom if the number of pull requests merged in less than their expected review time exceeds the specified threshold for the selected period.

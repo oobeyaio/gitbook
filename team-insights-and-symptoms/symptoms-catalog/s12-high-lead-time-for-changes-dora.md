@@ -38,11 +38,25 @@ High Lead Time For Changes ([DORA Metrics](https://oobeya.io/dora-metrics-four-k
 * Enhance collaboration and communication: Foster strong collaboration between development, QA, and operations teams to ensure smooth coordination and minimize delays in the change deployment process.
 * Implement feature toggles: Utilize feature toggles or feature flags to decouple code deployments from feature releases, enabling faster and safer delivery of changes.
 
+### **What to Look For**
+
+Open the **Root Causes** tab of the [symptom](https://docs.oobeya.io/team-insights-and-symptoms/working-with-symptoms). Compare it, and what you know about the work of the team, with this table.
+
+| You see                                                                                                                  | Try this                                                                                                                                                                     |
+| ------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A long **Development Time** on the [Delivery stage](https://docs.oobeya.io/team-health/team-scorecards/delivery-stage)   | Make changes smaller, and review them sooner. See [S4 - High Code Review Time](https://docs.oobeya.io/team-insights-and-symptoms/symptoms-catalog/s4-high-code-review-time). |
+| A long **Waiting For Deploy** on the [Delivery stage](https://docs.oobeya.io/team-health/team-scorecards/delivery-stage) | Finished work waits. Deploy each change when it is ready, or automate the steps before the deployment.                                                                       |
+| A large **Deploy Size** in most rows                                                                                     | Each deployment carries a lot of work. Deploy more often, with fewer changes.                                                                                                |
+| One row with a very long **Lead Time For Changes**                                                                       | One old change can raise the average. Find out why it waited.                                                                                                                |
+| Fewer slow deployments than before                                                                                       | The change works. The symptom clears when the average is 7 days or less (the default). Some slow deployments can still be in the period then.                                |
+
 ### **Detection Method**
 
 [Oobeya](https://oobeya.io/) detects this symptom if the Lead Time For Changes metric is more than the specified threshold in the selected period.
 
 **Formula:** (lead\_time\_for\_changes) > (threshold) in the selected period
 
-**Example:** In the past **3 months**, the Lead Time For Changes is **more than 5 days**.
+**Default settings:** period 3 months, threshold 7 days. Administrators can change these values in **Administration → Symptoms**.
+
+**Example:** In the past **3 months**, the Lead Time For Changes is **more than 7 days**.
 

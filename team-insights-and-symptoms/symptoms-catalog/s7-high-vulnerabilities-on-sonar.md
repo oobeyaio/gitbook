@@ -37,6 +37,17 @@ High vulnerabilities can be considered a symptom of the development process, ind
 * Encourage and facilitate the use of security testing tools
 * Regularly review and update secure coding policies and procedures
 
+### **What to Look For**
+
+Open the **Root Causes** tab of the [symptom](https://docs.oobeya.io/team-insights-and-symptoms/working-with-symptoms). Compare it, and what you know about the work of the team, with this table.
+
+| You see                                         | Try this                                                                                                                                                                                                                                                                                                                              |
+| ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| One project has most of the **Vulnerabilities** | Click the project to open its analysis. Fix the blocker and critical ones first.                                                                                                                                                                                                                                                      |
+| Some of them are no real risk                   | Decide this with your security team, and accept them in Sonar with a reason. Accepted issues do not count.                                                                                                                                                                                                                            |
+| The number goes up again after a cleanup        | Check new code in the pipeline with a Sonar quality gate, so that a new vulnerability is fixed before the merge.                                                                                                                                                                                                                      |
+| Sonar shows more than Oobeya                    | Oobeya counts the ones that were created in the last 12 months, are assigned to a member of the team, and are in the Sonar projects of the team. Older ones are still open, so plan them too. See [Configuring Git Author Tracking in SonarQube](https://docs.oobeya.io/best-practices/configuring-git-author-tracking-in-sonarqube). |
+
 ### **Detection Method**
 
 Oobeya detects this symptom if the level of vulnerabilities on Sonar for the selected period exceeds the specified threshold.

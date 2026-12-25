@@ -40,6 +40,17 @@ High code quality bugs can be considered a symptom of the development process, i
 * Encourage collaboration and knowledge sharing on secure coding practices
 * Encourage and facilitate automated testing
 
+### **What to Look For**
+
+Open the **Root Causes** tab of the [symptom](https://docs.oobeya.io/team-insights-and-symptoms/working-with-symptoms). Compare it, and what you know about the work of the team, with this table.
+
+| You see                                          | Try this                                                                                                                                                                                                                                                                                                                              |
+| ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| One project has most of the **Bugs**             | Click the project to open its analysis, and plan a fixed time for it, for example one hour every week.                                                                                                                                                                                                                                |
+| The number goes up again after a cleanup         | Check new code in the pipeline with a Sonar quality gate, so that a new bug is fixed before the merge.                                                                                                                                                                                                                                |
+| The number does not match the bugs on your board | These are bugs that Sonar finds in the code. Bug work items on your board are not counted.                                                                                                                                                                                                                                            |
+| Sonar shows more than Oobeya                     | Oobeya counts the ones that were created in the last 12 months, are assigned to a member of the team, and are in the Sonar projects of the team. Older ones are still open, so plan them too. See [Configuring Git Author Tracking in SonarQube](https://docs.oobeya.io/best-practices/configuring-git-author-tracking-in-sonarqube). |
+
 ### **Detection Method**
 
 Oobeya detects this symptom if the level of bugs on Sonar for the selected period exceeds the specified threshold.

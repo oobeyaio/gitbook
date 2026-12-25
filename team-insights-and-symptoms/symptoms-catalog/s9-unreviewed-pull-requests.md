@@ -40,10 +40,23 @@ Unreviewed pull requests can be considered a symptom of the development process,
 * Encourage the team to work together
 * Provide training or knowledge on the code review process
 
+### **What to Look For**
+
+Open the **Root Causes** tab of the [symptom](https://docs.oobeya.io/team-insights-and-symptoms/working-with-symptoms). Compare it, and what you know about the work of the team, with this table.
+
+| You see                                     | Try this                                                                                                                                                                   |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Most rows are in one **Repository**         | Turn on a rule in your Git tool: at least one approval from another person before the merge.                                                                               |
+| A pull request with comments is in the list | The list shows pull requests that nobody except the author approved or merged. A comment is not an approval. Ask reviewers to approve the pull request when they are done. |
+| Nobody in the team can review the change    | Agree on a review partner from another team. An approval from another team counts.                                                                                         |
+| No new rows, but the symptom is still there | This is normal. A pull request leaves the list 6 months after it was opened (the default). Make sure that the next ones are approved before the merge.                     |
+
 ### **Detection Method**
 
 Oobeya detects this symptom if the number of unreviewed pull requests for the selected period exceeds the specified threshold.
 
 **Formula:** (unreviewed\_pr) > (threshold) in the selected period
 
-**Example:** In the past **3 months**, the team has merged **more than 0** unreviewed pull requests.
+**Default settings:** period 6 months, threshold 0 pull requests, minimum changed lines 0. Administrators can change these values in **Administration → Symptoms**.
+
+**Example:** In the past **6 months**, the team has merged **more than 0** unreviewed pull requests. One is enough to detect the symptom.

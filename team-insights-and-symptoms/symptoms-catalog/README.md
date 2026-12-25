@@ -51,6 +51,7 @@ Each symptom has a dedicated detail page with:
 * **Potential Complications** – Associated impacts or risks.
 * **Possible Causes** – Likely conditions contributing to the symptom.
 * **Improvement Areas** – Suggested actions to investigate or improve the situation.
+* **What to Look For** – What you can see in the Root Causes tab or in the daily work, and what to try.
 * **Detection Method** – The condition or formula used by Oobeya to identify the symptom.
 
 Symptoms should guide investigation rather than be treated as definitive diagnoses. Interpret them alongside team context, data coverage, and trends over time.

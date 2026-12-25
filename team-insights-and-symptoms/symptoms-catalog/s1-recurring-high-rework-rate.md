@@ -38,11 +38,24 @@ Rework, by definition, wastes time and resources. A high rework rate is costly, 
 * Review past instances of rework to identify patterns and root causes
 * Improve knowledge-sharing culture and practices within the team
 
+### **What to Look For**
+
+Open the **Root Causes** tab of the [symptom](https://docs.oobeya.io/team-insights-and-symptoms/working-with-symptoms). Compare it, and what you know about the work of the team, with this table.
+
+| You see                                                     | Try this                                                                                                                      |
+| ----------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| One repository has a much higher **Rework** than the others | Start there. Look at its last few tasks with the team, and ask what was unclear when the work began.                          |
+| **Rework** is high in every repository                      | Look at how work starts. Agree on clear acceptance criteria before the first line of code.                                    |
+| The team also cleans up a lot of old code                   | This is not rework. Rework is code that a person changes again within three weeks of writing it. Keep improving the old code. |
+| The team rework rate falls from period to period            | The change works. The symptom clears when the rate of one period is below the threshold, usually the latest one.              |
+
 ### **Detection Method**
 
 Oobeya detects this symptom if the rework rate for recurring periods exceeds the specified threshold.
 
 **Formula:** (churn% > \[churn\_threshold]%) x\[specified\_period] recurring periods
 
-**Example:** During each of the **last 3 months**, the team has consistently had a **rework rate** of **more than 20%**.
+**Default settings:** period 3 months, threshold 10%. Administrators can change these values in **Administration → Symptoms**.
+
+**Example:** During each of the **last 3 months**, the team had a **rework rate** of **10% or more**.
 

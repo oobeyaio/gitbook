@@ -21,6 +21,17 @@ This symptom refers to data source categories defined in Oobeya (such as SCM & C
 * Disable data sources that are no longer in use
 * Verify that the unused category is actually relevant to the team before changing its configuration
 
+## What to Look For
+
+Open the **Root Causes** tab of the [symptom](https://docs.oobeya.io/team-insights-and-symptoms/working-with-symptoms). Compare it, and what you know about the work of the team, with this table.
+
+| You see                                                    | Try this                                                                                                                                                                     |
+| ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The team uses a tool of this **Category**                  | Open the Team Scorecard, click **Update**, and select the analyses of the team. One tool of each category is enough.                                                         |
+| The team uses the tool, but there is no analysis to select | Create the analysis first, then select it in the [setup](https://docs.oobeya.io/team-health/set-up-a-team-scorecard) of the team.                                            |
+| The team does not need this **Category**                   | Nothing is missing. You can [deactivate](https://docs.oobeya.io/team-insights-and-symptoms/working-with-symptoms#deactivate-a-symptom-for-a-team) the symptom for this team. |
+| Nobody in the company uses the data source                 | Ask an administrator to disable it.                                                                                                                                          |
+
 ## Detection Method
 
 Oobeya detects this symptom when the team's analyses use none of the data sources from at least one category defined in Oobeya.

@@ -1,139 +1,99 @@
 ---
-description: Learn about DORA Metrics & Oobeya Deployment Analytics.
+description: >-
+  The four DORA metrics in Oobeya: what they tell you, how to read them, and
+  where to find them.
 ---
 
 # DORA Metrics Introduction
 
-## What are DORA Metrics?
+The DORA metrics answer one question: how fast and how safely do changes reach production? Two metrics are about speed, and two are about stability. Always read them together: speed without stability is not progress.
 
-[DORA (DevOps Research and Assessment)](https://devops-research.com/) [metrics](https://oobeya.io/dora-metrics-four-key/) are a set of metrics that measure the performance of DevOps practices and processes in organizations. The metrics include [lead time, deployment frequency, mean time to restore, change failure rate](https://oobeya.io/dora-metrics-four-key/), and they aim to provide a comprehensive view of an organization’s ability to deliver value to customers. Learn more about DORA Metrics [here](https://oobeya.io/blog/how-to-measure-dora-metrics-accurately/).
+<figure><img src="https://files.gitbook.com/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F-MGIlBSTjQtZxUoFwUx4%2Fuploads%2FNCj3eTuoofbpjgpa6kwb%2Fstages-delivery-metrics.png?alt=media&#x26;token=97a820f6-5611-4582-8dea-09a079d16f94" alt="The four DORA metrics, each with its level and its change"><figcaption><p>The four DORA metrics</p></figcaption></figure>
 
-## DORA Metrics Definitions
+## The Four Metrics
 
-1. **Lead Time For Changes:** The amount of time it takes a commit to get into production.
-2. **Deployment Frequency:** How often an organization successfully releases to production. High-performing software teams release often and in small batches.
-3. **Change Failure Rate:** The percentage of deployments causing a failure in production.
-4. **Time to Restore Service:** How long it takes an organization to recover from a failure in production.
+| Metric                                                                                                                             | Question it answers                                              | Good is |
+| ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- | ------- |
+| [Lead Time For Changes](https://docs.oobeya.io/deployment-analytics/dora-metrics-introduction/lead-time-for-changes-ltc)           | How long does a change need from the first commit to production? | Low     |
+| [Deployment Frequency](https://docs.oobeya.io/deployment-analytics/dora-metrics-introduction/deployment-frequency-df)              | How often do we deploy to production?                            | High    |
+| [Change Failure Rate](https://docs.oobeya.io/deployment-analytics/dora-metrics-introduction/change-failure-rate-cfr)               | How many of our deployments cause a failure?                     | Low     |
+| [Time to Restore Service](https://docs.oobeya.io/deployment-analytics/dora-metrics-introduction/mean-time-to-restore-service-mttr) | How long does it take to fix a failure?                          | Low     |
 
-***
+DORA stands for DevOps Research and Assessment, the research program that defined these metrics.
 
-## 1. LEAD TIME FOR CHANGES (LTC)
+## Before You Start
 
-### 1.1. Lead Time For Changes Metric Definition
+* The repositories are analyzed in **Coding, Review & Delivery**, together with their deployment pipelines. See [Setting Up DORA Metrics](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/initialize-development-analytics).
+* If the repository is already analyzed, add the pipelines to it. See [How To Start Deployment Analytics For An Existing Git Analysis](https://docs.oobeya.io/gitwiser-repo-analytics/deployment-analytics-dora-metrics/how-to-start-deployment-analytics-dora-metrics-for-an-existing-gitwiser-analysis).
+* Oobeya can detect failures. Without [failure detection](https://docs.oobeya.io/deployment-analytics/failure-detection-for-change-failure-rate-and-mttr), the two stability metrics stay at zero.
 
-The interval between a code change and its release to the end users is considered Lead Time For Changes.
+You do not have to change your pipelines. Oobeya reads the commits, the pull requests and the pipeline runs from the tools you already use. You can combine different tools, for example GitHub with Jenkins.
 
-### 1.2. Lead Time For Changes Formula
+## What Elite, High, Medium and Low Mean
 
-{% code overflow="wrap" %}
-```
-Lead Time For Changes = [Production Deployment Time] - [First Commit Time of all changes]
-```
-{% endcode %}
+| Level      | Lead Time For Changes | Deployment Frequency      | Change Failure Rate | Time to Restore Service |
+| ---------- | --------------------- | ------------------------- | ------------------- | ----------------------- |
+| **Elite**  | Up to 1 day           | More than once a day      | Up to 15%           | Up to 1 hour            |
+| **High**   | Up to 7 days          | More than once a week     | Up to 30%           | Up to 1 day             |
+| **Medium** | Up to 30 days         | More than once in 30 days | Up to 45%           | Up to 1 month           |
+| **Low**    | More than 30 days     | Once in 30 days or less   | More than 45%       | More than 1 month       |
 
-### 1.3. The Anatomy of the Lead Time and Lead Time For Changes <a href="#e909" id="e909"></a>
+The level rates the performance. **High** next to the Change Failure Rate is good: it means high performance, not many failures. A metric can have no level when its value is 0.
 
-The image below represents the Lead Time metric's anatomy that covers the Lead Time For Changes metric.
+## Where to Find Them
 
-<figure><img src="https://miro.medium.com/v2/resize:fit:700/1*7r-mZIZvJu4hzIx9LVfKMw.png" alt=""><figcaption><p>Lead Time Breakdown</p></figcaption></figure>
+| You want to see                  | Go to                                                                                                                                                                                                                                                                                                                                               |
+| -------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| One repository and its pipelines | [Deployments (DORA) tab](https://docs.oobeya.io/gitwiser-repo-analytics/deployment-analytics-dora-metrics) of the analysis                                                                                                                                                                                                                          |
+| One team or department           | [Delivery stage](https://docs.oobeya.io/team-health/team-scorecards/delivery-stage) of the Team Scorecard                                                                                                                                                                                                                                           |
+| The warnings for a team          | Symptoms [S12](https://docs.oobeya.io/team-insights-and-symptoms/symptoms-catalog/s12-high-lead-time-for-changes-dora), [S13](https://docs.oobeya.io/team-insights-and-symptoms/symptoms-catalog/s13-low-deployment-frequency-dora) and [S14](https://docs.oobeya.io/team-insights-and-symptoms/symptoms-catalog/s14-high-change-failure-rate-dora) |
 
-### 1.4. The Stages of the Lead Time For Changes <a href="#b1df" id="b1df"></a>
+## How to Read Them Together
 
-The Lead Time For Changes measures friction in the coding, code review, and CI/CD processes.
+| You see                                                       | It can mean                                                                                                  |
+| ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| A short lead time and frequent deployments, but many failures | The team is fast, but the tests or the reviews do not catch the problems.                                    |
+| Few failures, but a long lead time and rare deployments       | The team is careful, but finished work waits. Each deployment gets large, and large deployments are riskier. |
+| Few failures, but a long time to restore                      | Problems are rare, but the way to fix them in production is slow.                                            |
+| All four are good                                             | Keep going, and check that all failures are really detected.                                                 |
 
-1. **Coding Time:** The time elapsed between the First commit and the PR opened.
-2. **Code Review Time:** The time elapsed between the PR opened and the PR merged.
-3. **Waiting For Deploy:** The time elapsed between the PR merged and the Deployment pipeline started.
-4. **Deployment Time:** The time elapsed between the Deployment started and Deployment finished successfully.
+Compare a team with its own past, not with other teams. A mobile app and a web service do not deploy in the same way.
 
-***
+## What Is Counted
 
-## 2. DEPLOYMENT FREQUENCY (DF)
+* Only successful pipeline runs are deployments. A run that fails does not reach production, so it does not count as a change failure either.
+* A deployment without a new commit does not count, for example a second run of the same version.
+* Deployments that you exclude do not count. Oobeya also excludes very large or very old ones: more than 200 pull requests, more than 2,000 commits, or a lead time of more than 24 weeks.
+* The metrics are shown for **production** first. Pipelines of a development environment have their own numbers.
 
-### 1.1. Deployment Frequency Metric Definition
+## Common Questions
 
-This measures how often code changes are deployed to production.
+<details>
 
-### 1.2. Deployment Frequency Formula
+<summary>The Change Failure Rate is 0%. Is that true?</summary>
 
-Number of successful deployments to production per day.
+Only if Oobeya can detect failures. Check the [failure detection](https://docs.oobeya.io/deployment-analytics/failure-detection-for-change-failure-rate-and-mttr) of the pipelines. A failure that is not fixed yet is not in the number.
 
-{% code overflow="wrap" %}
-```
-Deployment Frequency = [Number of Successful Deployments To Production] / [Days in the selected period]
-```
-{% endcode %}
+</details>
 
-***
+<details>
 
-## 3. CHANGE FAILURE RATE (CFR)
+<summary>Is a merged pull request a deployment?</summary>
 
-### 1.1. Change Failure Rate Metric Definition
+Not if you connect a pipeline: then Oobeya measures up to the end of the production deployment. If you have no pipeline, you can use merged pull requests as deployments. The lead time then ends at the merge.
 
-This measures the percentage of deployments causing a failure in production.
+</details>
 
-### 1.2. Change Failure Rate Formula
+<details>
 
-{% code overflow="wrap" %}
-```
-Change Failure Rate % = [Number of Production Deployments Caused An Incident] / [Number of Production Deployments] * 100
-```
-{% endcode %}
+<summary>Can I send deployments from a tool that Oobeya does not support?</summary>
 
-***
+Yes. Use the [Deployments API](https://docs.oobeya.io/api-reference/deployments).
 
-## 4. MEAN TIME TO RESTORE SERVICE (MTTR)
+</details>
 
-### 1.1. Mean Time To Restore Service Metric Definition
+## Learn More
 
-This measures how long it takes to restore service after a production incident.
-
-### 1.2. Mean Time To Restore Service Formula
-
-{% code overflow="wrap" %}
-```
-Mean Time To Restore Service = avg ([Incident Resolved] - [Incident Created])
-```
-{% endcode %}
-
-***
-
-## What sets Oobeya apart as the top-notch DORA Metrics tracking tool?
-
-Oobeya developed a mechanism for calculating [DORA Metrics](https://oobeya.io/dora-metrics-four-key/) across platforms/tools (VCS, CICD, and APM-Incident Management tools) so that any organization can accurately and effortlessly track the journey of a commit from development to production deployment.&#x20;
-
-Furthermore, no changes to workflows or pipelines are required; Oobeya seamlessly integrates with existing tools to calculate DORA metrics.
-
-<figure><img src="../../.gitbook/assets/cra-deployments-dora-tab.png" alt=""><figcaption><p>Oobeya DORA Metrics</p></figcaption></figure>
-
-## DORA Metrics Blog Posts :books:
-
-[How to Measure DORA Metrics Accurately? ](https://oobeya.io/blog/how-to-measure-dora-metrics-accurately/)
-
-> DORA metrics are quite popular in the industry. However, working with them is extremely difficult. Let’s take a look at how your company can calculate and track DORA Metrics to gain complete visibility into complex delivery cycles.
-
-[How To Reduce Lead Time For Changes (Optimizing DORA Metrics)](https://oobeya.io/blog/how-to-reduce-lead-time-for-changes-dora-metrics/)
-
-> In this article, we will take a closer look at one of [DORA Metrics](https://oobeya.io/dora-metrics-four-key/), **Lead Time For Changes** (Change Lead Time), and how it can be reduced to optimize software development and delivery processes.
-
-[DORA Metrics Tracking: How to Effectively Detect Production Failures](https://oobeya.io/blog/dora-metrics-tracking-how-to-effectively-detect-production-failures/)
-
-> Detecting production failures is the most critical and challenging component of tracking DORA metrics. While it can be challenging, organizations can overcome these challenges by using the right tools and following best practices.
-
-## How-to Docs :bookmark\_tabs:
-
-{% content-ref url="../how-to-calculate-dora-metrics-for-github.md" %}
-[how-to-calculate-dora-metrics-for-github.md](../how-to-calculate-dora-metrics-for-github.md)
-{% endcontent-ref %}
-
-{% content-ref url="../how-to-calculate-dora-metrics-for-azure-devops.md" %}
-[how-to-calculate-dora-metrics-for-azure-devops.md](../how-to-calculate-dora-metrics-for-azure-devops.md)
-{% endcontent-ref %}
-
-{% content-ref url="../../gitwiser-repo-analytics/deployment-analytics-dora-metrics/how-to-start-deployment-analytics-dora-metrics-for-an-existing-gitwiser-analysis.md" %}
-[how-to-start-deployment-analytics-dora-metrics-for-an-existing-gitwiser-analysis.md](../../gitwiser-repo-analytics/deployment-analytics-dora-metrics/how-to-start-deployment-analytics-dora-metrics-for-an-existing-gitwiser-analysis.md)
-{% endcontent-ref %}
-
-{% content-ref url="../../team-health/updating-team-scorecard-configuration-to-display-dora-metrics.md" %}
-[updating-team-scorecard-configuration-to-display-dora-metrics.md](../../team-health/updating-team-scorecard-configuration-to-display-dora-metrics.md)
-{% endcontent-ref %}
+* [How To Calculate DORA Metrics for GitHub](https://docs.oobeya.io/deployment-analytics/how-to-calculate-dora-metrics-for-github)
+* [How To Calculate DORA Metrics for Azure DevOps](https://docs.oobeya.io/deployment-analytics/how-to-calculate-dora-metrics-for-azure-devops)
+* [How to Measure DORA Metrics Accurately?](https://oobeya.io/blog/how-to-measure-dora-metrics-accurately/) (blog)

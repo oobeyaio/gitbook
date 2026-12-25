@@ -37,10 +37,24 @@ Oversize pull requests can be considered a symptom of the development process, i
 * Provide training or knowledge on the code review process
 * Improve planning and estimation skills
 
+### **What to Look For**
+
+Open the **Root Causes** tab of the [symptom](https://docs.oobeya.io/team-insights-and-symptoms/working-with-symptoms). Compare it, and what you know about the work of the team, with this table.
+
+| You see                                               | Try this                                                                                                                                                                                                                                            |
+| ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A very large **PR Size**                              | Split the work before the coding starts: one pull request for each step.                                                                                                                                                                            |
+| A large **PR Size** and a long **Review Time**        | Large changes wait for a reviewer. Smaller ones are read sooner.                                                                                                                                                                                    |
+| Generated files make up most of the size              | You can [exclude them](https://docs.oobeya.io/gitwiser-repo-analytics/settings-for-git-analytics/git-analytics-exclusions) from the Git analysis. Oobeya then analyzes the repository again, and deployment statuses that you set by hand are lost. |
+| A pull request that looks small to you is in the list | Added, changed and deleted lines all count. The limit is the **Pull Request Size** goal of the repository, 250 changed lines by default. Change the goal only if the team agrees on another size, not to clear the symptom.                         |
+| No new rows, but the symptom is still there           | This is normal. A pull request leaves the list 6 months after it was opened (the default).                                                                                                                                                          |
+
 ### **Detection Method**
 
 Oobeya detects this symptom if the number of oversized pull requests for the selected period exceeds the specified threshold.
 
 **Formula:** (oversize\_pr) > (threshold) in the selected period
 
-**Example:** In the past **3 months**, the team has merged **more than 5** oversized pull requests.
+**Default settings:** period 6 months, threshold 0 pull requests. Administrators can change these values in **Administration → Symptoms**.
+
+**Example:** In the past **6 months**, the team has merged **more than 0** oversized pull requests. One is enough to detect the symptom.
