@@ -78,12 +78,12 @@ The pipeline follows the work through its stages. Each stage shows one main figu
 | **Adaptation**         | How fast do new developers settle in? See [Developer Onboarding Metrics](https://docs.oobeya.io/team-health/developer-onboarding-metrics-widget).                     |
 | **AI Coding Impact**   | What has changed since the team started to code with AI? See [AI Coding Impact and AI Maturity](https://docs.oobeya.io/team-health/ai-coding-impact-and-ai-maturity). |
 | **Project Management** | Does the team finish what it plans? See [Scrum and Kanban](https://docs.oobeya.io/team-health/project-analytics-scrum-teams-widget).                                  |
-| **Development**        | What is the team working on, and which pull requests are waiting?                                                                                                     |
-| **Code Quality**       | Does the code stay easy to maintain?                                                                                                                                  |
-| **Security**           | Which vulnerabilities are open?                                                                                                                                       |
-| **Test**               | How well is the product tested?                                                                                                                                       |
+| **Development**        | What is the team working on, and which pull requests are waiting? See [Development Stage](https://docs.oobeya.io/team-health/team-scorecards/development-stage).      |
+| **Code Quality**       | Does the code stay easy to maintain? See [Code Quality Stage](https://docs.oobeya.io/team-health/team-scorecards/code-quality-stage).                                 |
+| **Security**           | Which vulnerabilities are open? See [Security Stage](https://docs.oobeya.io/team-health/team-scorecards/security-stage).                                              |
+| **Test**               | How well is the product tested? See [Test Stage](https://docs.oobeya.io/team-health/team-scorecards/test-stage).                                                      |
 | **Delivery**           | How fast and how safely do changes reach production? See [DORA Metrics](https://docs.oobeya.io/deployment-analytics/dora-metrics-introduction).                       |
-| **Monitoring**         | How does the product behave in production?                                                                                                                            |
+| **Monitoring**         | How does the product behave in production? See [Monitoring Stage](https://docs.oobeya.io/team-health/team-scorecards/monitoring-stage).                               |
 
 **Project Management**, **Development**, **Code Quality** and **Delivery** are always there. They are grey when they have no data. The other stages appear only when the tool or the module behind them is set up.
 

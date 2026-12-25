@@ -122,7 +122,12 @@ hidden: true
 
 * [Team Health](team-health/team-health-overview.md)
 * [Create and Manage Teams](team-health/adding-a-team.md)
-* [Team Scorecard](team-health/team-scorecards.md)
+* [Team Scorecard](team-health/team-scorecards/README.md)
+  * [Development Stage](team-health/team-scorecards/development-stage.md)
+  * [Code Quality Stage](team-health/team-scorecards/code-quality-stage.md)
+  * [Security Stage](team-health/team-scorecards/security-stage.md)
+  * [Test Stage](team-health/team-scorecards/test-stage.md)
+  * [Monitoring Stage](team-health/team-scorecards/monitoring-stage.md)
 * [Set Up a Team Scorecard](team-health/set-up-a-team-scorecard.md)
 * [Executive View](team-health/executive-view.md)
 * [AI Coding Impact and AI Maturity](team-health/ai-coding-impact-and-ai-maturity.md)

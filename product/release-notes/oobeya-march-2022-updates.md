@@ -91,7 +91,7 @@ We've started to show the size of each deployment pipeline: _Small, Medium, Larg
 
 #### **5-** DORA Metrics on Team Scorecards
 
-Oobeya [Team Scorecards](../../team-health/team-scorecards.md) now display [DORA Metrics](https://oobeya.io/dora-metrics/), allowing you to track and improve metrics (Lead Time For Changes, Deployment Frequency) at the team level.
+Oobeya [Team Scorecards](../../team-health/team-scorecards/) now display [DORA Metrics](https://oobeya.io/dora-metrics/), allowing you to track and improve metrics (Lead Time For Changes, Deployment Frequency) at the team level.
 
 #### 6- Gitwiser - Active Analytics Types
 
