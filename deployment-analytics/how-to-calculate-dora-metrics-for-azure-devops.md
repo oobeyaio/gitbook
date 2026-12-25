@@ -54,7 +54,11 @@ To calculate DORA Metrics, choose one of the two options that have a pipeline:
 
 For the fields of each CI/CD tool, see [How To Start Deployment Analytics (DORA Metrics) For An Existing Git Analysis](https://docs.oobeya.io/gitwiser-repo-analytics/deployment-analytics-dora-metrics/how-to-start-deployment-analytics-dora-metrics-for-an-existing-gitwiser-analysis).
 
-**7. Incident Detection: select your incident source and enter your hotfix patterns to automatically detect production failures**
+**7. Incident Detection: select your incident source (New Relic or Oobeya APM) to automatically detect production failures**
+
+This step appears only when New Relic is activated in Oobeya. Select **New Relic** to find failures from its incidents. Select **Oobeya APM** only if you send the failures yourself with the [Defect Detection API](https://docs.oobeya.io/api-reference/defect-detection): Oobeya then does not use hotfix patterns. **Oobeya APM** is in the list only when an administrator activated it.
+
+Without an incident source, Oobeya finds failures with the hotfix patterns that you enter in the next step, **Advanced Settings**.
 
 Learn more: [How to Effectively Detect Production Failures](https://oobeya.io/blog/dora-metrics-tracking-how-to-effectively-detect-production-failures/)
 

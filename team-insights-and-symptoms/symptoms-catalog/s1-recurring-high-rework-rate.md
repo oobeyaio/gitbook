@@ -51,9 +51,9 @@ Open the **Root Causes** tab of the [symptom](https://docs.oobeya.io/team-insigh
 
 ### **Detection Method**
 
-Oobeya detects this symptom if the rework rate for recurring periods exceeds the specified threshold.
+Oobeya detects this symptom if the rework rate is at or above the specified threshold for recurring periods.
 
-**Formula:** (churn% > \[churn\_threshold]%) x\[specified\_period] recurring periods
+**Formula:** (churn% >= \[churn\_threshold]%) x\[specified\_period] recurring periods
 
 **Default settings:** period 3 months, threshold 10%. Administrators can change these values in **Administration → Symptoms**.
 
